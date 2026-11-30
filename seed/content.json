@@ -1070,6 +1070,90 @@
       "focalX": 50,
       "focalY": 50,
       "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d36cf2e62ded3fb52be8b"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T08:41:51.819Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T08:41:51.819Z"
+      },
+      "alt": "Hur man aktiverar live förhandsgranskning för vyer",
+      "url": "/api/media/file/live-forhandsgranskning.png",
+      "filename": "live-forhandsgranskning.png",
+      "mimeType": "image/png",
+      "filesize": 33236,
+      "width": 768,
+      "height": 414,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d39542e62ded3fb52c129"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T08:52:36.679Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T08:52:36.679Z"
+      },
+      "alt": "Hur man ser ändringshistorik för en vy",
+      "url": "/api/media/file/se-andringshistorik.png",
+      "filename": "se-andringshistorik.png",
+      "mimeType": "image/png",
+      "filesize": 27918,
+      "width": 767,
+      "height": 396,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d44d32e62ded3fb52c3cd"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T09:41:39.911Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T09:41:39.911Z"
+      },
+      "alt": "Exempel på alternativ i en vy",
+      "url": "/api/media/file/vy-alternativ-example.png",
+      "filename": "vy-alternativ-example.png",
+      "mimeType": "image/png",
+      "filesize": 6800,
+      "width": 197,
+      "height": 189,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d49e02e62ded3fb52c764"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T10:03:12.430Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T10:03:12.430Z"
+      },
+      "alt": "Exempel på en notis i en vy",
+      "url": "/api/media/file/vynotis-example.gif",
+      "filename": "vynotis-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 124516,
+      "width": 960,
+      "height": 118,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
     }
   ],
   "services": [
@@ -5568,7 +5652,7 @@
         "$date": "2026-10-28T10:03:49.557Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.686Z"
+        "$date": "2026-11-30T09:50:46.372Z"
       },
       "method": "PUT",
       "path": "/api/users/views-v1/<viewId>",
@@ -5607,7 +5691,7 @@
           "version": 1
         }
       },
-      "requestBody": "{\n  // Alla fält är valfria – skicka bara de du vill ändra.\n\n  // Vyns namn.\n  \"name\": \"Min vy\",\n\n  // Vyns HTML/Handlebars.\n  \"html\": \"<div>Ny kod för vyn</div>\",\n\n  // Var man kommer åt vyn.\n  \"locations\": [{ \"type\": \"navigation\" }],\n\n  // Egna rättigheter. Använder du en vymall uppdaterar du rights på vymallen i stället.\n  \"rights\": [],\n\n  // Team som ser vyn.\n  \"teamIds\": [\"64a1b2c3d4e5f6a7b8c9d0e1\"],\n\n  // Roller som ser vyn, utöver teamen.\n  \"roleIds\": [],\n\n  // Projekt där vyn syns. null = alla projekt.\n  \"projectIds\": null,\n\n  // Ikon från Font Awesome 5.\n  \"iconName\": \"user-ninja\",\n\n  // Ikonens färg.\n  \"iconColor\": \"#1565c0\"\n}",
+      "requestBody": "{\n  // Alla fält är valfria – skicka bara de du vill ändra.\n\n  // Vyns namn.\n  \"name\": \"Min vy\",\n\n  // Vyns HTML/Handlebars.\n  \"html\": \"<div>Ny kod för vyn</div>\",\n\n  // Var man kommer åt vyn.\n  \"locations\": [{ \"type\": \"navigation\" }],\n\n  // Egna rättigheter.\n  \"rights\": [\n\t{\n      \"right\": \"createAnything\",\n      \"name\": \"Skapa allt\",\n      \"description\": \"Tillåter användaren att skapa allt\"\n    },\n    {\n      \"right\": \"deleteAnything\",\n      \"name\": \"Radera allt\",\n      \"description\": \"Tillåter användaren att radera allt\"\n    }\n  ],\n\n  // Team som ser vyn.\n  \"teamIds\": [\"64a1b2c3d4e5f6a7b8c9d0e1\"],\n\n  // Roller som ser vyn, utöver teamen.\n  \"roleIds\": [],\n\n  // Projekt där vyn syns. null = alla projekt.\n  \"projectIds\": null,\n\n  // Ikon från Font Awesome 5.\n  \"iconName\": \"user-ninja\",\n\n  // Ikonens färg.\n  \"iconColor\": \"#1565c0\"\n}",
       "url": "/api-reference/users#put-api-users-views-v1-viewid",
       "category": {
         "$oid": "6adf656b8107051a9a733c55"
@@ -20508,7 +20592,7 @@
         "$date": "2026-11-27T08:18:52.907Z"
       },
       "updatedAt": {
-        "$date": "2026-11-27T11:03:03.995Z"
+        "$date": "2026-11-30T10:15:42.447Z"
       },
       "title": "Grunderna i vyer",
       "slug": "grunderna-i-vyer",
@@ -21272,6 +21356,761 @@
               "fields": {},
               "relationTo": "media",
               "value": "6b0963522e62ded3fb52b2bb"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "detail": 0,
+                              "format": 0,
+                              "mode": "normal",
+                              "style": "",
+                              "text": "Aktiv i bakgrunden: om vyn ska vara aktiv även i bakgrunden, det vill säga att du inte behöver ha uppe vyn för att den ska fungera. Passar bäst vyer som gör saker i bakgrunden, som att sätta avtalsmall eller liknande",
+                              "type": "text",
+                              "version": 1
+                            }
+                          ],
+                          "direction": null,
+                          "format": "",
+                          "indent": 1,
+                          "type": "listitem",
+                          "version": 1,
+                          "value": 1
+                        }
+                      ],
+                      "direction": null,
+                      "format": "",
+                      "indent": 0,
+                      "type": "list",
+                      "version": 1,
+                      "listType": "bullet",
+                      "start": 1,
+                      "tag": "ul"
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Nu har du skapat din vy! Grattis!",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 6
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "number",
+              "start": 6,
+              "tag": "ol"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Vymallar",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Vymallar eller vy-presets är färdiga vyer som du kan använda. Dessa kan du visa via att navigera till Inställningar > Vyer, tryck sedan på ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Visa fler",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " bredvid \"Utvalda funktioner\". Här ser du alla färdigbyggda vyer som du kan lägga in, de flesta är helt gratis!",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Vy-specifika funktioner",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Som tidigare nämnts är vyer mycket lika webbformulär, detta gäller också koden. Däremot finns det vissa funktioner och metoder som endast fungerar för vyer. Här går vi igenom dem.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Navigera till en sida inne i SaleSys: ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 16,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "window.form.navigate(\"/calendar\")",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Ändra titel i vyn, flik eller modal",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 2
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d3a13d3a834165feefc9c",
+                "code": "window.form.setTitle('En ny titel');\r\nwindow.form.setTitle(null); // Återställ till vyns namn.\r\nwindow.form.setTitle(title => title.toUpperCase()); // callback.\r\n",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Kolla ifall vyn visas i en flik eller i en modal, kan göras både i HTML/Handlebars:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d3a46d3a834165feefc9d",
+                "code": "<div>\r\n{{#if isModal}}\r\n  Vyn är i en modal.\r\n{{else}}\r\n  {{#if isWidget}}\r\n  Vyn är i en flik.\r\n  {{else}}\r\n  Vyn är varken i en flik eller modal (vanlig vy).\r\n  {{/if}}\r\n{{/if}}\r\n</div>",
+                "language": "html",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "..samt i JavaScript:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d3a6ed3a834165feefc9e",
+                "code": "window.form.isModal // true, false\r\nwindow.form.isWidget // true, false",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Visa en alternativknapp i en vy:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d3abad3a834165feefc9f",
+                "code": "  window.form.addHook(\"setOptions\", () => {\r\n    //  Du kan frivilligt skicka med fler inställningar i andra parametern. Samtliga properties i objektet är frivilliga.\r\n    //  Båda parametrarna kan även vara callback.\r\n    window.form.setOptions(\r\n      [\r\n        {\r\n          text: \"Pausa\",\r\n          icon: \"pause\",\r\n          onClick: () => {...},\r\n        },\r\n        {\r\n          text: \"Nollställ\",\r\n          icon: \"ban\",\r\n          weight: \"danger\",\r\n          onClick: async () => {...}},\r\n        },\r\n      ],\r\n      {\r\n        expand: false, //  Om \"Gör större\"-knappen ska visas. Standard är true.\r\n        icon: \"chevron-up\", //  Namn på ikon som ska användas. Null för standard (tre prickar).\r\n        text: \"Visa alternativ\", //  Text som ska användas. Null för standard (\"Alternativ\").\r\n      },\r\n    );\r\n  });",
+                "language": "typescript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "I vyn ser knapparna ut såhär:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b0d44d4d3a834165feefca2",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b0d44d32e62ded3fb52c3cd"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Skapa egna rättigheter för vyn: se ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "children": [
+                        {
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "text": "uppdatera vy-endpointen",
+                          "type": "text",
+                          "version": 1
+                        }
+                      ],
+                      "direction": null,
+                      "format": "",
+                      "indent": 0,
+                      "type": "link",
+                      "version": 3,
+                      "fields": {
+                        "doc": {
+                          "label": "Uppdatera en vy",
+                          "relationTo": "endpoints",
+                          "value": "6ae1c885649571a981ca41fb"
+                        },
+                        "newTab": true,
+                        "linkType": "internal"
+                      },
+                      "id": "6b0d4718d3a834165feefca3"
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": ". Funkar bra om du har en vy där en viss typ av användare ska kunna göra något medan en annan typ inte ska kunna göra samma sak. I JavaScript kontrollerar du sedan rättigheter via:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d4768d3a834165feefca4",
+                "code": "if (window.form.rights.includes(\"createAnything\")) {\r\n  //  Har rättigheten\r\n}\r\n",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "... eller i HTML:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d47a0d3a834165feefca5",
+                "code": "<div>\r\n{{#ifIncludes rights \"createAnything\"}}\r\n  Har rättigheten\r\n{{else}}\r\n  Har inte rättigheten\r\n{{/ifIncludes}}\r\n</div>",
+                "language": "html",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Observera att admins alltid har alla rättigheter. ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "window.form.rights",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " och ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "rights",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " (i Handlebars) är bara vilka vy-specifika rättigheter den nuvarande användaren har. För att se resterande rättigheter kollar du på ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "window.form.currentUser.rights",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Visa en notis för användaren:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0d4867d3a834165feefca6",
+                "code": "window.form.notify(\"Hej!\");\r\nwindow.form.notify(\"Sparade inställningar\", \"ok\"); // Med en bockikon, t.ex. när sparat något.",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "I vyn ser detta ut såhär:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b0d49e1d3a834165feefca9",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b0d49e02e62ded3fb52c764"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Tips och tricks",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Använd live förhandsgranskning för att testa vyer i realtid medan du utvecklar dem. Gå in på vyn och tryck på de tre punkterna följt av ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 2,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Live förhandsgranskning",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b0d36d0d3a834165feefc94",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b0d36cf2e62ded3fb52be8b"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Se ändringshistorik för en vy om du vill gå tillbaka till en tidigare version. Klicka på vyn och tryck på ikonen högst upp till höger bredvid namnet",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b0d3955d3a834165feefc9b",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b0d39542e62ded3fb52c129"
             }
           ],
           "direction": null,
