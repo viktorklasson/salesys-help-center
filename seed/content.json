@@ -6276,6 +6276,29 @@
       "__v": 0,
       "curlExample": null,
       "responseExample": "{\r\n  \"recordId\": \"6b05825bca5ef62729c1fdf3\"\r\n}"
+    },
+    {
+      "_id": {
+        "$oid": "6b0d8c0a2e62ded3fb52cb1e"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T14:45:30.420Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T14:45:30.420Z"
+      },
+      "method": "PUT",
+      "path": "/api/orders/after-order-work-v1/<orderWorkId>",
+      "summary": "Uppdatera ett orderarbete",
+      "requestBody": "{\r\n  // Alla fält är valfria – skicka bara de du vill ändra.\r\n\r\n  \"name\": \"Uppföljningssamtal efter order\",\r\n\r\n  \"isEnabled\": true,\r\n\r\n  \"isAutomatic\": false,\r\n\r\n  // Hur långt efter datumet orderarbetet ska utföras.\r\n  \"after\": {},\r\n\r\n  // Hur långt före datumet orderarbetet ska utföras.\r\n  \"before\": {},\r\n\r\n  // Hur långt efter datumet orderarbetet fortfarande får utföras.\r\n  \"maxLag\": { \"amount\": 3, \"unit\": \"days\" },\r\n\r\n  \"toDo\": {},\r\n\r\n  // Instruktioner till den som utför orderarbetet. Kan sättas till null.\r\n  \"instructions\": {},\r\n\r\n  // Vilka som har åtkomst till orderarbetet.\r\n  \"access\": [],\r\n\r\n  // Hur orderarbetet visas. Kan sättas till null.\r\n  \"presentation\": {},\r\n\r\n  // Hur många gånger orderarbetet får utföras per order. Heltal, minst 0.\r\n  \"maxExecutions\": 1,\r\n\r\n  // Hur resultatet av orderarbetet visas.\r\n  \"resultPresentation\": {}\r\n}",
+      "parameters": [],
+      "category": {
+        "$oid": "6adf656b8107051a9a733c4d"
+      },
+      "group": "After order work",
+      "order": 0,
+      "url": "/api-reference/orders#put-api-orders-after-order-work-v1-orderworkid",
+      "__v": 0
     }
   ],
   "articles": [
@@ -10028,7 +10051,7 @@
         "$date": "2026-11-06T11:50:50.110Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T13:27:50.833Z"
+        "$date": "2026-11-30T12:54:07.023Z"
       },
       "title": "JSONPath och operatorer",
       "slug": "jsonpath-och-operatorer",
@@ -10043,7 +10066,7 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": "Vad är operatorer?",
+                  "text": "Vad är operatorer?e",
                   "type": "text",
                   "version": 1
                 }
@@ -13156,7 +13179,7 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": " krypterar en hemlig sträng, till exempel en API-nyckel. Använd den alltid för nycklar och lösenord som inte får läcka. Om vi exempelvis har följande uttryck i efterarbetets body:",
+                  "text": " krypterar en hemlig sträng, till exempel en API-nyckel. Använd den alltid för nycklar och lösenord som inte får läcka. Om vi exempelvis har följande uttryck i orderarbetets body:",
                   "type": "text",
                   "version": 1
                 }
@@ -13306,7 +13329,7 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": " och gör fältet obligatoriskt. Kör någon efterarbetet manuellt utan att fältet är ifyllt får de en notis. Om vi exempelvis har följande uttryck:",
+                  "text": " och gör fältet obligatoriskt. Kör någon orderarbetet manuellt utan att fältet är ifyllt får de en notis. Om vi exempelvis har följande uttryck:",
                   "type": "text",
                   "version": 1
                 }
