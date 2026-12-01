@@ -1,1161 +1,4 @@
 {
-  "media": [
-    {
-      "_id": {
-        "$oid": "6adf6756081c85ea3c5cac01"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:44:38.170Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-26T14:44:38.170Z"
-      },
-      "alt": "SaleSys logotyp",
-      "url": "/api/media/file/salesys-logo.webp",
-      "filename": "salesys-logo.webp",
-      "mimeType": "image/webp",
-      "filesize": 9106,
-      "width": 500,
-      "height": 117,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae31afbff0763e730d21a3d"
-      },
-      "createdAt": {
-        "$date": "2026-10-29T10:07:55.125Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-29T10:07:55.125Z"
-      },
-      "alt": "Exempel på notis",
-      "url": "/api/media/file/notification-example.png",
-      "filename": "notification-example.png",
-      "mimeType": "image/png",
-      "filesize": 4244,
-      "width": 390,
-      "height": 136,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae336ecff0763e730d22967"
-      },
-      "createdAt": {
-        "$date": "2026-10-29T12:07:08.742Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-29T12:07:08.742Z"
-      },
-      "alt": "Exempel på en orderhändelse",
-      "url": "/api/media/file/orderhandelse-example.png",
-      "filename": "orderhandelse-example.png",
-      "mimeType": "image/png",
-      "filesize": 7463,
-      "width": 537,
-      "height": 62,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae33718ff0763e730d2299d"
-      },
-      "createdAt": {
-        "$date": "2026-10-29T12:07:52.987Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-29T12:07:52.987Z"
-      },
-      "alt": "Exempel på info om orderhändelse",
-      "url": "/api/media/file/orderhandelse-info-example.png",
-      "filename": "orderhandelse-info-example.png",
-      "mimeType": "image/png",
-      "filesize": 8531,
-      "width": 370,
-      "height": 250,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae83a12f5ccc30b9f3fc783"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T07:21:54.715Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T07:21:54.715Z"
-      },
-      "alt": "SaleSys logo",
-      "url": "/api/media/file/salesys-logo-img.png",
-      "filename": "salesys-logo-img.png",
-      "mimeType": "image/png",
-      "filesize": 13022,
-      "width": 512,
-      "height": 512,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae85933f5ccc30b9f3fcded"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T09:34:43.775Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T09:34:43.775Z"
-      },
-      "alt": "DevTools Network example",
-      "url": "/api/media/file/dev-tools-network-example.png",
-      "filename": "dev-tools-network-example.png",
-      "mimeType": "image/png",
-      "filesize": 35183,
-      "width": 732,
-      "height": 284,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae85a18f5ccc30b9f3fce7b"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T09:38:32.910Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T09:38:32.910Z"
-      },
-      "alt": "Visa systemanvändare exempel",
-      "url": "/api/media/file/visa-systemanvandare-example.png",
-      "filename": "visa-systemanvandare-example.png",
-      "mimeType": "image/png",
-      "filesize": 18973,
-      "width": 365,
-      "height": 284,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae85a95f5ccc30b9f3fced1"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T09:40:37.115Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T09:40:37.115Z"
-      },
-      "alt": "Skapande av systemanvändare exempel",
-      "url": "/api/media/file/systemuser-create-example.png",
-      "filename": "systemuser-create-example.png",
-      "mimeType": "image/png",
-      "filesize": 29467,
-      "width": 436,
-      "height": 456,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae876dd918b31ac2048e56b"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T11:41:17.772Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T11:41:17.772Z"
-      },
-      "alt": "Skapa roll exempel",
-      "url": "/api/media/file/skapa-roll-example.gif",
-      "filename": "skapa-roll-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 6290067,
-      "width": 960,
-      "height": 540,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae88da8918b31ac2048f057"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T13:18:32.377Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T13:18:32.377Z"
-      },
-      "alt": "Exempel på hur man väljer typen på ett orderarbete",
-      "url": "/api/media/file/valg-orderarbete-typ-example.png",
-      "filename": "valg-orderarbete-typ-example.png",
-      "mimeType": "image/png",
-      "filesize": 41974,
-      "width": 775,
-      "height": 722,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae88e38918b31ac2048f135"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T13:20:56.461Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T13:20:56.461Z"
-      },
-      "alt": "Exempel på inställningar på orderarbete",
-      "url": "/api/media/file/orderarbete-installningar-1-example.png",
-      "filename": "orderarbete-installningar-1-example.png",
-      "mimeType": "image/png",
-      "filesize": 55072,
-      "width": 457,
-      "height": 690,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae89133918b31ac2048f27c"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T13:33:39.309Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T13:33:39.309Z"
-      },
-      "alt": "Exempel på hur man väljer fältkälla",
-      "url": "/api/media/file/valj-faltkalla-example.gif",
-      "filename": "valj-faltkalla-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 523262,
-      "width": 462,
-      "height": 696,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae89575918b31ac2048f5ec"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T13:51:49.296Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T13:51:49.296Z"
-      },
-      "alt": "Exempel på hur man skriver ett meddelande",
-      "url": "/api/media/file/skriv-meddelande-exempel-1.gif",
-      "filename": "skriv-meddelande-exempel-1.gif",
-      "mimeType": "image/gif",
-      "filesize": 637485,
-      "width": 462,
-      "height": 696,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae8974a918b31ac2048f748"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T13:59:38.698Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T13:59:38.698Z"
-      },
-      "alt": "Exempel på hur man triggar ett orderarbete",
-      "url": "/api/media/file/trigga-orderarbete-example.jpg",
-      "filename": "trigga-orderarbete-example.jpg",
-      "mimeType": "image/jpeg",
-      "filesize": 14184,
-      "width": 351,
-      "height": 324,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae8994d918b31ac2048faba"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T14:08:13.090Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T14:08:13.090Z"
-      },
-      "alt": "Taggfilter för orderarbete",
-      "url": "/api/media/file/orderarbete-taggfilter-example.png",
-      "filename": "orderarbete-taggfilter-example.png",
-      "mimeType": "image/png",
-      "filesize": 41271,
-      "width": 453,
-      "height": 438,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae89a1b918b31ac2048fc43"
-      },
-      "createdAt": {
-        "$date": "2026-11-02T14:11:39.498Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T14:11:39.498Z"
-      },
-      "alt": "Taggen Lagd är vald",
-      "url": "/api/media/file/tagg-filter-lagd.png",
-      "filename": "tagg-filter-lagd.png",
-      "mimeType": "image/png",
-      "filesize": 31783,
-      "width": 445,
-      "height": 427,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae98fef68b62c85b07a00ac"
-      },
-      "createdAt": {
-        "$date": "2026-11-03T07:40:31.908Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T07:40:31.908Z"
-      },
-      "alt": "Exempel på typer av orderarbeten",
-      "url": "/api/media/file/orderarbete-typer-example.jpg",
-      "filename": "orderarbete-typer-example.jpg",
-      "mimeType": "image/jpeg",
-      "filesize": 20285,
-      "width": 726,
-      "height": 644,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae99d1c68b62c85b07a0bd2"
-      },
-      "createdAt": {
-        "$date": "2026-11-03T08:36:44.355Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T08:36:44.355Z"
-      },
-      "alt": "Exempel på hur man hämtar ett ID",
-      "url": "/api/media/file/devtools-hamta-id-example.png",
-      "filename": "devtools-hamta-id-example.png",
-      "mimeType": "image/png",
-      "filesize": 149675,
-      "width": 811,
-      "height": 831,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae99dc368b62c85b07a0cab"
-      },
-      "createdAt": {
-        "$date": "2026-11-03T08:39:31.976Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T08:39:31.976Z"
-      },
-      "alt": "Exempel på var man hittar data-settings-id",
-      "url": "/api/media/file/data-settings-id-example.png",
-      "filename": "data-settings-id-example.png",
-      "mimeType": "image/png",
-      "filesize": 21431,
-      "width": 656,
-      "height": 154,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae9bd9ee9c7e04a762de3cf"
-      },
-      "createdAt": {
-        "$date": "2026-11-03T10:55:26.230Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T10:55:26.230Z"
-      },
-      "alt": "Exempel på hur man hämtar ett orderarbete via API",
-      "url": "/api/media/file/hamta-orderarbete-via-api-example.png",
-      "filename": "hamta-orderarbete-via-api-example.png",
-      "mimeType": "image/png",
-      "filesize": 88933,
-      "width": 1251,
-      "height": 635,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae9bf6be9c7e04a762de665"
-      },
-      "createdAt": {
-        "$date": "2026-11-03T11:03:07.909Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T11:03:07.909Z"
-      },
-      "alt": "Exempel på anrop i orderarbete",
-      "url": "/api/media/file/orderarbete-anrop-example.png",
-      "filename": "orderarbete-anrop-example.png",
-      "mimeType": "image/png",
-      "filesize": 36144,
-      "width": 576,
-      "height": 372,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6ae9c6b8e9c7e04a762de958"
-      },
-      "createdAt": {
-        "$date": "2026-11-03T11:34:16.822Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T11:34:16.822Z"
-      },
-      "alt": "Exempel på ett respons från ett orderarbete",
-      "url": "/api/media/file/webhook-site-respons-example.png",
-      "filename": "webhook-site-respons-example.png",
-      "mimeType": "image/png",
-      "filesize": 52324,
-      "width": 1603,
-      "height": 609,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6aec9c222baf204292b7c4b5"
-      },
-      "createdAt": {
-        "$date": "2026-11-05T15:09:22.920Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-05T15:09:22.920Z"
-      },
-      "alt": "Exempel på hur man kopierar ett ID på en entitet",
-      "url": "/api/media/file/kopiera-id-pa-entitet-example.png",
-      "filename": "kopiera-id-pa-entitet-example.png",
-      "mimeType": "image/png",
-      "filesize": 27264,
-      "width": 365,
-      "height": 403,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6af30b6de1a44ac56ac24eb1"
-      },
-      "createdAt": {
-        "$date": "2026-11-10T12:17:49.402Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-10T12:17:49.403Z"
-      },
-      "alt": "Exempel på menyn som visas när man skapar ett nytt webbformulär",
-      "url": "/api/media/file/skapa-webbformular-meny-example.png",
-      "filename": "skapa-webbformular-meny-example.png",
-      "mimeType": "image/png",
-      "filesize": 12392,
-      "width": 218,
-      "height": 235,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6af30de0e1a44ac56ac25057"
-      },
-      "createdAt": {
-        "$date": "2026-11-10T12:28:16.673Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-10T12:28:16.673Z"
-      },
-      "alt": "Exempel på modalen som visas när man ska skapa ett webbformulär",
-      "url": "/api/media/file/skapa-webbformular-modal-example.png",
-      "filename": "skapa-webbformular-modal-example.png",
-      "mimeType": "image/png",
-      "filesize": 66187,
-      "width": 770,
-      "height": 785,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6af31327e1a44ac56ac253db"
-      },
-      "createdAt": {
-        "$date": "2026-11-10T12:50:47.979Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-10T12:50:47.979Z"
-      },
-      "alt": "Exempel på hur man lägger till egen kod i ett webbformulär",
-      "url": "/api/media/file/lagg-till-egen-kod-example.gif",
-      "filename": "lagg-till-egen-kod-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 1210705,
-      "width": 960,
-      "height": 821,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6af47a9ee1a44ac56ac25a0f"
-      },
-      "createdAt": {
-        "$date": "2026-11-11T14:24:30.730Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-11T14:24:30.730Z"
-      },
-      "alt": "Exempel på hur man väljer kontext i DevTools för webbformulär",
-      "url": "/api/media/file/valj-kontext-webbformular-example.png",
-      "filename": "valj-kontext-webbformular-example.png",
-      "mimeType": "image/png",
-      "filesize": 34531,
-      "width": 458,
-      "height": 390,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6af6cd76e1a44ac56ac2724f"
-      },
-      "createdAt": {
-        "$date": "2026-11-13T08:42:30.382Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-13T08:42:30.382Z"
-      },
-      "alt": "Exempel på hur man kopierar \"Kod på er hemsida\"-blocket",
-      "url": "/api/media/file/kod-pa-er-hemsida-example.png",
-      "filename": "kod-pa-er-hemsida-example.png",
-      "mimeType": "image/png",
-      "filesize": 33941,
-      "width": 762,
-      "height": 355,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6af6d2a9e1a44ac56ac27495"
-      },
-      "createdAt": {
-        "$date": "2026-11-13T09:04:41.336Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-13T09:04:41.336Z"
-      },
-      "alt": "Exempel på hur man lägger in ett webbformulär i Elementor",
-      "url": "/api/media/file/elementor-form-example.png",
-      "filename": "elementor-form-example.png",
-      "mimeType": "image/png",
-      "filesize": 32160,
-      "width": 294,
-      "height": 534,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afc5a98612bb51f67058e85"
-      },
-      "createdAt": {
-        "$date": "2026-11-17T13:46:00.936Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-17T13:46:00.936Z"
-      },
-      "alt": "Exempel på hur man skapar en ringlista",
-      "url": "/api/media/file/skapa-ringlista-example.png",
-      "filename": "skapa-ringlista-example.png",
-      "mimeType": "image/png",
-      "filesize": 28857,
-      "width": 774,
-      "height": 429,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afd5470612bb51f67059580"
-      },
-      "createdAt": {
-        "$date": "2026-11-18T07:32:00.296Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-18T07:32:00.296Z"
-      },
-      "alt": "Exempel på hur man väljer kontaktfält i en ringlista",
-      "url": "/api/media/file/valj-kontaktfalt-i-ringlista-example.png",
-      "filename": "valj-kontaktfalt-i-ringlista-example.png",
-      "mimeType": "image/png",
-      "filesize": 33932,
-      "width": 775,
-      "height": 543,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afd556c612bb51f670596af"
-      },
-      "createdAt": {
-        "$date": "2026-11-18T07:36:12.623Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-18T07:36:12.624Z"
-      },
-      "alt": "Dubbletthanteringsmodalen i SaleSys",
-      "url": "/api/media/file/dubbletthantering-modal.png",
-      "filename": "dubbletthantering-modal.png",
-      "mimeType": "image/png",
-      "filesize": 24657,
-      "width": 772,
-      "height": 548,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afd5649612bb51f67059843"
-      },
-      "createdAt": {
-        "$date": "2026-11-18T07:39:53.920Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-18T07:39:53.920Z"
-      },
-      "alt": "Inställningar för ringlistan",
-      "url": "/api/media/file/installningar-for-ringlistan.png",
-      "filename": "installningar-for-ringlistan.png",
-      "mimeType": "image/png",
-      "filesize": 35197,
-      "width": 767,
-      "height": 539,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afd5703612bb51f67059a25"
-      },
-      "createdAt": {
-        "$date": "2026-11-18T07:42:59.857Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-18T07:42:59.857Z"
-      },
-      "alt": "Granska dubbletter",
-      "url": "/api/media/file/granska-dubbletter.png",
-      "filename": "granska-dubbletter.png",
-      "mimeType": "image/png",
-      "filesize": 15672,
-      "width": 776,
-      "height": 547,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afd589b612bb51f67059af7"
-      },
-      "createdAt": {
-        "$date": "2026-11-18T07:49:47.361Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-18T07:49:47.361Z"
-      },
-      "alt": "Exempel på hur man hanterar dubbletter i ringlistimport",
-      "url": "/api/media/file/hantera-dubbletter-example.png",
-      "filename": "hantera-dubbletter-example.png",
-      "mimeType": "image/png",
-      "filesize": 46193,
-      "width": 1532,
-      "height": 401,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6afd5d66612bb51f67059f82"
-      },
-      "createdAt": {
-        "$date": "2026-11-18T08:10:14.184Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-18T08:10:14.184Z"
-      },
-      "alt": "Exempel på inställningar för team, roller och projekt i en ringlista",
-      "url": "/api/media/file/installning-for-team-roller-projekt-example.png",
-      "filename": "installning-for-team-roller-projekt-example.png",
-      "mimeType": "image/png",
-      "filesize": 45214,
-      "width": 736,
-      "height": 708,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b001aff5a91e70db6f452ce"
-      },
-      "createdAt": {
-        "$date": "2026-11-20T10:03:43.965Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-20T10:03:43.965Z"
-      },
-      "alt": "Exempel på hur man skapar ett ej-svar flöde",
-      "url": "/api/media/file/ej-svar-flode-example.gif",
-      "filename": "ej-svar-flode-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 580269,
-      "width": 960,
-      "height": 540,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b001b8f5a91e70db6f45413"
-      },
-      "createdAt": {
-        "$date": "2026-11-20T10:06:07.739Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-20T10:06:07.739Z"
-      },
-      "alt": "Exempel på en samtalstagg med återkoppling",
-      "url": "/api/media/file/aterkopplingstagg-example.png",
-      "filename": "aterkopplingstagg-example.png",
-      "mimeType": "image/png",
-      "filesize": 59841,
-      "width": 428,
-      "height": 783,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b03eec75a91e70db6f4656d"
-      },
-      "createdAt": {
-        "$date": "2026-11-23T07:44:07.640Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-23T07:44:07.640Z"
-      },
-      "alt": "Exempel på hur man placerar en signeringsruta i en avtalsmall",
-      "url": "/api/media/file/placera-signeringsruta-example.gif",
-      "filename": "placera-signeringsruta-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 1893228,
-      "width": 1908,
-      "height": 908,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b03f0845a91e70db6f4679d"
-      },
-      "createdAt": {
-        "$date": "2026-11-23T07:51:32.825Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-23T07:51:32.825Z"
-      },
-      "alt": "Exempel på hur man infogar ett fält i en avtalsmall",
-      "url": "/api/media/file/infoga-falt-example.png",
-      "filename": "infoga-falt-example.png",
-      "mimeType": "image/png",
-      "filesize": 30753,
-      "width": 394,
-      "height": 413,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b03f3855a91e70db6f469c5"
-      },
-      "createdAt": {
-        "$date": "2026-11-23T08:04:21.151Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-23T08:04:21.151Z"
-      },
-      "alt": "Exempel på hur man infogar text i en avtalsmall",
-      "url": "/api/media/file/infoga-text-example.png",
-      "filename": "infoga-text-example.png",
-      "mimeType": "image/png",
-      "filesize": 39076,
-      "width": 503,
-      "height": 578,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b07e5b75a91e70db6f47b26"
-      },
-      "createdAt": {
-        "$date": "2026-11-26T07:54:31.575Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-26T07:54:31.575Z"
-      },
-      "alt": "Exempel på hur man signerar ett avtal genom att rita",
-      "url": "/api/media/file/signera-rita-example.gif",
-      "filename": "signera-rita-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 1242444,
-      "width": 960,
-      "height": 457,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b07e7e75a91e70db6f47c25"
-      },
-      "createdAt": {
-        "$date": "2026-11-26T08:03:51.016Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-26T08:03:51.016Z"
-      },
-      "alt": "Exempel på hur man signerar ett avtal med ett klick",
-      "url": "/api/media/file/signera-ett-klick-example.gif",
-      "filename": "signera-ett-klick-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 914496,
-      "width": 960,
-      "height": 459,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b07ea1b5a91e70db6f47d10"
-      },
-      "createdAt": {
-        "$date": "2026-11-26T08:13:15.188Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-26T08:13:15.188Z"
-      },
-      "alt": "Exempel på hur man signerar ett avtal med BankID",
-      "url": "/api/media/file/signera-bankid-example.gif",
-      "filename": "signera-bankid-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 1122848,
-      "width": 960,
-      "height": 457,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b07f5be5a91e70db6f486aa"
-      },
-      "createdAt": {
-        "$date": "2026-11-26T09:02:54.946Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-26T09:02:54.946Z"
-      },
-      "alt": "Exempel på en bifogad bilaga på ett avtal",
-      "url": "/api/media/file/bifoga-filer-pa-avtal-example.png",
-      "filename": "bifoga-filer-pa-avtal-example.png",
-      "mimeType": "image/png",
-      "filesize": 43245,
-      "width": 1694,
-      "height": 451,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b08071c5a91e70db6f49237"
-      },
-      "createdAt": {
-        "$date": "2026-11-26T10:17:00.913Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-26T10:17:00.913Z"
-      },
-      "alt": "Exempel på hur man ställer in en egen utfärdare på en avtalsmall",
-      "url": "/api/media/file/egen-utfardare-example.png",
-      "filename": "egen-utfardare-example.png",
-      "mimeType": "image/png",
-      "filesize": 37317,
-      "width": 393,
-      "height": 729,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b09495e2e62ded3fb52abc5"
-      },
-      "createdAt": {
-        "$date": "2026-11-27T09:11:58.848Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-27T09:11:58.848Z"
-      },
-      "alt": "Exempel på hur man skapar en vy",
-      "url": "/api/media/file/skapa-vy-example.png",
-      "filename": "skapa-vy-example.png",
-      "mimeType": "image/png",
-      "filesize": 20071,
-      "width": 766,
-      "height": 672,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b095a612e62ded3fb52ae31"
-      },
-      "createdAt": {
-        "$date": "2026-11-27T10:24:33.428Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-27T10:24:33.429Z"
-      },
-      "alt": "Exempel på inställningar för vyer",
-      "url": "/api/media/file/vy-installningar-example.png",
-      "filename": "vy-installningar-example.png",
-      "mimeType": "image/png",
-      "filesize": 71368,
-      "width": 607,
-      "height": 900,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b095c0e2e62ded3fb52af88"
-      },
-      "createdAt": {
-        "$date": "2026-11-27T10:31:42.959Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-27T10:31:42.959Z"
-      },
-      "alt": "Exempel på en vy som visas i inställningsmenyn",
-      "url": "/api/media/file/vy-i-installningsmeny-example.png",
-      "filename": "vy-i-installningsmeny-example.png",
-      "mimeType": "image/png",
-      "filesize": 27341,
-      "width": 207,
-      "height": 708,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b095cb32e62ded3fb52b009"
-      },
-      "createdAt": {
-        "$date": "2026-11-27T10:34:27.427Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-27T10:34:27.427Z"
-      },
-      "alt": "Exempel på en vy som visas i navigationsmenyn",
-      "url": "/api/media/file/vy-i-navigationsvy-example.png",
-      "filename": "vy-i-navigationsvy-example.png",
-      "mimeType": "image/png",
-      "filesize": 13245,
-      "width": 605,
-      "height": 217,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b0963522e62ded3fb52b2bb"
-      },
-      "createdAt": {
-        "$date": "2026-11-27T11:02:42.617Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-27T11:02:42.617Z"
-      },
-      "alt": "Exempel på en vy som visas inuti flik",
-      "url": "/api/media/file/vy-i-flik-example.gif",
-      "filename": "vy-i-flik-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 810186,
-      "width": 960,
-      "height": 457,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b0d36cf2e62ded3fb52be8b"
-      },
-      "createdAt": {
-        "$date": "2026-11-30T08:41:51.819Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-30T08:41:51.819Z"
-      },
-      "alt": "Hur man aktiverar live förhandsgranskning för vyer",
-      "url": "/api/media/file/live-forhandsgranskning.png",
-      "filename": "live-forhandsgranskning.png",
-      "mimeType": "image/png",
-      "filesize": 33236,
-      "width": 768,
-      "height": 414,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b0d39542e62ded3fb52c129"
-      },
-      "createdAt": {
-        "$date": "2026-11-30T08:52:36.679Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-30T08:52:36.679Z"
-      },
-      "alt": "Hur man ser ändringshistorik för en vy",
-      "url": "/api/media/file/se-andringshistorik.png",
-      "filename": "se-andringshistorik.png",
-      "mimeType": "image/png",
-      "filesize": 27918,
-      "width": 767,
-      "height": 396,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b0d44d32e62ded3fb52c3cd"
-      },
-      "createdAt": {
-        "$date": "2026-11-30T09:41:39.911Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-30T09:41:39.911Z"
-      },
-      "alt": "Exempel på alternativ i en vy",
-      "url": "/api/media/file/vy-alternativ-example.png",
-      "filename": "vy-alternativ-example.png",
-      "mimeType": "image/png",
-      "filesize": 6800,
-      "width": 197,
-      "height": 189,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6b0d49e02e62ded3fb52c764"
-      },
-      "createdAt": {
-        "$date": "2026-11-30T10:03:12.430Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-30T10:03:12.430Z"
-      },
-      "alt": "Exempel på en notis i en vy",
-      "url": "/api/media/file/vynotis-example.gif",
-      "filename": "vynotis-example.gif",
-      "mimeType": "image/gif",
-      "filesize": 124516,
-      "width": 960,
-      "height": 118,
-      "focalX": 50,
-      "focalY": 50,
-      "__v": 0
-    }
-  ],
   "endpoints": [
     {
       "_id": {
@@ -28382,6 +27225,1163 @@
       },
       "title": "Fakturering",
       "order": 100,
+      "__v": 0
+    }
+  ],
+  "media": [
+    {
+      "_id": {
+        "$oid": "6adf6756081c85ea3c5cac01"
+      },
+      "createdAt": {
+        "$date": "2026-10-26T14:44:38.170Z"
+      },
+      "updatedAt": {
+        "$date": "2026-10-26T14:44:38.170Z"
+      },
+      "alt": "SaleSys logotyp",
+      "url": "/api/media/file/salesys-logo.webp",
+      "filename": "salesys-logo.webp",
+      "mimeType": "image/webp",
+      "filesize": 9106,
+      "width": 500,
+      "height": 117,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae31afbff0763e730d21a3d"
+      },
+      "createdAt": {
+        "$date": "2026-10-29T10:07:55.125Z"
+      },
+      "updatedAt": {
+        "$date": "2026-10-29T10:07:55.125Z"
+      },
+      "alt": "Exempel på notis",
+      "url": "/api/media/file/notification-example.png",
+      "filename": "notification-example.png",
+      "mimeType": "image/png",
+      "filesize": 4244,
+      "width": 390,
+      "height": 136,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae336ecff0763e730d22967"
+      },
+      "createdAt": {
+        "$date": "2026-10-29T12:07:08.742Z"
+      },
+      "updatedAt": {
+        "$date": "2026-10-29T12:07:08.742Z"
+      },
+      "alt": "Exempel på en orderhändelse",
+      "url": "/api/media/file/orderhandelse-example.png",
+      "filename": "orderhandelse-example.png",
+      "mimeType": "image/png",
+      "filesize": 7463,
+      "width": 537,
+      "height": 62,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae33718ff0763e730d2299d"
+      },
+      "createdAt": {
+        "$date": "2026-10-29T12:07:52.987Z"
+      },
+      "updatedAt": {
+        "$date": "2026-10-29T12:07:52.987Z"
+      },
+      "alt": "Exempel på info om orderhändelse",
+      "url": "/api/media/file/orderhandelse-info-example.png",
+      "filename": "orderhandelse-info-example.png",
+      "mimeType": "image/png",
+      "filesize": 8531,
+      "width": 370,
+      "height": 250,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae83a12f5ccc30b9f3fc783"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T07:21:54.715Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T07:21:54.715Z"
+      },
+      "alt": "SaleSys logo",
+      "url": "/api/media/file/salesys-logo-img.png",
+      "filename": "salesys-logo-img.png",
+      "mimeType": "image/png",
+      "filesize": 13022,
+      "width": 512,
+      "height": 512,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae85933f5ccc30b9f3fcded"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T09:34:43.775Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T09:34:43.775Z"
+      },
+      "alt": "DevTools Network example",
+      "url": "/api/media/file/dev-tools-network-example.png",
+      "filename": "dev-tools-network-example.png",
+      "mimeType": "image/png",
+      "filesize": 35183,
+      "width": 732,
+      "height": 284,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae85a18f5ccc30b9f3fce7b"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T09:38:32.910Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T09:38:32.910Z"
+      },
+      "alt": "Visa systemanvändare exempel",
+      "url": "/api/media/file/visa-systemanvandare-example.png",
+      "filename": "visa-systemanvandare-example.png",
+      "mimeType": "image/png",
+      "filesize": 18973,
+      "width": 365,
+      "height": 284,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae85a95f5ccc30b9f3fced1"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T09:40:37.115Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T09:40:37.115Z"
+      },
+      "alt": "Skapande av systemanvändare exempel",
+      "url": "/api/media/file/systemuser-create-example.png",
+      "filename": "systemuser-create-example.png",
+      "mimeType": "image/png",
+      "filesize": 29467,
+      "width": 436,
+      "height": 456,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae876dd918b31ac2048e56b"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T11:41:17.772Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T11:41:17.772Z"
+      },
+      "alt": "Skapa roll exempel",
+      "url": "/api/media/file/skapa-roll-example.gif",
+      "filename": "skapa-roll-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 6290067,
+      "width": 960,
+      "height": 540,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae88da8918b31ac2048f057"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T13:18:32.377Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T13:18:32.377Z"
+      },
+      "alt": "Exempel på hur man väljer typen på ett orderarbete",
+      "url": "/api/media/file/valg-orderarbete-typ-example.png",
+      "filename": "valg-orderarbete-typ-example.png",
+      "mimeType": "image/png",
+      "filesize": 41974,
+      "width": 775,
+      "height": 722,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae88e38918b31ac2048f135"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T13:20:56.461Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T13:20:56.461Z"
+      },
+      "alt": "Exempel på inställningar på orderarbete",
+      "url": "/api/media/file/orderarbete-installningar-1-example.png",
+      "filename": "orderarbete-installningar-1-example.png",
+      "mimeType": "image/png",
+      "filesize": 55072,
+      "width": 457,
+      "height": 690,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae89133918b31ac2048f27c"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T13:33:39.309Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T13:33:39.309Z"
+      },
+      "alt": "Exempel på hur man väljer fältkälla",
+      "url": "/api/media/file/valj-faltkalla-example.gif",
+      "filename": "valj-faltkalla-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 523262,
+      "width": 462,
+      "height": 696,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae89575918b31ac2048f5ec"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T13:51:49.296Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T13:51:49.296Z"
+      },
+      "alt": "Exempel på hur man skriver ett meddelande",
+      "url": "/api/media/file/skriv-meddelande-exempel-1.gif",
+      "filename": "skriv-meddelande-exempel-1.gif",
+      "mimeType": "image/gif",
+      "filesize": 637485,
+      "width": 462,
+      "height": 696,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae8974a918b31ac2048f748"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T13:59:38.698Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T13:59:38.698Z"
+      },
+      "alt": "Exempel på hur man triggar ett orderarbete",
+      "url": "/api/media/file/trigga-orderarbete-example.jpg",
+      "filename": "trigga-orderarbete-example.jpg",
+      "mimeType": "image/jpeg",
+      "filesize": 14184,
+      "width": 351,
+      "height": 324,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae8994d918b31ac2048faba"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T14:08:13.090Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T14:08:13.090Z"
+      },
+      "alt": "Taggfilter för orderarbete",
+      "url": "/api/media/file/orderarbete-taggfilter-example.png",
+      "filename": "orderarbete-taggfilter-example.png",
+      "mimeType": "image/png",
+      "filesize": 41271,
+      "width": 453,
+      "height": 438,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae89a1b918b31ac2048fc43"
+      },
+      "createdAt": {
+        "$date": "2026-11-02T14:11:39.498Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-02T14:11:39.498Z"
+      },
+      "alt": "Taggen Lagd är vald",
+      "url": "/api/media/file/tagg-filter-lagd.png",
+      "filename": "tagg-filter-lagd.png",
+      "mimeType": "image/png",
+      "filesize": 31783,
+      "width": 445,
+      "height": 427,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae98fef68b62c85b07a00ac"
+      },
+      "createdAt": {
+        "$date": "2026-11-03T07:40:31.908Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-03T07:40:31.908Z"
+      },
+      "alt": "Exempel på typer av orderarbeten",
+      "url": "/api/media/file/orderarbete-typer-example.jpg",
+      "filename": "orderarbete-typer-example.jpg",
+      "mimeType": "image/jpeg",
+      "filesize": 20285,
+      "width": 726,
+      "height": 644,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae99d1c68b62c85b07a0bd2"
+      },
+      "createdAt": {
+        "$date": "2026-11-03T08:36:44.355Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-03T08:36:44.355Z"
+      },
+      "alt": "Exempel på hur man hämtar ett ID",
+      "url": "/api/media/file/devtools-hamta-id-example.png",
+      "filename": "devtools-hamta-id-example.png",
+      "mimeType": "image/png",
+      "filesize": 149675,
+      "width": 811,
+      "height": 831,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae99dc368b62c85b07a0cab"
+      },
+      "createdAt": {
+        "$date": "2026-11-03T08:39:31.976Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-03T08:39:31.976Z"
+      },
+      "alt": "Exempel på var man hittar data-settings-id",
+      "url": "/api/media/file/data-settings-id-example.png",
+      "filename": "data-settings-id-example.png",
+      "mimeType": "image/png",
+      "filesize": 21431,
+      "width": 656,
+      "height": 154,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae9bd9ee9c7e04a762de3cf"
+      },
+      "createdAt": {
+        "$date": "2026-11-03T10:55:26.230Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-03T10:55:26.230Z"
+      },
+      "alt": "Exempel på hur man hämtar ett orderarbete via API",
+      "url": "/api/media/file/hamta-orderarbete-via-api-example.png",
+      "filename": "hamta-orderarbete-via-api-example.png",
+      "mimeType": "image/png",
+      "filesize": 88933,
+      "width": 1251,
+      "height": 635,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae9bf6be9c7e04a762de665"
+      },
+      "createdAt": {
+        "$date": "2026-11-03T11:03:07.909Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-03T11:03:07.909Z"
+      },
+      "alt": "Exempel på anrop i orderarbete",
+      "url": "/api/media/file/orderarbete-anrop-example.png",
+      "filename": "orderarbete-anrop-example.png",
+      "mimeType": "image/png",
+      "filesize": 36144,
+      "width": 576,
+      "height": 372,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6ae9c6b8e9c7e04a762de958"
+      },
+      "createdAt": {
+        "$date": "2026-11-03T11:34:16.822Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-03T11:34:16.822Z"
+      },
+      "alt": "Exempel på ett respons från ett orderarbete",
+      "url": "/api/media/file/webhook-site-respons-example.png",
+      "filename": "webhook-site-respons-example.png",
+      "mimeType": "image/png",
+      "filesize": 52324,
+      "width": 1603,
+      "height": 609,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6aec9c222baf204292b7c4b5"
+      },
+      "createdAt": {
+        "$date": "2026-11-05T15:09:22.920Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-05T15:09:22.920Z"
+      },
+      "alt": "Exempel på hur man kopierar ett ID på en entitet",
+      "url": "/api/media/file/kopiera-id-pa-entitet-example.png",
+      "filename": "kopiera-id-pa-entitet-example.png",
+      "mimeType": "image/png",
+      "filesize": 27264,
+      "width": 365,
+      "height": 403,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6af30b6de1a44ac56ac24eb1"
+      },
+      "createdAt": {
+        "$date": "2026-11-10T12:17:49.402Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-10T12:17:49.403Z"
+      },
+      "alt": "Exempel på menyn som visas när man skapar ett nytt webbformulär",
+      "url": "/api/media/file/skapa-webbformular-meny-example.png",
+      "filename": "skapa-webbformular-meny-example.png",
+      "mimeType": "image/png",
+      "filesize": 12392,
+      "width": 218,
+      "height": 235,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6af30de0e1a44ac56ac25057"
+      },
+      "createdAt": {
+        "$date": "2026-11-10T12:28:16.673Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-10T12:28:16.673Z"
+      },
+      "alt": "Exempel på modalen som visas när man ska skapa ett webbformulär",
+      "url": "/api/media/file/skapa-webbformular-modal-example.png",
+      "filename": "skapa-webbformular-modal-example.png",
+      "mimeType": "image/png",
+      "filesize": 66187,
+      "width": 770,
+      "height": 785,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6af31327e1a44ac56ac253db"
+      },
+      "createdAt": {
+        "$date": "2026-11-10T12:50:47.979Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-10T12:50:47.979Z"
+      },
+      "alt": "Exempel på hur man lägger till egen kod i ett webbformulär",
+      "url": "/api/media/file/lagg-till-egen-kod-example.gif",
+      "filename": "lagg-till-egen-kod-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 1210705,
+      "width": 960,
+      "height": 821,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6af47a9ee1a44ac56ac25a0f"
+      },
+      "createdAt": {
+        "$date": "2026-11-11T14:24:30.730Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-11T14:24:30.730Z"
+      },
+      "alt": "Exempel på hur man väljer kontext i DevTools för webbformulär",
+      "url": "/api/media/file/valj-kontext-webbformular-example.png",
+      "filename": "valj-kontext-webbformular-example.png",
+      "mimeType": "image/png",
+      "filesize": 34531,
+      "width": 458,
+      "height": 390,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6af6cd76e1a44ac56ac2724f"
+      },
+      "createdAt": {
+        "$date": "2026-11-13T08:42:30.382Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-13T08:42:30.382Z"
+      },
+      "alt": "Exempel på hur man kopierar \"Kod på er hemsida\"-blocket",
+      "url": "/api/media/file/kod-pa-er-hemsida-example.png",
+      "filename": "kod-pa-er-hemsida-example.png",
+      "mimeType": "image/png",
+      "filesize": 33941,
+      "width": 762,
+      "height": 355,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6af6d2a9e1a44ac56ac27495"
+      },
+      "createdAt": {
+        "$date": "2026-11-13T09:04:41.336Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-13T09:04:41.336Z"
+      },
+      "alt": "Exempel på hur man lägger in ett webbformulär i Elementor",
+      "url": "/api/media/file/elementor-form-example.png",
+      "filename": "elementor-form-example.png",
+      "mimeType": "image/png",
+      "filesize": 32160,
+      "width": 294,
+      "height": 534,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afc5a98612bb51f67058e85"
+      },
+      "createdAt": {
+        "$date": "2026-11-17T13:46:00.936Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T13:46:00.936Z"
+      },
+      "alt": "Exempel på hur man skapar en ringlista",
+      "url": "/api/media/file/skapa-ringlista-example.png",
+      "filename": "skapa-ringlista-example.png",
+      "mimeType": "image/png",
+      "filesize": 28857,
+      "width": 774,
+      "height": 429,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afd5470612bb51f67059580"
+      },
+      "createdAt": {
+        "$date": "2026-11-18T07:32:00.296Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-18T07:32:00.296Z"
+      },
+      "alt": "Exempel på hur man väljer kontaktfält i en ringlista",
+      "url": "/api/media/file/valj-kontaktfalt-i-ringlista-example.png",
+      "filename": "valj-kontaktfalt-i-ringlista-example.png",
+      "mimeType": "image/png",
+      "filesize": 33932,
+      "width": 775,
+      "height": 543,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afd556c612bb51f670596af"
+      },
+      "createdAt": {
+        "$date": "2026-11-18T07:36:12.623Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-18T07:36:12.624Z"
+      },
+      "alt": "Dubbletthanteringsmodalen i SaleSys",
+      "url": "/api/media/file/dubbletthantering-modal.png",
+      "filename": "dubbletthantering-modal.png",
+      "mimeType": "image/png",
+      "filesize": 24657,
+      "width": 772,
+      "height": 548,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afd5649612bb51f67059843"
+      },
+      "createdAt": {
+        "$date": "2026-11-18T07:39:53.920Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-18T07:39:53.920Z"
+      },
+      "alt": "Inställningar för ringlistan",
+      "url": "/api/media/file/installningar-for-ringlistan.png",
+      "filename": "installningar-for-ringlistan.png",
+      "mimeType": "image/png",
+      "filesize": 35197,
+      "width": 767,
+      "height": 539,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afd5703612bb51f67059a25"
+      },
+      "createdAt": {
+        "$date": "2026-11-18T07:42:59.857Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-18T07:42:59.857Z"
+      },
+      "alt": "Granska dubbletter",
+      "url": "/api/media/file/granska-dubbletter.png",
+      "filename": "granska-dubbletter.png",
+      "mimeType": "image/png",
+      "filesize": 15672,
+      "width": 776,
+      "height": 547,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afd589b612bb51f67059af7"
+      },
+      "createdAt": {
+        "$date": "2026-11-18T07:49:47.361Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-18T07:49:47.361Z"
+      },
+      "alt": "Exempel på hur man hanterar dubbletter i ringlistimport",
+      "url": "/api/media/file/hantera-dubbletter-example.png",
+      "filename": "hantera-dubbletter-example.png",
+      "mimeType": "image/png",
+      "filesize": 46193,
+      "width": 1532,
+      "height": 401,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afd5d66612bb51f67059f82"
+      },
+      "createdAt": {
+        "$date": "2026-11-18T08:10:14.184Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-18T08:10:14.184Z"
+      },
+      "alt": "Exempel på inställningar för team, roller och projekt i en ringlista",
+      "url": "/api/media/file/installning-for-team-roller-projekt-example.png",
+      "filename": "installning-for-team-roller-projekt-example.png",
+      "mimeType": "image/png",
+      "filesize": 45214,
+      "width": 736,
+      "height": 708,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b001aff5a91e70db6f452ce"
+      },
+      "createdAt": {
+        "$date": "2026-11-20T10:03:43.965Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-20T10:03:43.965Z"
+      },
+      "alt": "Exempel på hur man skapar ett ej-svar flöde",
+      "url": "/api/media/file/ej-svar-flode-example.gif",
+      "filename": "ej-svar-flode-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 580269,
+      "width": 960,
+      "height": 540,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b001b8f5a91e70db6f45413"
+      },
+      "createdAt": {
+        "$date": "2026-11-20T10:06:07.739Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-20T10:06:07.739Z"
+      },
+      "alt": "Exempel på en samtalstagg med återkoppling",
+      "url": "/api/media/file/aterkopplingstagg-example.png",
+      "filename": "aterkopplingstagg-example.png",
+      "mimeType": "image/png",
+      "filesize": 59841,
+      "width": 428,
+      "height": 783,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b03eec75a91e70db6f4656d"
+      },
+      "createdAt": {
+        "$date": "2026-11-23T07:44:07.640Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-23T07:44:07.640Z"
+      },
+      "alt": "Exempel på hur man placerar en signeringsruta i en avtalsmall",
+      "url": "/api/media/file/placera-signeringsruta-example.gif",
+      "filename": "placera-signeringsruta-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 1893228,
+      "width": 1908,
+      "height": 908,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b03f0845a91e70db6f4679d"
+      },
+      "createdAt": {
+        "$date": "2026-11-23T07:51:32.825Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-23T07:51:32.825Z"
+      },
+      "alt": "Exempel på hur man infogar ett fält i en avtalsmall",
+      "url": "/api/media/file/infoga-falt-example.png",
+      "filename": "infoga-falt-example.png",
+      "mimeType": "image/png",
+      "filesize": 30753,
+      "width": 394,
+      "height": 413,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b03f3855a91e70db6f469c5"
+      },
+      "createdAt": {
+        "$date": "2026-11-23T08:04:21.151Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-23T08:04:21.151Z"
+      },
+      "alt": "Exempel på hur man infogar text i en avtalsmall",
+      "url": "/api/media/file/infoga-text-example.png",
+      "filename": "infoga-text-example.png",
+      "mimeType": "image/png",
+      "filesize": 39076,
+      "width": 503,
+      "height": 578,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b07e5b75a91e70db6f47b26"
+      },
+      "createdAt": {
+        "$date": "2026-11-26T07:54:31.575Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-26T07:54:31.575Z"
+      },
+      "alt": "Exempel på hur man signerar ett avtal genom att rita",
+      "url": "/api/media/file/signera-rita-example.gif",
+      "filename": "signera-rita-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 1242444,
+      "width": 960,
+      "height": 457,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b07e7e75a91e70db6f47c25"
+      },
+      "createdAt": {
+        "$date": "2026-11-26T08:03:51.016Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-26T08:03:51.016Z"
+      },
+      "alt": "Exempel på hur man signerar ett avtal med ett klick",
+      "url": "/api/media/file/signera-ett-klick-example.gif",
+      "filename": "signera-ett-klick-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 914496,
+      "width": 960,
+      "height": 459,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b07ea1b5a91e70db6f47d10"
+      },
+      "createdAt": {
+        "$date": "2026-11-26T08:13:15.188Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-26T08:13:15.188Z"
+      },
+      "alt": "Exempel på hur man signerar ett avtal med BankID",
+      "url": "/api/media/file/signera-bankid-example.gif",
+      "filename": "signera-bankid-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 1122848,
+      "width": 960,
+      "height": 457,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b07f5be5a91e70db6f486aa"
+      },
+      "createdAt": {
+        "$date": "2026-11-26T09:02:54.946Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-26T09:02:54.946Z"
+      },
+      "alt": "Exempel på en bifogad bilaga på ett avtal",
+      "url": "/api/media/file/bifoga-filer-pa-avtal-example.png",
+      "filename": "bifoga-filer-pa-avtal-example.png",
+      "mimeType": "image/png",
+      "filesize": 43245,
+      "width": 1694,
+      "height": 451,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b08071c5a91e70db6f49237"
+      },
+      "createdAt": {
+        "$date": "2026-11-26T10:17:00.913Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-26T10:17:00.913Z"
+      },
+      "alt": "Exempel på hur man ställer in en egen utfärdare på en avtalsmall",
+      "url": "/api/media/file/egen-utfardare-example.png",
+      "filename": "egen-utfardare-example.png",
+      "mimeType": "image/png",
+      "filesize": 37317,
+      "width": 393,
+      "height": 729,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b09495e2e62ded3fb52abc5"
+      },
+      "createdAt": {
+        "$date": "2026-11-27T09:11:58.848Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-27T09:11:58.848Z"
+      },
+      "alt": "Exempel på hur man skapar en vy",
+      "url": "/api/media/file/skapa-vy-example.png",
+      "filename": "skapa-vy-example.png",
+      "mimeType": "image/png",
+      "filesize": 20071,
+      "width": 766,
+      "height": 672,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b095a612e62ded3fb52ae31"
+      },
+      "createdAt": {
+        "$date": "2026-11-27T10:24:33.428Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-27T10:24:33.429Z"
+      },
+      "alt": "Exempel på inställningar för vyer",
+      "url": "/api/media/file/vy-installningar-example.png",
+      "filename": "vy-installningar-example.png",
+      "mimeType": "image/png",
+      "filesize": 71368,
+      "width": 607,
+      "height": 900,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b095c0e2e62ded3fb52af88"
+      },
+      "createdAt": {
+        "$date": "2026-11-27T10:31:42.959Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-27T10:31:42.959Z"
+      },
+      "alt": "Exempel på en vy som visas i inställningsmenyn",
+      "url": "/api/media/file/vy-i-installningsmeny-example.png",
+      "filename": "vy-i-installningsmeny-example.png",
+      "mimeType": "image/png",
+      "filesize": 27341,
+      "width": 207,
+      "height": 708,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b095cb32e62ded3fb52b009"
+      },
+      "createdAt": {
+        "$date": "2026-11-27T10:34:27.427Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-27T10:34:27.427Z"
+      },
+      "alt": "Exempel på en vy som visas i navigationsmenyn",
+      "url": "/api/media/file/vy-i-navigationsvy-example.png",
+      "filename": "vy-i-navigationsvy-example.png",
+      "mimeType": "image/png",
+      "filesize": 13245,
+      "width": 605,
+      "height": 217,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0963522e62ded3fb52b2bb"
+      },
+      "createdAt": {
+        "$date": "2026-11-27T11:02:42.617Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-27T11:02:42.617Z"
+      },
+      "alt": "Exempel på en vy som visas inuti flik",
+      "url": "/api/media/file/vy-i-flik-example.gif",
+      "filename": "vy-i-flik-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 810186,
+      "width": 960,
+      "height": 457,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d36cf2e62ded3fb52be8b"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T08:41:51.819Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T08:41:51.819Z"
+      },
+      "alt": "Hur man aktiverar live förhandsgranskning för vyer",
+      "url": "/api/media/file/live-forhandsgranskning.png",
+      "filename": "live-forhandsgranskning.png",
+      "mimeType": "image/png",
+      "filesize": 33236,
+      "width": 768,
+      "height": 414,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d39542e62ded3fb52c129"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T08:52:36.679Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T08:52:36.679Z"
+      },
+      "alt": "Hur man ser ändringshistorik för en vy",
+      "url": "/api/media/file/se-andringshistorik.png",
+      "filename": "se-andringshistorik.png",
+      "mimeType": "image/png",
+      "filesize": 27918,
+      "width": 767,
+      "height": 396,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d44d32e62ded3fb52c3cd"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T09:41:39.911Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T09:41:39.911Z"
+      },
+      "alt": "Exempel på alternativ i en vy",
+      "url": "/api/media/file/vy-alternativ-example.png",
+      "filename": "vy-alternativ-example.png",
+      "mimeType": "image/png",
+      "filesize": 6800,
+      "width": 197,
+      "height": 189,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0d49e02e62ded3fb52c764"
+      },
+      "createdAt": {
+        "$date": "2026-11-30T10:03:12.430Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-30T10:03:12.430Z"
+      },
+      "alt": "Exempel på en notis i en vy",
+      "url": "/api/media/file/vynotis-example.gif",
+      "filename": "vynotis-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 124516,
+      "width": 960,
+      "height": 118,
+      "focalX": 50,
+      "focalY": 50,
       "__v": 0
     }
   ],
