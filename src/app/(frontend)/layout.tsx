@@ -15,11 +15,9 @@ import { Metadata } from 'next';
 import { THEME_SCRIPT } from '@/lib/theme';
 import config from '@/payload.config';
 
-const nunito = Nunito({
-  subsets: ['latin'],
-  variable: '--font-heading',
-  weight: ['200', '300', '400', '600'],
-});
+// Variable fonts: every weight in one file, so no weight list. Listing weights makes Google serve
+// separate files from URLs that Next's font loader can't read ("queries have exactly one entry").
+const nunito = Nunito({ subsets: ['latin'], variable: '--font-heading' });
 const nunitoSans = Nunito_Sans({ subsets: ['latin'], variable: '--font-body' });
 
 const getSiteSettings = async () => {

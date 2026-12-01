@@ -41,9 +41,12 @@ services:
     logging: *logging
 
   # One-off: replace all content (and uploads) with the backup in seed/ in this folder.
-  #   docker compose run --rm --build seed
+  #   docker compose run --rm seed
   seed:
     profiles: [tools]
+    # Always rebuilt from the current code first. An image built from older code only knows the
+    # collections it had back then, and would leave newer ones (e.g. API categories) empty.
+    pull_policy: build
     build:
       context: .
       target: seed
@@ -57,9 +60,12 @@ services:
       - ./seed:/app/seed:ro
 
   # One-off: write all content (and uploads) to seed/ in this folder.
-  #   docker compose run --rm --build export
+  #   docker compose run --rm export
   export:
     profiles: [tools]
+    # Always rebuilt from the current code first. An image built from older code exports only the
+    # collections it knows, and the backup silently loses newer ones (this lost the API categories twice).
+    pull_policy: build
     build:
       context: .
       target: seed

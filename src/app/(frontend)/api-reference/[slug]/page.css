@@ -243,7 +243,12 @@
     margin: 0;
   }
 
+  /* Name, type and location, then the description on the same line (below it when there's no room) */
   dl > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 12px;
     padding: 8px 0;
     border-top: 1px solid var(--divider);
   }
@@ -257,7 +262,7 @@
   }
 
   dd {
-    margin: 4px 0 0;
+    margin: 0;
     font-size: 14px;
     color: var(--muted);
   }
@@ -267,6 +272,10 @@
 .param-in {
   font-size: 13px;
   color: var(--muted);
+}
+
+.param-type {
+  font-weight: bold;
 }
 
 .param-required {

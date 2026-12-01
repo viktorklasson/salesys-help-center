@@ -1156,1513 +1156,6 @@
       "__v": 0
     }
   ],
-  "services": [
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c41"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.530Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T13:07:21.281Z"
-      },
-      "name": "Samtal",
-      "slug": "dial",
-      "tagline": "Allt som har med samtal att göra - hur du ringer, hur ringlistor fungerar, osv.",
-      "intro": {
-        "root": {
-          "children": [
-            {
-              "children": [
-                {
-                  "detail": 0,
-                  "format": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "text": "Samtal är den viktigaste funktionen i SaleSys. Ring kontakt för kontakt, låt systemet ringa flera samtidigt med prediktiv dialer, eller ring en enskild kontakt direkt. Tagga samtalet när du är klar så vet alla vad som hände.",
-                  "type": "text",
-                  "version": 1
-                }
-              ],
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "type": "paragraph",
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": ""
-            }
-          ],
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "type": "root",
-          "version": 1
-        }
-      },
-      "icon": "phone-call",
-      "order": 10,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ringlistor",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Samla kontakter du vill ringa. Importera från CSV eller lägg till manuellt. Välj vilka personer som ska ha åtkomst, vad som händer när kontakter inte svarar, och så mycket mer.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Prediktiv dialer",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Systemet ringer flera kontakter samtidigt och kopplar dig när någon svarar.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Samtalstaggar",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Markera hur samtalet gick, t.ex. ”Ring tillbaka” eller ”Ej intresserad”. Taggen vad som ska hända med samtalet, exempelvis om det ska dyka upp i ringlistan igen.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Medlyssning",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Säljchefer kan lyssna på pågående samtal och viska tips till säljaren utan att kunden hör. Superbra för att coacha nya säljare i teamet.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c4b"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.572Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-26T14:36:27.572Z"
-      },
-      "name": "Kontakter",
-      "slug": "contacts",
-      "tagline": "Allt om dina kunder och prospekt på ett ställe.",
-      "intro": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Kontakter är dina kunder och prospekt. Varje kontakt har sina egna fält, taggar och kommentarer – plus hela historiken av samtal, ordrar och avtal. All kontaktdata lagras krypterat.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "icon": "contact",
-      "order": 20,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Egna fält",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Bestäm själv vilken information ni sparar: namn, telefon, e-post, personnummer, datum med mera.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Import från CSV",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ladda upp kontakter direkt till en ringlista. Dubbletter hittas automatiskt och du väljer vad som ska hända med dem.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Spärrlistor",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Se till att kontakter som inte vill bli uppringda aldrig hamnar i en ringlista.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Full historik",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Se alla samtal, ordrar och avtal som hör till kontakten.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c4d"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.595Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-26T14:36:27.595Z"
-      },
-      "name": "Ordrar",
-      "slug": "orders",
-      "tagline": "Registrera försäljning och håll koll på varje affär.",
-      "intro": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "En order är en genomförd försäljning – hjärtat i SaleSys. Du väljer produkter, fyller i orderfälten och lägger till taggar som visar var ordern befinner sig. Allt annat, som SMS och mejl till kunden, kan skötas automatiskt.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "icon": "shopping-cart",
-      "order": 30,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Orderfält",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Fält som ni själva bestämmer. De kan fyllas i automatiskt från kontakten så du slipper skriva samma sak två gånger.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Taggar",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Visa status på ordern. En tagg kan låsa ordern, markera en retur eller läggas till automatiskt.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Automatiseringar",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Skicka SMS, mejl eller data till andra system direkt när en order skapas.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Filer",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Bifoga filer till ordern, när den skapas eller i efterhand.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c4f"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.601Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-26T14:36:27.601Z"
-      },
-      "name": "Avtal",
-      "slug": "offers",
-      "tagline": "Skicka avtal som kunden signerar med BankID, SMS eller ett klick.",
-      "intro": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Med Avtal skickar du ett digitalt avtal till kunden via mejl eller SMS. Kunden signerar direkt i mobilen, och du ser hela tiden om avtalet är skickat, läst eller signerat. När kunden har signerat kan en order skapas automatiskt.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "icon": "pen-line",
-      "order": 40,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Flera sätt att signera",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "BankID, rita din signatur, ett klick eller svara på ett SMS.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Mallar",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Bestäm utseende, signeringsmetod och innehåll en gång – återanvänd för varje avtal.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Följ avtalet",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Se direkt när avtalet är skickat, läst, signerat eller nekat.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Webbformulär",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Låt kunder fylla i och signera avtal själva via ett formulär på er webbplats.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c51"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.605Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-29T10:14:04.125Z"
-      },
-      "name": "Produkter",
-      "slug": "products",
-      "tagline": "Det ni säljer - med priser, moms och kategorier.",
-      "intro": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Produkter är det ni säljer. De samlas i kategorier och väljs när du skapar en order eller ett avtal. Ändrar du en produkt i efterhand påverkas inte ordrar som redan är gjorda.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "icon": "package",
-      "order": 50,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Kategorier",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Gruppera produkter och välj vilka team som ser dem och vilka orderfält som visas.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Priser per team",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Sätt olika priser för olika team när det behövs.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Produktfält",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Lägg till egen information på produkterna, fast eller ifylld av säljaren.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Snabbsök",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Tryck Shift två gånger för att hitta en produkt direkt.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c53"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.611Z"
-      },
-      "updatedAt": {
-        "$date": "2026-10-26T14:36:27.611Z"
-      },
-      "name": "Kalender",
-      "slug": "calendar",
-      "tagline": "Boka möten och se dina kollegors kalendrar.",
-      "intro": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Kalendern visar en vecka i taget med dina och dina kollegors bokningar. Klicka på en tid för att boka, koppla mötet till en kontakt eller order och få en påminnelse innan det börjar. Synka med Google Kalender eller Outlook så har du allt på ett ställe.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "icon": "calendar-days",
-      "order": 60,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Veckovy",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Se hela veckan på en gång och bläddra framåt och bakåt.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Påminnelser",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Få en notis en viss tid innan, eller vid en exakt tidpunkt.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Synk med Google & Outlook",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Dina externa möten dyker upp i SaleSys och tvärtom.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Kollegors kalendrar",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Se när kollegor är lediga. Privata möten visas bara som ”Upptagen”.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c55"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.615Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-03T11:30:48.246Z"
-      },
-      "name": "Användare",
-      "slug": "users",
-      "tagline": "Allt som berör användare, teams, roller, samt lite annat.",
-      "intro": {
-        "root": {
-          "children": [
-            {
-              "children": [
-                {
-                  "detail": 0,
-                  "format": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "text": "Här hanterar du alla som använder SaleSys. Lägg till användare, samla dem i team och ge dem roller som styr vad de får se och göra, samt lite annat.",
-                  "type": "text",
-                  "version": 1
-                }
-              ],
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "type": "paragraph",
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": ""
-            }
-          ],
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "type": "root",
-          "version": 1
-        }
-      },
-      "icon": "users",
-      "order": 70,
-      "__v": 0,
-      "content": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Team",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Gruppera säljare så att rätt personer ser rätt ringlistor, produkter och statistik.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Roller & behörigheter",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Bestäm vad varje roll får göra med ordrar, avtal, samtal, kontakter och mer.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Registreringslänkar",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Skicka en länk så att nya säljare kan skapa sitt konto själva.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "heading",
-              "tag": "h3",
-              "version": 1,
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Tvåstegsverifiering",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Skydda kontot med en extra kod via mejl eller SMS.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      }
-    }
-  ],
   "endpoints": [
     {
       "_id": {
@@ -2681,8 +1174,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara användare med dessa ID:n",
           "id": "6ae1c4e007666e3c1cfcf613"
         },
         {
@@ -2690,6 +1184,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara användare av denna typ, t.ex. standard",
           "id": "6ae1c4e007666e3c1cfcf614"
         },
         {
@@ -2697,6 +1192,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
+          "description": "Bara aktiva (true) eller inaktiva (false) användare",
           "id": "6ae1c4e007666e3c1cfcf615"
         },
         {
@@ -2704,13 +1200,15 @@
           "in": "query",
           "type": "boolean",
           "required": false,
+          "description": "Bara avstängda (true) eller inte avstängda (false) användare",
           "id": "6ae1c4e007666e3c1cfcf616"
         },
         {
           "name": "organizationIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara användare i dessa organisationer",
           "id": "6ae1c4e007666e3c1cfcf617"
         },
         {
@@ -2718,6 +1216,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal användare att hämta",
           "id": "6ae1c4e007666e3c1cfcf618"
         },
         {
@@ -2725,6 +1224,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal användare att hoppa över, för sidnumrering",
           "id": "6ae1c4e007666e3c1cfcf619"
         },
         {
@@ -2732,6 +1232,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara användare med denna referens",
           "id": "6ae1c4e007666e3c1cfcf61a"
         }
       ],
@@ -2924,8 +1425,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara team med dessa ID:n",
           "id": "6ae1c4e007666e3c1cfcf621"
         },
         {
@@ -2933,6 +1435,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara team med denna referens",
           "id": "6ae1c4e007666e3c1cfcf622"
         }
       ],
@@ -2963,8 +1466,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara projekt med dessa ID:n",
           "id": "6ae1c4e007666e3c1cfcf625"
         },
         {
@@ -2972,6 +1476,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara projekt med denna referens",
           "id": "6ae1c4e007666e3c1cfcf626"
         }
       ],
@@ -3002,8 +1507,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara roller med dessa ID:n",
           "id": "6ae1c4e007666e3c1cfcf629"
         }
       ],
@@ -3099,8 +1605,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara kontakter med dessa ID:n",
           "id": "6ae1c4e007666e3c1cfcf634"
         },
         {
@@ -3108,20 +1615,23 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara kontakter med dessa telefonnummer",
           "id": "6ae1c4e007666e3c1cfcf635"
         },
         {
           "name": "projectIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara kontakter i dessa projekt",
           "id": "6ae1c4e007666e3c1cfcf636"
         },
         {
           "name": "dialGroupId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara kontakter i denna ringlista",
           "id": "6ae1c4e007666e3c1cfcf637"
         },
         {
@@ -3129,6 +1639,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal kontakter att hämta",
           "id": "6ae1c4e007666e3c1cfcf638"
         },
         {
@@ -3136,6 +1647,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal kontakter att hoppa över, för sidnumrering",
           "id": "6ae1c4e007666e3c1cfcf639"
         },
         {
@@ -3143,6 +1655,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Fältet som kontakterna sorteras efter",
           "id": "6ae1c4e007666e3c1cfcf63a"
         },
         {
@@ -3150,6 +1663,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "asc eller desc",
           "id": "6ae1c4e007666e3c1cfcf63b"
         }
       ],
@@ -3240,6 +1754,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal kontaktfält att hämta",
           "id": "6ae1c4e007666e3c1cfcf64b"
         },
         {
@@ -3247,12 +1762,14 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal kontaktfält att hoppa över, för sidnumrering",
           "id": "6ae1c4e007666e3c1cfcf64c"
         },
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
+          "description": "Bara kontaktfält med dessa ID:n",
           "id": "6ae3528bd17e345f9af41648"
         }
       ],
@@ -3283,29 +1800,33 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara ordrar med dessa ID:n",
           "id": "6ae1c4e107666e3c1cfcf660"
         },
         {
           "name": "userId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara ordrar från denna användare",
           "id": "6ae1c4e107666e3c1cfcf661"
         },
         {
           "name": "projectId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara ordrar i detta projekt",
           "id": "6ae1c4e107666e3c1cfcf662"
         },
         {
           "name": "tagIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara ordrar med dessa taggar",
           "id": "6ae1c4e107666e3c1cfcf663"
         },
         {
@@ -3313,6 +1834,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara ordrar från denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf664"
         },
         {
@@ -3320,6 +1842,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara ordrar fram till denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf665"
         },
         {
@@ -3327,6 +1850,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal ordrar att hämta",
           "id": "6ae1c4e107666e3c1cfcf666"
         },
         {
@@ -3334,6 +1858,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal ordrar att hoppa över, för sidnumrering",
           "id": "6ae1c4e107666e3c1cfcf667"
         },
         {
@@ -3341,6 +1866,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Fältet som ordrarna sorteras efter",
           "id": "6ae1c4e107666e3c1cfcf668"
         },
         {
@@ -3348,6 +1874,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "asc eller desc",
           "id": "6ae1c4e107666e3c1cfcf669"
         },
         {
@@ -3355,6 +1882,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara testordrar (true) eller riktiga ordrar (false)",
           "id": "6ae1c4e107666e3c1cfcf66a"
         },
         {
@@ -3452,13 +1980,15 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Fältet som antalet grupperas efter",
           "id": "6ae1c4e107666e3c1cfcf670"
         },
         {
           "name": "userId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara ordrar från denna användare",
           "id": "6ae1c4e107666e3c1cfcf671"
         },
         {
@@ -3466,6 +1996,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara ordrar från denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf672"
         },
         {
@@ -3473,6 +2004,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara ordrar fram till denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf673"
         }
       ],
@@ -3568,15 +2100,17 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara avtal med dessa ID:n",
           "id": "6ae1c4e107666e3c1cfcf684"
         },
         {
           "name": "userId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara avtal från denna användare",
           "id": "6ae1c4e107666e3c1cfcf685"
         },
         {
@@ -3584,6 +2118,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara avtal med denna status, t.ex. ready eller distributed",
           "id": "6ae1c4e107666e3c1cfcf686"
         },
         {
@@ -3591,6 +2126,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara avtal från denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf687"
         },
         {
@@ -3598,6 +2134,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara avtal fram till denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf688"
         },
         {
@@ -3605,6 +2142,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal avtal att hämta",
           "id": "6ae1c4e107666e3c1cfcf689"
         },
         {
@@ -3612,6 +2150,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal avtal att hoppa över, för sidnumrering",
           "id": "6ae1c4e107666e3c1cfcf68a"
         },
         {
@@ -3619,6 +2158,7 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara testavtal (true) eller riktiga avtal (false)",
           "id": "6ae1c4e107666e3c1cfcf68b"
         }
       ],
@@ -3709,13 +2249,15 @@
           "in": "query",
           "type": "string",
           "required": false,
+          "description": "Bara avtal med dessa statusar, t.ex. signed",
           "id": "6ae1c4e107666e3c1cfcf68d"
         },
         {
           "name": "userId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara avtal från denna användare",
           "id": "6ae1c4e107666e3c1cfcf68e"
         },
         {
@@ -3723,6 +2265,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara avtal från denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf68f"
         },
         {
@@ -3730,6 +2273,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara avtal fram till denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf690"
         }
       ],
@@ -3760,15 +2304,17 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara produkter med dessa ID:n",
           "id": "6ae1c4e107666e3c1cfcf69a"
         },
         {
           "name": "categoryId",
           "in": "query",
-          "type": "ObjectId",
+          "type": "string",
           "required": false,
+          "description": "Bara produkter i denna kategori",
           "id": "6ae1c4e107666e3c1cfcf69b"
         },
         {
@@ -3776,6 +2322,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal produkter att hämta",
           "id": "6ae1c4e107666e3c1cfcf69c"
         },
         {
@@ -3783,6 +2330,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal produkter att hoppa över, för sidnumrering",
           "id": "6ae1c4e107666e3c1cfcf69d"
         }
       ],
@@ -3846,8 +2394,9 @@
         {
           "name": "userIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara händelser för dessa användare",
           "id": "6ae1c4e107666e3c1cfcf6a2"
         },
         {
@@ -3855,6 +2404,7 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara händelser från denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf6a3"
         },
         {
@@ -3862,13 +2412,15 @@
           "in": "query",
           "type": "string (date-time)",
           "required": false,
+          "description": "Bara händelser fram till denna tidpunkt",
           "id": "6ae1c4e107666e3c1cfcf6a4"
         },
         {
           "name": "projectIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
+          "description": "Bara händelser i dessa projekt",
           "id": "6ae1c4e107666e3c1cfcf6a5"
         },
         {
@@ -3876,6 +2428,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal händelser att hämta",
           "id": "6ae1c4e107666e3c1cfcf6a6"
         },
         {
@@ -3883,6 +2436,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
+          "description": "Antal händelser att hoppa över, för sidnumrering",
           "id": "6ae1c4e107666e3c1cfcf6a7"
         }
       ],
@@ -4075,9 +2629,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal med dessa ID:n.",
+          "description": "Bara samtal med dessa ID:n",
           "id": "6ae47802d5f2b840f0dc88c6"
         },
         {
@@ -4085,7 +2639,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Exkludera ids i stället för att filtrera på dem.",
+          "description": "Exkludera ids i stället för att filtrera på dem",
           "id": "6ae47802d5f2b840f0dc88c7"
         },
         {
@@ -4093,7 +2647,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Fritextsökning. Kan även skrivas som s.",
+          "description": "Fritextsökning. Kan även skrivas som s",
           "id": "6ae47802d5f2b840f0dc88c8"
         },
         {
@@ -4101,7 +2655,7 @@
           "in": "query",
           "type": "date",
           "required": false,
-          "description": "Bara samtal efter denna tidpunkt.",
+          "description": "Bara samtal efter denna tidpunkt",
           "id": "6ae47802d5f2b840f0dc88c9"
         },
         {
@@ -4109,7 +2663,7 @@
           "in": "query",
           "type": "date",
           "required": false,
-          "description": "Bara samtal före denna tidpunkt.",
+          "description": "Bara samtal före denna tidpunkt",
           "id": "6ae47802d5f2b840f0dc88ca"
         },
         {
@@ -4117,7 +2671,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Antal samtal att hämta. Högst 100.",
+          "description": "Antal samtal att hämta. Högst 100",
           "id": "6ae47802d5f2b840f0dc88cb"
         },
         {
@@ -4125,7 +2679,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Antal samtal att hoppa över, för sidnumrering.",
+          "description": "Antal samtal att hoppa över, för sidnumrering",
           "id": "6ae47802d5f2b840f0dc88cc"
         },
         {
@@ -4133,87 +2687,87 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "asc eller desc.",
+          "description": "asc eller desc",
           "id": "6ae47802d5f2b840f0dc88ce"
         },
         {
           "name": "allTagIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet har alla dessa taggar.",
+          "description": "Samtalet har alla dessa taggar",
           "id": "6ae47802d5f2b840f0dc88cf"
         },
         {
           "name": "anyTagId",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet har någon av dessa taggar.",
+          "description": "Samtalet har någon av dessa taggar",
           "id": "6ae47802d5f2b840f0dc88d0"
         },
         {
           "name": "notAnyTagId",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet har ingen av dessa taggar.",
+          "description": "Samtalet har ingen av dessa taggar",
           "id": "6ae47802d5f2b840f0dc88d1"
         },
         {
           "name": "notAllTagIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet saknar minst en av dessa taggar.",
+          "description": "Samtalet saknar minst en av dessa taggar",
           "id": "6ae47802d5f2b840f0dc88d2"
         },
         {
           "name": "userIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal från dessa användare.",
+          "description": "Bara samtal från dessa användare",
           "id": "6ae47802d5f2b840f0dc88d4"
         },
         {
           "name": "teamIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal från användare i dessa team.",
+          "description": "Bara samtal från användare i dessa team",
           "id": "6ae47802d5f2b840f0dc88d6"
         },
         {
           "name": "contactIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal till dessa kontakter.",
+          "description": "Bara samtal till dessa kontakter",
           "id": "6ae47802d5f2b840f0dc88d7"
         },
         {
           "name": "dialGroupIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal från dessa ringlistor.",
+          "description": "Bara samtal från dessa ringlistor",
           "id": "6ae47802d5f2b840f0dc88d9"
         },
         {
           "name": "projectIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal i dessa projekt.",
+          "description": "Bara samtal i dessa projekt",
           "id": "6ae47802d5f2b840f0dc88db"
         },
         {
           "name": "organizationIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal i dessa organisationer.",
+          "description": "Bara samtal i dessa organisationer",
           "id": "6ae47802d5f2b840f0dc88dd"
         },
         {
@@ -4221,7 +2775,7 @@
           "in": "query",
           "type": "integer[]",
           "required": false,
-          "description": "Bara samtal med dessa samtalsnummer.",
+          "description": "Bara samtal med dessa samtalsnummer",
           "id": "6ae47802d5f2b840f0dc88e0"
         },
         {
@@ -4229,7 +2783,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Bara samtal till dessa nummer.",
+          "description": "Bara samtal till dessa nummer",
           "id": "6ae47802d5f2b840f0dc88e2"
         },
         {
@@ -4237,7 +2791,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Bara samtal från dessa nummer.",
+          "description": "Bara samtal från dessa nummer",
           "id": "6ae47802d5f2b840f0dc88e4"
         },
         {
@@ -4245,7 +2799,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Landskod med 2 bokstäver, används för att normalisera telefonnummer, t.ex. se.",
+          "description": "Landskod med 2 bokstäver, används för att normalisera telefonnummer, t.ex. se",
           "id": "6ae47802d5f2b840f0dc88e6"
         },
         {
@@ -4253,7 +2807,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Båda parter har svarat.",
+          "description": "Båda parter har svarat",
           "id": "6ae47802d5f2b840f0dc88e7"
         },
         {
@@ -4261,7 +2815,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Samtalet är avslutat.",
+          "description": "Samtalet är avslutat",
           "id": "6ae47802d5f2b840f0dc88e8"
         },
         {
@@ -4269,7 +2823,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Kontakten har svarat. I prediktivt läge kan samtalet ha besvarats utan att en användare kopplades in.",
+          "description": "Kontakten har svarat. I prediktivt läge kan samtalet ha besvarats utan att en användare kopplades in",
           "id": "6ae47802d5f2b840f0dc88e9"
         },
         {
@@ -4277,7 +2831,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Bara inkommande (true) eller utgående (false) samtal.",
+          "description": "Bara inkommande (true) eller utgående (false) samtal",
           "id": "6ae47802d5f2b840f0dc88eb"
         },
         {
@@ -4285,7 +2839,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Bara det senaste samtalet till varje kontakt.",
+          "description": "Bara det senaste samtalet till varje kontakt",
           "id": "6ae47802d5f2b840f0dc88ec"
         },
         {
@@ -4293,7 +2847,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Ringlistans läge: sequential, predictive, single eller none.",
+          "description": "Ringlistans läge: sequential, predictive, single eller none",
           "id": "6ae47802d5f2b840f0dc88f0"
         },
         {
@@ -4301,7 +2855,7 @@
           "in": "query",
           "type": "boolean eller number",
           "required": false,
-          "description": "Filtrera på röstbrevlåda. Se voicemailHangUpThresholdId på ringlistan.",
+          "description": "Filtrera på röstbrevlåda. Se voicemailHangUpThresholdId på ringlistan",
           "id": "6ae47802d5f2b840f0dc88f2"
         },
         {
@@ -4309,7 +2863,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Minsta tid som samtalet var kopplat.",
+          "description": "Minsta tid som samtalet var kopplat",
           "id": "6ae47802d5f2b840f0dc88f4"
         },
         {
@@ -4317,7 +2871,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Längsta tid som samtalet var kopplat.",
+          "description": "Längsta tid som samtalet var kopplat",
           "id": "6ae47802d5f2b840f0dc88f5"
         },
         {
@@ -4325,7 +2879,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Minsta totala längd.",
+          "description": "Minsta totala längd",
           "id": "6ae47802d5f2b840f0dc88f6"
         },
         {
@@ -4333,7 +2887,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Längsta totala längd.",
+          "description": "Längsta totala längd",
           "id": "6ae47802d5f2b840f0dc88f7"
         },
         {
@@ -4341,7 +2895,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Varför samtalet avslutades: heartbeatTimedOut, callAction, voicemail, noPredictiveModeUsers, other, contactHangUp, userHangUpNormal, userHangUpCohearing, userAnswerInboundCall, userLeavePredictiveQueue, userDistributedOffer eller userOther.",
+          "description": "Varför samtalet avslutades: heartbeatTimedOut, callAction, voicemail, noPredictiveModeUsers, other, contactHangUp, userHangUpNormal, userHangUpCohearing, userAnswerInboundCall, userLeavePredictiveQueue, userDistributedOffer eller userOther",
           "id": "6ae47802d5f2b840f0dc88f8"
         },
         {
@@ -4349,7 +2903,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Borttagna samtal: true, false eller any.",
+          "description": "Borttagna samtal: true, false eller any",
           "id": "6ae47802d5f2b840f0dc88fa"
         }
       ],
@@ -4379,9 +2933,9 @@
         {
           "name": "ids",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal med dessa ID:n.",
+          "description": "Bara samtal med dessa ID:n",
           "id": "6ae47b2af7fa9963f48189dd"
         },
         {
@@ -4389,7 +2943,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Exkludera ids i stället för att filtrera på dem.",
+          "description": "Exkludera ids i stället för att filtrera på dem",
           "id": "6ae47b2af7fa9963f48189de"
         },
         {
@@ -4397,7 +2951,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Fritextsökning. Kan även skrivas som s.",
+          "description": "Fritextsökning. Kan även skrivas som s",
           "id": "6ae47b2af7fa9963f48189df"
         },
         {
@@ -4405,7 +2959,7 @@
           "in": "query",
           "type": "date",
           "required": false,
-          "description": "Bara samtal efter denna tidpunkt.",
+          "description": "Bara samtal efter denna tidpunkt",
           "id": "6ae47b2af7fa9963f48189e0"
         },
         {
@@ -4413,7 +2967,7 @@
           "in": "query",
           "type": "date",
           "required": false,
-          "description": "Bara samtal före denna tidpunkt.",
+          "description": "Bara samtal före denna tidpunkt",
           "id": "6ae47b2af7fa9963f48189e1"
         },
         {
@@ -4421,7 +2975,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Antal samtal att hämta. Högst 100.",
+          "description": "Antal samtal att hämta. Högst 100",
           "id": "6ae47b2af7fa9963f48189e2"
         },
         {
@@ -4429,7 +2983,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Antal samtal att hoppa över, för sidnumrering.",
+          "description": "Antal samtal att hoppa över, för sidnumrering",
           "id": "6ae47b2af7fa9963f48189e3"
         },
         {
@@ -4437,87 +2991,87 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "asc eller desc.",
+          "description": "asc eller desc",
           "id": "6ae47b2af7fa9963f48189e4"
         },
         {
           "name": "allTagIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet har alla dessa taggar.",
+          "description": "Samtalet har alla dessa taggar",
           "id": "6ae47b2af7fa9963f48189e5"
         },
         {
           "name": "anyTagId",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet har någon av dessa taggar.",
+          "description": "Samtalet har någon av dessa taggar",
           "id": "6ae47b2af7fa9963f48189e6"
         },
         {
           "name": "notAnyTagId",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet har ingen av dessa taggar.",
+          "description": "Samtalet har ingen av dessa taggar",
           "id": "6ae47b2af7fa9963f48189e7"
         },
         {
           "name": "notAllTagIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Samtalet saknar minst en av dessa taggar.",
+          "description": "Samtalet saknar minst en av dessa taggar",
           "id": "6ae47b2af7fa9963f48189e8"
         },
         {
           "name": "userIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal från dessa användare.",
+          "description": "Bara samtal från dessa användare",
           "id": "6ae47b2af7fa9963f48189e9"
         },
         {
           "name": "teamIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal från användare i dessa team.",
+          "description": "Bara samtal från användare i dessa team",
           "id": "6ae47b2af7fa9963f48189ea"
         },
         {
           "name": "contactIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal till dessa kontakter.",
+          "description": "Bara samtal till dessa kontakter",
           "id": "6ae47b2af7fa9963f48189eb"
         },
         {
           "name": "dialGroupIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal från dessa ringlistor.",
+          "description": "Bara samtal från dessa ringlistor",
           "id": "6ae47b2af7fa9963f48189ec"
         },
         {
           "name": "projectIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal i dessa projekt.",
+          "description": "Bara samtal i dessa projekt",
           "id": "6ae47b2af7fa9963f48189ed"
         },
         {
           "name": "organizationIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara samtal i dessa organisationer.",
+          "description": "Bara samtal i dessa organisationer",
           "id": "6ae47b2af7fa9963f48189ee"
         },
         {
@@ -4525,7 +3079,7 @@
           "in": "query",
           "type": "integer[]",
           "required": false,
-          "description": "Bara samtal med dessa samtalsnummer.",
+          "description": "Bara samtal med dessa samtalsnummer",
           "id": "6ae47b2af7fa9963f48189ef"
         },
         {
@@ -4533,7 +3087,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Bara samtal till dessa nummer.",
+          "description": "Bara samtal till dessa nummer",
           "id": "6ae47b2af7fa9963f48189f0"
         },
         {
@@ -4541,7 +3095,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Bara samtal från dessa nummer.",
+          "description": "Bara samtal från dessa nummer",
           "id": "6ae47b2af7fa9963f48189f1"
         },
         {
@@ -4549,7 +3103,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Landskod med 2 bokstäver, används för att normalisera telefonnummer, t.ex. se.",
+          "description": "Landskod med 2 bokstäver, används för att normalisera telefonnummer, t.ex. se",
           "id": "6ae47b2af7fa9963f48189f2"
         },
         {
@@ -4557,7 +3111,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Båda parter har svarat.",
+          "description": "Båda parter har svarat",
           "id": "6ae47b2af7fa9963f48189f3"
         },
         {
@@ -4565,7 +3119,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Samtalet är avslutat.",
+          "description": "Samtalet är avslutat",
           "id": "6ae47b2af7fa9963f48189f4"
         },
         {
@@ -4573,7 +3127,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Kontakten har svarat. I prediktivt läge kan samtalet ha besvarats utan att en användare kopplades in.",
+          "description": "Kontakten har svarat. I prediktivt läge kan samtalet ha besvarats utan att en användare kopplades in",
           "id": "6ae47b2af7fa9963f48189f5"
         },
         {
@@ -4581,7 +3135,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Bara inkommande (true) eller utgående (false) samtal.",
+          "description": "Bara inkommande (true) eller utgående (false) samtal",
           "id": "6ae47b2af7fa9963f48189f6"
         },
         {
@@ -4589,7 +3143,7 @@
           "in": "query",
           "type": "boolean",
           "required": false,
-          "description": "Bara det senaste samtalet till varje kontakt.",
+          "description": "Bara det senaste samtalet till varje kontakt",
           "id": "6ae47b2af7fa9963f48189f7"
         },
         {
@@ -4597,7 +3151,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Ringlistans läge: sequential, predictive, single eller none.",
+          "description": "Ringlistans läge: sequential, predictive, single eller none",
           "id": "6ae47b2af7fa9963f48189f8"
         },
         {
@@ -4605,7 +3159,7 @@
           "in": "query",
           "type": "boolean eller number",
           "required": false,
-          "description": "Filtrera på röstbrevlåda. Se voicemailHangUpThresholdId på ringlistan.",
+          "description": "Filtrera på röstbrevlåda. Se voicemailHangUpThresholdId på ringlistan",
           "id": "6ae47b2af7fa9963f48189f9"
         },
         {
@@ -4613,7 +3167,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Minsta tid som samtalet var kopplat.",
+          "description": "Minsta tid som samtalet var kopplat",
           "id": "6ae47b2af7fa9963f48189fa"
         },
         {
@@ -4621,7 +3175,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Längsta tid som samtalet var kopplat.",
+          "description": "Längsta tid som samtalet var kopplat",
           "id": "6ae47b2af7fa9963f48189fb"
         },
         {
@@ -4629,7 +3183,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Minsta totala längd.",
+          "description": "Minsta totala längd",
           "id": "6ae47b2af7fa9963f48189fc"
         },
         {
@@ -4637,7 +3191,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Längsta totala längd.",
+          "description": "Längsta totala längd",
           "id": "6ae47b2af7fa9963f48189fd"
         },
         {
@@ -4645,7 +3199,7 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Varför samtalet avslutades: heartbeatTimedOut, callAction, voicemail, noPredictiveModeUsers, other, contactHangUp, userHangUpNormal, userHangUpCohearing, userAnswerInboundCall, userLeavePredictiveQueue, userDistributedOffer eller userOther.",
+          "description": "Varför samtalet avslutades: heartbeatTimedOut, callAction, voicemail, noPredictiveModeUsers, other, contactHangUp, userHangUpNormal, userHangUpCohearing, userAnswerInboundCall, userLeavePredictiveQueue, userDistributedOffer eller userOther",
           "id": "6ae47b2af7fa9963f48189fe"
         },
         {
@@ -4653,7 +3207,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Borttagna samtal: true, false eller any.",
+          "description": "Borttagna samtal: true, false eller any",
           "id": "6ae47b2af7fa9963f48189ff"
         }
       ],
@@ -4683,15 +3237,17 @@
         {
           "name": "id",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Ringlistans ID",
           "id": "6ae1c885597b815580b92a1a"
         },
         {
           "name": "contactIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": true,
+          "description": "Kontakterna som ska tas bort från ringlistan",
           "id": "6ae1c885597b815580b92a1b"
         }
       ],
@@ -4732,15 +3288,15 @@
           "in": "query",
           "type": "string[]",
           "required": false,
-          "description": "Bara dessa kontakter. Kan även skrivas som contactId.",
+          "description": "Bara dessa kontakter. Kan även skrivas som contactId",
           "id": "6ae4814918c2907b2407ffca"
         },
         {
           "name": "dialGroupIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara kontakter i dessa ringlistor. Kan även skrivas som dialGroupId.",
+          "description": "Bara kontakter i dessa ringlistor. Kan även skrivas som dialGroupId",
           "id": "6ae4814918c2907b2407ffcb"
         },
         {
@@ -4748,7 +3304,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Kontakten är reserverad, dvs. någon ringer den just nu: true, false eller any.",
+          "description": "Kontakten är reserverad, dvs. någon ringer den just nu: true, false eller any",
           "id": "6ae4814918c2907b2407ffcc"
         },
         {
@@ -4756,7 +3312,7 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Kontakten är i karantän och ska ringas upp senare: true, false eller any.",
+          "description": "Kontakten är i karantän och ska ringas upp senare: true, false eller any",
           "id": "6ae4814918c2907b2407ffcd"
         },
         {
@@ -4764,15 +3320,15 @@
           "in": "query",
           "type": "string",
           "required": false,
-          "description": "Kontakten finns i en spärrlista: true, false eller any.",
+          "description": "Kontakten finns i en spärrlista: true, false eller any",
           "id": "6ae4814918c2907b2407ffcf"
         },
         {
           "name": "excludeListIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
-          "description": "Bara kontakter som finns i dessa spärrlistor.",
+          "description": "Bara kontakter som finns i dessa spärrlistor",
           "id": "6ae4814918c2907b2407ffd0"
         },
         {
@@ -4780,7 +3336,7 @@
           "in": "query",
           "type": "date",
           "required": false,
-          "description": "Bara kontakter som lades till i ringlistan efter denna tidpunkt.",
+          "description": "Bara kontakter som lades till i ringlistan efter denna tidpunkt",
           "id": "6ae4814918c2907b2407ffd2"
         },
         {
@@ -4788,7 +3344,7 @@
           "in": "query",
           "type": "date",
           "required": false,
-          "description": "Bara kontakter som lades till i ringlistan före denna tidpunkt.",
+          "description": "Bara kontakter som lades till i ringlistan före denna tidpunkt",
           "id": "6ae4814918c2907b2407ffd3"
         },
         {
@@ -4796,7 +3352,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Antal kontakter att hämta, 0–100. Kan även skrivas som limit.",
+          "description": "Antal kontakter att hämta, 0–100. Kan även skrivas som limit",
           "id": "6ae4814918c2907b2407ffd4"
         },
         {
@@ -4804,7 +3360,7 @@
           "in": "query",
           "type": "integer",
           "required": false,
-          "description": "Antal kontakter att hoppa över, för sidnumrering.",
+          "description": "Antal kontakter att hoppa över, för sidnumrering",
           "id": "6ae4814918c2907b2407ffd5"
         }
       ],
@@ -4942,8 +3498,9 @@
         {
           "name": "offerIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": true,
+          "description": "Avtalen vars dokument ska hämtas",
           "id": "6ae1c885597b815580b92a2a"
         }
       ],
@@ -5156,15 +3713,7 @@
       "method": "POST",
       "path": "/api/orders/after-order-work-v1",
       "summary": "Skapa ett orderarbete",
-      "parameters": [
-        {
-          "name": "id",
-          "in": "path",
-          "type": "ObjectId",
-          "required": true,
-          "id": "6ae1c885597b815580b92a33"
-        }
-      ],
+      "parameters": [],
       "group": "After order work",
       "order": 1510.01,
       "__v": 0,
@@ -6539,6 +5088,144 @@
           "version": 1
         }
       }
+    }
+  ],
+  "api-categories": [
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c41"
+      },
+      "name": "Samtal",
+      "slug": "dial",
+      "description": "Samtal, SMS, samtalsarbeten, ringlistor, och e-post",
+      "icon": "phone-call",
+      "order": 10,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:06.104Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c4b"
+      },
+      "name": "Kontakter",
+      "slug": "contacts",
+      "description": "Kontakter och kontaktfält",
+      "icon": "contact",
+      "order": 20,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:09.817Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c4d"
+      },
+      "name": "Ordrar",
+      "slug": "orders",
+      "description": "Ordrar, orderarbeten och orderfält",
+      "icon": "shopping-cart",
+      "order": 30,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:13.910Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c4f"
+      },
+      "name": "Avtal",
+      "slug": "offers",
+      "description": "Avtal och webbformulär",
+      "icon": "pen-line",
+      "order": 40,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:17.839Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c51"
+      },
+      "name": "Produkter",
+      "slug": "products",
+      "description": "Produkter, produktkategorier och produktfält",
+      "icon": "package",
+      "order": 50,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:23.183Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c53"
+      },
+      "name": "Kalender",
+      "slug": "calendar",
+      "description": "Kalenderhändelser",
+      "icon": "calendar-days",
+      "order": 60,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:27.043Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6adf656b8107051a9a733c55"
+      },
+      "name": "Användare",
+      "slug": "users",
+      "description": "Användare, teams, projekt, roller, filer, notiser och vyer",
+      "icon": "users",
+      "order": 70,
+      "createdAt": {
+        "$date": "2026-11-17T10:42:44.756Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:02:31.613Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6afc32f23728e853af8f542d"
+      },
+      "createdAt": {
+        "$date": "2026-11-17T10:56:50.715Z"
+      },
+      "updatedAt": {
+        "$date": "2026-11-17T11:01:54.372Z"
+      },
+      "name": "Händelser",
+      "slug": "events",
+      "description": "Webhooks",
+      "icon": "webhook",
+      "order": 80,
+      "__v": 0
     }
   ],
   "articles": [
@@ -29767,113 +28454,6 @@
                   "mode": "normal",
                   "style": "",
                   "text": "Guider och svar för allt du gör i SaleSys",
-                  "type": "text",
-                  "version": 1
-                }
-              ],
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "type": "paragraph",
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": ""
-            }
-          ],
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "type": "root",
-          "version": 1
-        }
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "6adf656b8107051a9a733c62"
-      },
-      "createdAt": {
-        "$date": "2026-10-26T14:36:27.672Z"
-      },
-      "updatedAt": {
-        "$date": "2026-11-02T12:51:21.185Z"
-      },
-      "globalType": "services-page",
-      "lead": {
-        "root": {
-          "type": "root",
-          "direction": "ltr",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
-              "direction": "ltr",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": "",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Välj en funktion för att se vad den gör och hur du kommer igång.",
-                  "format": 0,
-                  "detail": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "developerNote": {
-        "root": {
-          "children": [
-            {
-              "children": [
-                {
-                  "detail": 0,
-                  "format": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "text": "Vill du koppla ihop den här funktionen med ett annat system? Se sidan för ",
-                  "type": "text",
-                  "version": 1
-                },
-                {
-                  "children": [
-                    {
-                      "detail": 0,
-                      "format": 0,
-                      "mode": "normal",
-                      "style": "",
-                      "text": "API-referens",
-                      "type": "text",
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "format": "",
-                  "indent": 0,
-                  "type": "link",
-                  "version": 3,
-                  "fields": {
-                    "url": "https://docs.salesys.io/api-reference",
-                    "linkType": "custom"
-                  },
-                  "id": "6ae887210e0f058f121880fc"
-                },
-                {
-                  "detail": 0,
-                  "format": 0,
-                  "mode": "normal",
-                  "style": "",
-                  "text": ".",
                   "type": "text",
                   "version": 1
                 }

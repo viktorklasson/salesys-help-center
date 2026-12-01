@@ -29,10 +29,10 @@ export const dynamic = 'force-dynamic';
 type Props = { params: Promise<{ slug: string }> };
 
 const PARAMETER_LOCATION = {
-  path: 'Sökväg',
-  query: 'Query',
-  header: 'Header',
-  body: 'Body',
+  path: 'sökväg',
+  query: 'query',
+  header: 'header',
+  body: 'body',
 } as const;
 
 type Parameter = NonNullable<Endpoint['parameters']>[number];
@@ -48,12 +48,12 @@ const ParameterList = ({ params }: { params?: Parameter[] }) => {
         {params.map((param) => (
           <div key={param.id}>
             <dt>
-              <code>{param.name}</code>
               {param.type && <span className="param-type">{param.type}</span>}
-              <span className="param-in">{PARAMETER_LOCATION[param.in]}</span>
-              {param.required && <span className="param-required">Obligatorisk</span>}
+              <code>{param.name}</code>
+              <span className="param-in">({PARAMETER_LOCATION[param.in]}):</span>
+              {param.description && <dd>{param.description}</dd>}
+              {param.required && <span className="param-required">(obligatorisk)</span>}
             </dt>
-            {param.description && <dd>{param.description}</dd>}
           </div>
         ))}
       </dl>
@@ -153,7 +153,7 @@ const Method = ({ method }: { method: Endpoint['method'] }) => (
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = await getApiCategory((await params).slug);
-  return { title: category ? `${category.name} – API | SaleSys Docs` : 'SaleSys Docs' };
+  return { title: category ? `${category.name} - API | SaleSys Docs` : 'SaleSys Docs' };
 }
 
 export default async function Page({ params }: Props) {

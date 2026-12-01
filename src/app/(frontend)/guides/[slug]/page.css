@@ -4,6 +4,8 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 24px;
+  /* The guide text follows right after, so less room than below other pages' headers */
+  padding-bottom: 32px;
 
   @media (max-width: 767px) {
     flex-direction: column;
