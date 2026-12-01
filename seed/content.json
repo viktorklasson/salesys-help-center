@@ -2753,7 +2753,7 @@
         "$date": "2026-10-28T09:48:16.675Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.072Z"
+        "$date": "2026-12-01T09:12:10.314Z"
       },
       "method": "GET",
       "path": "/api/users/users-v1/<userId>",
@@ -2762,8 +2762,9 @@
         {
           "name": "userId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Användarens ID",
           "id": "6ae1c4e007666e3c1cfcf61b"
         }
       ],
@@ -2785,7 +2786,7 @@
         "$date": "2026-10-28T09:48:16.680Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T09:33:26.120Z"
+        "$date": "2026-12-01T08:59:11.343Z"
       },
       "method": "PUT",
       "path": "/api/users/users-v1/<userId>",
@@ -2794,73 +2795,10 @@
         {
           "name": "userId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
-          "id": "6ae1c4e007666e3c1cfcf61c"
-        },
-        {
-          "name": "fullName",
-          "in": "body",
-          "type": "string",
-          "required": false,
-          "description": "Fullständigt namn.",
-          "id": "6ae2f73f1177805f7c1b92b8"
-        },
-        {
-          "name": "username",
-          "in": "body",
-          "type": "string",
-          "required": false,
-          "description": "Användarnamn.",
-          "id": "6ae2f73f1177805f7c1b92b9"
-        },
-        {
-          "name": "alias",
-          "in": "body",
-          "type": "string",
-          "required": false,
-          "description": "Visningsnamn. Kan vara null.",
-          "id": "6ae2f73f1177805f7c1b92ba"
-        },
-        {
-          "name": "email",
-          "in": "body",
-          "type": "string (email)",
-          "required": false,
-          "description": "E-postadress. Kan vara null.",
-          "id": "6ae2f73f1177805f7c1b92bb"
-        },
-        {
-          "name": "phone",
-          "in": "body",
-          "type": "string (telefonnummer)",
-          "required": false,
-          "description": "Telefonnummer. Kan vara null.",
-          "id": "6ae2f73f1177805f7c1b92bc"
-        },
-        {
-          "name": "personId",
-          "in": "body",
-          "type": "string",
-          "required": false,
-          "description": "Personnummer. Kan vara null.",
-          "id": "6ae2f73f1177805f7c1b92bd"
-        },
-        {
-          "name": "teamId",
-          "in": "body",
-          "type": "ObjectId",
-          "required": false,
-          "description": "Teamet användaren tillhör. Kan vara null.",
-          "id": "6ae2f73f1177805f7c1b92bf"
-        },
-        {
-          "name": "roleIds",
-          "in": "body",
-          "type": "ObjectId[]",
-          "required": false,
-          "description": "Användarens roller.",
-          "id": "6ae2f73f1177805f7c1b92c1"
+          "description": "Användarens ID",
+          "id": "6b0e8c524da63de2a4ae87b9"
         }
       ],
       "responseExample": "{\n  \"recordId\": \"64a1b2c3d4e5f6a7b8c9d0e1\"\n}",
@@ -2868,10 +2806,42 @@
       "deprecated": false,
       "order": 140,
       "__v": 0,
-      "requestBody": "{\n  \"fullName\": \"Test Testson\"\n}",
+      "requestBody": "{\n  // Fullständigt namn.\n  \"fullName\": \"string\",\n\n  // Användarnamn.\n  \"username\": \"string\",\n\n  // Visningsnamn. Kan vara null.\n  \"alias\": \"string\",\n\n  // E-postadress. Kan vara null.\n  \"email\": \"string\",\n\n  // Telefonnummer. Kan vara null.\n  \"phone\": \"string\",\n\n  // Personnummer. Kan vara null.\n  \"personId\": \"string\",\n\n  // Teamet användaren tillhör. Kan vara null.\n  \"teamId\": \"ObjectId\",\n\n  // Användarens roller.\n  \"roleIds\": [\"ObjectId\"]\n}",
       "url": "/api-reference/users#put-api-users-users-v1-userid",
       "category": {
         "$oid": "6adf656b8107051a9a733c55"
+      },
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/users/users-v1/<userId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"fullName\": \"Test Testson\"\r\n  }'",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
       }
     },
     {
@@ -2882,7 +2852,7 @@
         "$date": "2026-10-28T09:48:16.686Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.107Z"
+        "$date": "2026-12-01T09:12:29.078Z"
       },
       "method": "DELETE",
       "path": "/api/users/users-v1/<userId>",
@@ -2891,8 +2861,9 @@
         {
           "name": "userId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Användarens ID",
           "id": "6ae1c4e007666e3c1cfcf61d"
         }
       ],
@@ -3054,7 +3025,7 @@
         "$date": "2026-10-28T09:48:16.797Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.156Z"
+        "$date": "2026-12-01T08:59:31.134Z"
       },
       "method": "PUT",
       "path": "/api/users/user-roles-v1/<roleId>",
@@ -3063,8 +3034,9 @@
         {
           "name": "roleId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Rollens ID",
           "id": "6ae1c4e007666e3c1cfcf62a"
         }
       ],
@@ -3072,10 +3044,42 @@
       "deprecated": false,
       "order": 340,
       "__v": 0,
-      "requestBody": "{\n  // Alla fält är valfria – skicka ett, några eller alla.\n\n  // Rollens namn. Får inte vara tomt.\n  \"name\": \"Säljare\",\n\n  // Behörigheter som rollen ger.\n  \"rights\": [\"OrdersCreate\", \"ContactsGetAll\"],\n\n  // Vilka teams kalendrar rollen kan se.\n  \"calendarAccess\": [{ \"teamId\": \"64a1b2c3d4e5f6a7b8c9d0e1\" }],\n\n  // Funktioner som rollen har tillgång till.\n  \"features\": [\"calls\", \"offers\"],\n\n  // Sidan som öppnas efter inloggning. Kan vara null.\n  \"homepage\": \"/orders\",\n\n  // Prioritet om flera roller har en startsida. Kan vara null.\n  \"homepagePriority\": 1\n}",
+      "requestBody": "{\n  // Rollens namn. Får inte vara tomt.\n  \"name\": \"Säljare\",\n\n  // Behörigheter som rollen ger.\n  \"rights\": [\"OrdersCreate\", \"ContactsGetAll\"],\n\n  // Vilka teams kalendrar rollen kan se.\n  \"calendarAccess\": [{ \"teamId\": \"64a1b2c3d4e5f6a7b8c9d0e1\" }],\n\n  // Funktioner som rollen har tillgång till.\n  \"features\": [\"calls\", \"offers\"],\n\n  // Sidan som öppnas efter inloggning. Kan vara null.\n  \"homepage\": \"/orders\",\n\n  // Prioritet om flera roller har en startsida. Kan vara null.\n  \"homepagePriority\": 1\n}",
       "url": "/api-reference/users#put-api-users-user-roles-v1-roleid",
       "category": {
         "$oid": "6adf656b8107051a9a733c55"
+      },
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/users/user-roles-v1/<roleId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"features\": [\r\n      \"calls\",\r\n      \"offers\"\r\n    ]\r\n  }'",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
       }
     },
     {
@@ -3192,7 +3196,7 @@
         "$date": "2026-10-28T09:48:16.886Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.208Z"
+        "$date": "2026-12-01T09:09:09.228Z"
       },
       "method": "GET",
       "path": "/api/contacts/contacts-v1/<contactId>",
@@ -3201,8 +3205,9 @@
         {
           "name": "contactId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Kontaktens ID",
           "id": "6ae1c4e007666e3c1cfcf640"
         }
       ],
@@ -3378,7 +3383,7 @@
         "$date": "2026-10-28T09:48:17.045Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.247Z"
+        "$date": "2026-12-01T09:10:24.415Z"
       },
       "method": "GET",
       "path": "/api/orders/orders-v3/<orderId>",
@@ -3387,8 +3392,9 @@
         {
           "name": "orderId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Orderns ID",
           "id": "6ae1c4e107666e3c1cfcf66c"
         }
       ],
@@ -3488,7 +3494,7 @@
         "$date": "2026-10-28T09:48:17.077Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T09:45:18.046Z"
+        "$date": "2026-12-01T09:05:04.355Z"
       },
       "method": "PUT",
       "path": "/api/orders/orders-v2/<orderId>",
@@ -3497,8 +3503,9 @@
         {
           "name": "orderId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Orderns ID",
           "id": "6ae1c4e107666e3c1cfcf679"
         }
       ],
@@ -3506,10 +3513,42 @@
       "deprecated": false,
       "order": 860,
       "__v": 0,
-      "requestBody": "{\n  // Alla fält är valfria - skicka ett, några eller alla.\n\n  // Ersätter alla taggar på ordern\n  \"tagIds\": [\n\t\"6ae32f1c93ffe8dfeb426af2\",\n\t\"6ae32f22e22e8364fce57da4\"\n  ],\n\n  // Lista över tagg-ID:n att lägga till (behåller befintliga taggar)\n  \"addTagIds\": [\n    \"6643a1b8c2d4e5f607182960\",\n    \"6643a1b8c2d4e5f607182961\"\n  ],\n\n  // Lista över tagg-ID:n som ska tas bort från ordern\n  \"removeTagIds\": [\n    \"6643a1b8c2d4e5f607182962\"\n  ],\n\n  // Ersätter orderns fält\n  \"replaceFields\": [\n    {\n      \"fieldId\": \"6643a1b8c2d4e5f607182963\",\n      \"value\": \"Ja\"\n    },\n    {\n      \"fieldId\": \"6643a1b8c2d4e5f607182964\",\n      \"value\": \"Anna Lindgren\"\n    }\n  ],\n\n  // Ersätter alla produkter på ordern\n  \"products\": [\n    {\n      \"productId\": \"6643a1b8c2d4e5f607182965\",\n      \"quantity\": \"3\",\n      \"price\": \"3490.00\",\n      \"salaryBasis\": \"300.00\",\n      \"vat\": \"25\"\n    }\n  ],\n\n  // Ytterligare produkter som läggs till utöver de befintliga\n  \"addProducts\": [\n    {\n      \"productId\": \"6643a1b8c2d4e5f607182966\",\n      \"quantity\": \"1\",\n      \"price\": \"1290.00\",\n      \"salaryBasis\": \"150.00\",\n      \"vat\": \"25\"\n    }\n  ],\n\n  // Lista över produkt-ID:n som ska tas bort från ordern\n  \"removeProductIds\": [\n    \"6643a1b8c2d4e5f607182967\"\n  ],\n  \n  // Användare som står på ordern.\n  \"userId\": \"6643a1b8c2d4e5f607182968\",\n\n  // Projekt för ordern.\n  \"projectId\": \"6643a1b8c2d4e5f607182969\"\n}",
+      "requestBody": "{\n  // Ersätter alla taggar på ordern\n  \"tagIds\": [\n\t\"6ae32f1c93ffe8dfeb426af2\",\n\t\"6ae32f22e22e8364fce57da4\"\n  ],\n\n  // Lista över tagg-ID:n att lägga till (behåller befintliga taggar)\n  \"addTagIds\": [\n    \"6643a1b8c2d4e5f607182960\",\n    \"6643a1b8c2d4e5f607182961\"\n  ],\n\n  // Lista över tagg-ID:n som ska tas bort från ordern\n  \"removeTagIds\": [\n    \"6643a1b8c2d4e5f607182962\"\n  ],\n\n  // Ersätter orderns fält\n  \"replaceFields\": [\n    {\n      \"fieldId\": \"6643a1b8c2d4e5f607182963\",\n      \"value\": \"Ja\"\n    },\n    {\n      \"fieldId\": \"6643a1b8c2d4e5f607182964\",\n      \"value\": \"Anna Lindgren\"\n    }\n  ],\n\n  // Ersätter alla produkter på ordern\n  \"products\": [\n    {\n      \"productId\": \"6643a1b8c2d4e5f607182965\",\n      \"quantity\": \"3\",\n      \"price\": \"3490.00\",\n      \"salaryBasis\": \"300.00\",\n      \"vat\": \"25\"\n    }\n  ],\n\n  // Ytterligare produkter som läggs till utöver de befintliga\n  \"addProducts\": [\n    {\n      \"productId\": \"6643a1b8c2d4e5f607182966\",\n      \"quantity\": \"1\",\n      \"price\": \"1290.00\",\n      \"salaryBasis\": \"150.00\",\n      \"vat\": \"25\"\n    }\n  ],\n\n  // Lista över produkt-ID:n som ska tas bort från ordern\n  \"removeProductIds\": [\n    \"6643a1b8c2d4e5f607182967\"\n  ],\n  \n  // Användare som står på ordern.\n  \"userId\": \"6643a1b8c2d4e5f607182968\",\n\n  // Projekt för ordern.\n  \"projectId\": \"6643a1b8c2d4e5f607182969\"\n}",
       "url": "/api-reference/orders#put-api-orders-orders-v2-orderid",
       "category": {
         "$oid": "6adf656b8107051a9a733c4d"
+      },
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/orders/orders-v2/<orderId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"addTagIds\": [\r\n      \"6643a1b8c2d4e5f607182960\"\r\n    ]\r\n  }'",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
       }
     },
     {
@@ -3626,7 +3665,7 @@
         "$date": "2026-10-28T09:48:17.125Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.309Z"
+        "$date": "2026-12-01T09:11:09.799Z"
       },
       "method": "GET",
       "path": "/api/offers/offers-v2/<offerId>",
@@ -3635,8 +3674,9 @@
         {
           "name": "offerId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Avtalets ID",
           "id": "6ae1c4e107666e3c1cfcf68c"
         }
       ],
@@ -3764,7 +3804,7 @@
         "$date": "2026-10-28T09:48:17.187Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.342Z"
+        "$date": "2026-12-01T09:11:38.143Z"
       },
       "method": "GET",
       "path": "/api/products/products-v1/<productId>",
@@ -3773,8 +3813,9 @@
         {
           "name": "productId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Produktens ID",
           "id": "6ae1c4e107666e3c1cfcf69e"
         }
       ],
@@ -3972,17 +4013,18 @@
         "$date": "2026-10-28T10:03:49.275Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.445Z"
+        "$date": "2026-12-01T09:06:06.361Z"
       },
       "method": "GET",
       "path": "/api/dial/calls-v1/<callId>/recording.wav",
       "summary": "Hämta en samtalsinspelning",
       "parameters": [
         {
-          "name": "id",
+          "name": "callId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Samtalets ID",
           "id": "6ae1c885597b815580b92a15"
         }
       ],
@@ -4671,23 +4713,24 @@
         "$date": "2026-10-28T10:03:49.314Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.505Z"
+        "$date": "2026-12-01T09:07:36.662Z"
       },
       "method": "GET",
       "path": "/api/dial/dial-group-contacts-v1/<dialGroupId>",
       "summary": "Hämta kontakter i en ringlista",
       "parameters": [
         {
-          "name": "id",
+          "name": "dialGroupId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Ringlistans ID",
           "id": "6ae1c885597b815580b92a1c"
         },
         {
           "name": "contactIds",
           "in": "query",
-          "type": "ObjectId[]",
+          "type": "string[]",
           "required": false,
           "description": "Bara dessa kontakter. Kan även skrivas som contactId.",
           "id": "6ae4814918c2907b2407ffca"
@@ -4782,17 +4825,18 @@
         "$date": "2026-10-28T10:03:49.320Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.516Z"
+        "$date": "2026-12-01T09:08:03.612Z"
       },
       "method": "POST",
       "path": "/api/dial/dial-group-contacts-v1/<dialGroupId>",
       "summary": "Lägg till kontakter i en ringlista",
       "parameters": [
         {
-          "name": "id",
+          "name": "dialGroupId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Ringlistans ID",
           "id": "6ae1c885597b815580b92a1d"
         }
       ],
@@ -4836,17 +4880,18 @@
         "$date": "2026-10-28T10:03:49.331Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.532Z"
+        "$date": "2026-12-01T09:08:34.457Z"
       },
       "method": "GET",
       "path": "/api/dial/dial-groups-v2/<dialGroupId>",
       "summary": "Hämta en ringlista",
       "parameters": [
         {
-          "name": "id",
+          "name": "dialGroupId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Ringlistans ID",
           "id": "6ae1c885597b815580b92a1e"
         }
       ],
@@ -5005,24 +5050,25 @@
         "$date": "2026-10-28T10:03:49.454Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T09:43:21.510Z"
+        "$date": "2026-12-01T09:02:17.456Z"
       },
       "method": "PUT",
       "path": "/api/offers/web-forms-v1/<webFormId>",
       "summary": "Uppdatera ett webbformulär",
       "parameters": [
         {
-          "name": "id",
+          "name": "webFormId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Webbformulärets ID",
           "id": "6ae1c885597b815580b92a2e"
         }
       ],
       "group": "Web forms",
       "order": 1500,
       "__v": 0,
-      "requestBody": "{\n  // Alla fält är valfria – skicka bara de du vill ändra.\n\n  // Webbformulärets namn.\n  \"name\": \"Elavtal 2026\",\n\n  // Säljaren som avtalen kopplas till. OBS: allowUserId måste vara true.\n  \"userId\": \"64a1b2c3d4e5f6a7b8c9d0e1\",\n\n  // Dit kunden skickas efteråt. Måste vara en giltig URL.\n  \"returnUrl\": \"https://exempel.se/tack\",\n\n  // Avtalsmallar som formuläret använder.\n  \"templateIds\": [\"64a1b2c3d4e5f6a7b8c9d0e2\"],\n\n  // Skicka avtalet via SMS.\n  \"isSmsEnabled\": true,\n\n  // SMS-mall för utskicket.\n  \"smsMessageTemplateId\": \"64a1b2c3d4e5f6a7b8c9d0e3\",\n\n  // Skicka avtalet via e-post.\n  \"isEmailEnabled\": true,\n\n  // E-post-mall för utskicket.\n  \"emailMessageTemplateId\": \"64a1b2c3d4e5f6a7b8c9d0e4\",\n\n  // Adresser för testutskick.\n  \"testEmails\": [\"namn@exempel.se\"],\n\n  // Ort som anges vid signeringen.\n  \"signaturePlace\": \"Stockholm\",\n\n  // Projektet formuläret hör till.\n  \"projectId\": \"64a1b2c3d4e5f6a7b8c9d0e5\",\n\n  // Tillåt att en säljare anges i formuläret.\n  \"allowUserId\": true,\n\n  // Team som har åtkomst till formuläret.\n  \"accessTeamIds\": [\"64a1b2c3d4e5f6a7b8c9d0e6\"],\n\n  // Projekt som har åtkomst till formuläret.\n  \"accessProjectIds\": [\"64a1b2c3d4e5f6a7b8c9d0e5\"],\n\n  // Visa formuläret som en standardvy.\n  \"isOfferView\": false,\n\n  // Aktivera förhandssignering.\n  \"isPresignEnabled\": false,\n\n  // URL för BankID-signeringen.\n  \"bankIdSignArgsUrl\": \"https://exempel.se/bankid\",\n\n  // Meddelande till utvecklare.\n  \"developerMessage\": \"Kontakta IT vid frågor om formuläret.\",\n\n  // Ytterligare utskicksmallar.\n  \"supplementaryMessageTemplateIds\": [],\n\n  // Ytterligare avtalsmallar.\n  \"supplementaryOfferTemplateIds\": [],\n\n  // true tar bort formuläret.\n  \"isRemoved\": false\n}",
+      "requestBody": "{\n  // Webbformulärets namn.\n  \"name\": \"Elavtal 2026\",\n\n  // Säljaren som avtalen kopplas till. OBS: allowUserId måste vara true.\n  \"userId\": \"64a1b2c3d4e5f6a7b8c9d0e1\",\n\n  // Dit kunden skickas efteråt. Måste vara en giltig URL.\n  \"returnUrl\": \"https://exempel.se/tack\",\n\n  // Avtalsmallar som formuläret använder.\n  \"templateIds\": [\"64a1b2c3d4e5f6a7b8c9d0e2\"],\n\n  // Skicka avtalet via SMS.\n  \"isSmsEnabled\": true,\n\n  // SMS-mall för utskicket.\n  \"smsMessageTemplateId\": \"64a1b2c3d4e5f6a7b8c9d0e3\",\n\n  // Skicka avtalet via e-post.\n  \"isEmailEnabled\": true,\n\n  // E-post-mall för utskicket.\n  \"emailMessageTemplateId\": \"64a1b2c3d4e5f6a7b8c9d0e4\",\n\n  // Adresser för testutskick.\n  \"testEmails\": [\"namn@exempel.se\"],\n\n  // Ort som anges vid signeringen.\n  \"signaturePlace\": \"Stockholm\",\n\n  // Projektet formuläret hör till.\n  \"projectId\": \"64a1b2c3d4e5f6a7b8c9d0e5\",\n\n  // Tillåt att en säljare anges i formuläret.\n  \"allowUserId\": true,\n\n  // Team som har åtkomst till formuläret.\n  \"accessTeamIds\": [\"64a1b2c3d4e5f6a7b8c9d0e6\"],\n\n  // Projekt som har åtkomst till formuläret.\n  \"accessProjectIds\": [\"64a1b2c3d4e5f6a7b8c9d0e5\"],\n\n  // Visa formuläret som en standardvy.\n  \"isOfferView\": false,\n\n  // Aktivera förhandssignering.\n  \"isPresignEnabled\": false,\n\n  // URL för BankID-signeringen.\n  \"bankIdSignArgsUrl\": \"https://exempel.se/bankid\",\n\n  // Meddelande till utvecklare.\n  \"developerMessage\": \"Kontakta IT vid frågor om formuläret.\",\n\n  // Ytterligare utskicksmallar.\n  \"supplementaryMessageTemplateIds\": [],\n\n  // Ytterligare avtalsmallar.\n  \"supplementaryOfferTemplateIds\": [],\n\n  // true tar bort formuläret.\n  \"isRemoved\": false\n}",
       "url": "/api-reference/offers#put-api-offers-web-forms-v1-webformid",
       "category": {
         "$oid": "6adf656b8107051a9a733c4f"
@@ -5037,7 +5083,7 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": "För mer information om webbformulär, se ",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra. För mer information om webbformulär, se ",
                   "type": "text",
                   "version": 1
                 },
@@ -5094,7 +5140,8 @@
           "type": "root",
           "version": 1
         }
-      }
+      },
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/offers/web-forms-v1/<webFormId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"allowUserId\": true,\r\n  }'"
     },
     {
       "_id": {
@@ -5203,7 +5250,7 @@
         "$date": "2026-10-28T10:03:49.497Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.580Z"
+        "$date": "2026-12-01T09:10:43.090Z"
       },
       "method": "POST",
       "path": "/api/orders/external-order-events-v1/<orderId>",
@@ -5212,8 +5259,9 @@
         {
           "name": "orderId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
+          "description": "Orderns ID",
           "id": "6ae1c885597b815580b92a37"
         }
       ],
@@ -5451,7 +5499,7 @@
         "$date": "2026-10-28T10:03:49.533Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.651Z"
+        "$date": "2026-12-01T09:13:02.664Z"
       },
       "method": "GET",
       "path": "/api/users/files-v1/<fileKey>",
@@ -5462,6 +5510,7 @@
           "in": "path",
           "type": "string",
           "required": true,
+          "description": "Filens nyckel",
           "id": "6ae1c885597b815580b92a38"
         }
       ],
@@ -5652,7 +5701,7 @@
         "$date": "2026-10-28T10:03:49.557Z"
       },
       "updatedAt": {
-        "$date": "2026-11-30T09:50:46.372Z"
+        "$date": "2026-12-01T08:59:45.558Z"
       },
       "method": "PUT",
       "path": "/api/users/views-v1/<viewId>",
@@ -5661,9 +5710,9 @@
         {
           "name": "viewId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
-          "description": "",
+          "description": "Vyns ID",
           "id": "6ae31593279fe04254bfe20d"
         }
       ],
@@ -5674,7 +5723,17 @@
         "root": {
           "children": [
             {
-              "children": [],
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
               "direction": null,
               "format": "",
               "indent": 0,
@@ -5691,11 +5750,12 @@
           "version": 1
         }
       },
-      "requestBody": "{\n  // Alla fält är valfria – skicka bara de du vill ändra.\n\n  // Vyns namn.\n  \"name\": \"Min vy\",\n\n  // Vyns HTML/Handlebars.\n  \"html\": \"<div>Ny kod för vyn</div>\",\n\n  // Var man kommer åt vyn.\n  \"locations\": [{ \"type\": \"navigation\" }],\n\n  // Egna rättigheter.\n  \"rights\": [\n\t{\n      \"right\": \"createAnything\",\n      \"name\": \"Skapa allt\",\n      \"description\": \"Tillåter användaren att skapa allt\"\n    },\n    {\n      \"right\": \"deleteAnything\",\n      \"name\": \"Radera allt\",\n      \"description\": \"Tillåter användaren att radera allt\"\n    }\n  ],\n\n  // Team som ser vyn.\n  \"teamIds\": [\"64a1b2c3d4e5f6a7b8c9d0e1\"],\n\n  // Roller som ser vyn, utöver teamen.\n  \"roleIds\": [],\n\n  // Projekt där vyn syns. null = alla projekt.\n  \"projectIds\": null,\n\n  // Ikon från Font Awesome 5.\n  \"iconName\": \"user-ninja\",\n\n  // Ikonens färg.\n  \"iconColor\": \"#1565c0\"\n}",
+      "requestBody": "{\n  // Vyns namn.\n  \"name\": \"Min vy\",\n\n  // Vyns HTML/Handlebars.\n  \"html\": \"<div>Ny kod för vyn</div>\",\n\n  // Var man kommer åt vyn.\n  \"locations\": [{ \"type\": \"navigation\" }],\n\n  // Egna rättigheter.\n  \"rights\": [\n\t{\n      \"right\": \"createAnything\",\n      \"name\": \"Skapa allt\",\n      \"description\": \"Tillåter användaren att skapa allt\"\n    },\n    {\n      \"right\": \"deleteAnything\",\n      \"name\": \"Radera allt\",\n      \"description\": \"Tillåter användaren att radera allt\"\n    }\n  ],\n\n  // Team som ser vyn.\n  \"teamIds\": [\"64a1b2c3d4e5f6a7b8c9d0e1\"],\n\n  // Roller som ser vyn, utöver teamen.\n  \"roleIds\": [],\n\n  // Projekt där vyn syns. null = alla projekt.\n  \"projectIds\": null,\n\n  // Ikon från Font Awesome 5.\n  \"iconName\": \"user-ninja\",\n\n  // Ikonens färg.\n  \"iconColor\": \"#1565c0\"\n}",
       "url": "/api-reference/users#put-api-users-views-v1-viewid",
       "category": {
         "$oid": "6adf656b8107051a9a733c55"
-      }
+      },
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/users/views-v1/<viewId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"name\": \"Min vy\"\r\n  }'"
     },
     {
       "_id": {
@@ -5760,7 +5820,7 @@
         "$date": "2026-10-29T09:44:51.816Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.697Z"
+        "$date": "2026-12-01T09:13:25.043Z"
       },
       "method": "DELETE",
       "path": "/api/users/views-v1/<viewId>",
@@ -5790,9 +5850,9 @@
         {
           "name": "viewId",
           "in": "path",
-          "type": "ObjectId",
+          "type": "string",
           "required": true,
-          "description": "",
+          "description": "Vyns ID",
           "id": "6ae31593279fe04254bfe20e"
         }
       ],
@@ -5836,12 +5896,21 @@
         "$date": "2026-11-03T10:45:06.577Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T10:45:19.476Z"
+        "$date": "2026-12-01T09:10:04.826Z"
       },
       "method": "GET",
       "path": "/api/orders/after-order-work-v1/<orderWorkId>",
       "summary": "Hämta ett orderarbete via ID",
-      "parameters": [],
+      "parameters": [
+        {
+          "name": "orderWorkId",
+          "in": "path",
+          "type": "string",
+          "required": true,
+          "description": "Orderarbetets ID",
+          "id": "6b0e8ed84da63de2a4ae87bc"
+        }
+      ],
       "responseExample": "{\r\n  \"id\": \"6ae9bafd32a20901f92d5418\",\r\n  \"name\": \"Integration\",\r\n  \"organizationId\": \"6862579b2cb8d0a855888243\",\r\n  \"isEnabled\": true,\r\n  \"isAutomatic\": false,\r\n  \"conditions\": {\r\n    \"ids\": [],\r\n    \"count\": 50,\r\n    \"offset\": 0,\r\n    \"userIds\": [],\r\n    \"teamIds\": [],\r\n    \"allTagIds\": [],\r\n    \"anyTagId\": [],\r\n    \"notAnyTagId\": [],\r\n    \"notAllTagIds\": [],\r\n    \"anyProductCategoryId\": [],\r\n    \"allProductCategoryIds\": [],\r\n    \"notAnyProductCategoryId\": [],\r\n    \"notAllProductCategoryIds\": [],\r\n    \"allProductIds\": [],\r\n    \"anyProductId\": [],\r\n    \"notAnyProductId\": [],\r\n    \"notAllProductIds\": [],\r\n    \"allFileNames\": [],\r\n    \"anyFileName\": [],\r\n    \"notAnyFileName\": [],\r\n    \"notAllFileNames\": [],\r\n    \"allFieldIds\": [],\r\n    \"anyFieldId\": [],\r\n    \"notAnyFieldId\": [],\r\n    \"notAllFieldIds\": [],\r\n    \"isTest\": \"false\",\r\n    \"isDeleted\": \"false\",\r\n    \"projectIds\": null,\r\n    \"phoneNumbers\": []\r\n  },\r\n  \"dateStrategy\": \"dateOnly\",\r\n  \"maxLag\": {\r\n    \"days\": 2\r\n  },\r\n  \"toDo\": {\r\n    \"http\": {\r\n      \"method\": \"GET\",\r\n      \"url\": {},\r\n      \"headers\": {\r\n        \"content-type\": \"application/json\"\r\n      },\r\n      \"query\": {},\r\n      \"body\": {},\r\n      \"isResponseBodyAlwaysAvailable\": false\r\n    }\r\n  },\r\n  \"instructions\": null,\r\n  \"access\": [],\r\n  \"presentation\": null,\r\n  \"maxExecutions\": 1,\r\n  \"executeAgainConditions\": [],\r\n  \"resultPresentation\": null\r\n}",
       "group": "After order work",
       "order": 0,
@@ -6135,12 +6204,21 @@
         "$date": "2026-11-17T11:12:07.545Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T11:12:07.545Z"
+        "$date": "2026-12-01T09:13:53.667Z"
       },
       "method": "GET",
       "path": "/api/events/webhooks-v1/<webhookId>",
       "summary": "Hämta en specifik webhook",
-      "parameters": [],
+      "parameters": [
+        {
+          "name": "webhookId",
+          "in": "path",
+          "type": "string",
+          "required": true,
+          "description": "Webhook:ens ID",
+          "id": "6b0e8fc44da63de2a4ae87bd"
+        }
+      ],
       "responseExample": "{\r\n  \"id\": \"6aa12d5c051d989d52dc79c3\",\r\n  \"organizationId\": \"6862579b2cb8d0a855888243\",\r\n  \"events\": [\r\n    {\r\n      \"name\": \"calendar-event-updated-v1\"\r\n    }\r\n  ],\r\n  \"url\": \"https://example.com/api/webhook\",\r\n  \"isEnabled\": true,\r\n  \"automaticDisableReason\": null,\r\n  \"auth\": true,\r\n  \"authPrefix\": true,\r\n  \"authRights\": [],\r\n  \"retry\": false,\r\n  \"reference\": {\r\n    \"name\": \"Radera kalenderhändelse\",\r\n    \"actionId\": null,\r\n    \"icon\": \"wrench\",\r\n    \"http\": {\r\n      \"url\": \"https://example.com/api/webhook\"\r\n    },\r\n    \"entity\": {\r\n      \"_path\": \"$\"\r\n    }\r\n  },\r\n  \"parseReference\": {\r\n    \"defaultTextVariables\": {}\r\n  },\r\n  \"isExecutionLogEnabled\": true\r\n}",
       "category": {
         "$oid": "6afc32f23728e853af8f542d"
@@ -6158,13 +6236,22 @@
         "$date": "2026-11-17T11:14:40.323Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T09:29:37.120Z"
+        "$date": "2026-12-01T09:00:21.190Z"
       },
       "method": "PUT",
       "path": "/api/events/webhooks-v1/<webhookId>",
       "summary": "Uppdatera en webhook",
-      "requestBody": "{\r\n  // Alla fält är valfria, skicka bara de du vill ändra.\r\n\r\n  // Händelser som ska trigga webhooken.\r\n  \"events\": [\r\n    { \"name\": \"contract.signed\" },\r\n    { \"name\": \"contract.created\" }\r\n  ],\r\n\r\n  // Dit anropen skickas.\r\n  \"url\": \"https://exempel.se/webhooks/salesys\",\r\n\r\n  // Aktivera eller inaktivera webhooken.\r\n  \"isEnabled\": true,\r\n\r\n  // Skicka autentisering med anropen.\r\n  \"auth\": true,\r\n\r\n  // Rättigheter som autentiseringen ska ha.\r\n  \"authRights\": [\"contracts.read\"],\r\n\r\n  // Försök igen om anropet misslyckas.\r\n  \"retry\": true,\r\n}",
-      "parameters": [],
+      "requestBody": "{\r\n  // Händelser som ska trigga webhooken.\r\n  \"events\": [\r\n    { \"name\": \"contract.signed\" },\r\n    { \"name\": \"contract.created\" }\r\n  ],\r\n\r\n  // Dit anropen skickas.\r\n  \"url\": \"https://exempel.se/webhooks/salesys\",\r\n\r\n  // Aktivera eller inaktivera webhooken.\r\n  \"isEnabled\": true,\r\n\r\n  // Skicka autentisering med anropen.\r\n  \"auth\": true,\r\n\r\n  // Rättigheter som autentiseringen ska ha.\r\n  \"authRights\": [\"contracts.read\"],\r\n\r\n  // Försök igen om anropet misslyckas.\r\n  \"retry\": true,\r\n}",
+      "parameters": [
+        {
+          "name": "webhookId",
+          "in": "path",
+          "type": "string",
+          "required": true,
+          "description": "Webhook:ens ID",
+          "id": "6b0e8c8f4da63de2a4ae87ba"
+        }
+      ],
       "category": {
         "$oid": "6afc32f23728e853af8f542d"
       },
@@ -6172,7 +6259,39 @@
       "order": 0,
       "url": "/api-reference/events#put-api-events-webhooks-v1-webhookid",
       "__v": 0,
-      "responseExample": "{\r\n  \"recordId\": \"6b07fb8f4d3e258d746bae5c\"\r\n}"
+      "responseExample": "{\r\n  \"recordId\": \"6b07fb8f4d3e258d746bae5c\"\r\n}",
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/events/webhooks-v1/<webhookId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"url\": \"https://exempel.se/webhooks/salesys\"\r\n  }'",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      }
     },
     {
       "_id": {
@@ -6236,13 +6355,22 @@
         "$date": "2026-11-24T12:17:11.999Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T09:37:27.563Z"
+        "$date": "2026-12-01T08:58:36.604Z"
       },
       "method": "PUT",
       "path": "/api/products/product-fields-v1/<productFieldId>",
       "summary": "Uppdatera ett produktfält",
-      "requestBody": "{\r\n  // Alla fält är valfria – skicka bara de du vill ändra.\r\n\r\n  // Fältets namn. Får inte vara tomt.\r\n  \"label\": \"Bindningstid\",\r\n\r\n  // Kategorier som fältet hör till.\r\n  \"categoryIds\": [\"64a1b2c3d4e5f6a7b8c9d0e1\", \"64a1b2c3d4e5f6a7b8c9d0e2\"],\r\n\r\n  // Fördefinierade värden som kan väljas i fältet.\r\n  \"predefinedValues\": [\r\n    { \"value\": \"12 månader\" },\r\n    { \"value\": \"24 månader\" },\r\n    { \"value\": \"36 månader\" }\r\n  ],\r\n\r\n  // Värde som fylls i som standard.\r\n  \"defaultValue\": \"24 månader\",\r\n\r\n  // Projekt som fältet är kopplat till. Kan sättas till null.\r\n  \"projectIds\": [\"64a1b2c3d4e5f6a7b8c9d0e5\"]\r\n}",
-      "parameters": [],
+      "requestBody": "{\r\n  // Fältets namn. Får inte vara tomt.\r\n  \"label\": \"Bindningstid\",\r\n\r\n  // Kategorier som fältet hör till.\r\n  \"categoryIds\": [\"64a1b2c3d4e5f6a7b8c9d0e1\", \"64a1b2c3d4e5f6a7b8c9d0e2\"],\r\n\r\n  // Fördefinierade värden som kan väljas i fältet.\r\n  \"predefinedValues\": [\r\n    { \"value\": \"12 månader\" },\r\n    { \"value\": \"24 månader\" },\r\n    { \"value\": \"36 månader\" }\r\n  ],\r\n\r\n  // Värde som fylls i som standard.\r\n  \"defaultValue\": \"24 månader\",\r\n\r\n  // Projekt som fältet är kopplat till. Kan sättas till null.\r\n  \"projectIds\": [\"64a1b2c3d4e5f6a7b8c9d0e5\"]\r\n}",
+      "parameters": [
+        {
+          "name": "productFieldId",
+          "in": "path",
+          "type": "string",
+          "required": true,
+          "description": "Produktfältets ID",
+          "id": "6b0e8c2c4da63de2a4ae87b8"
+        }
+      ],
       "category": {
         "$oid": "6adf656b8107051a9a733c51"
       },
@@ -6250,7 +6378,38 @@
       "order": 0,
       "url": "/api-reference/products#put-api-products-product-fields-v1-productfieldid",
       "__v": 0,
-      "curlExample": "curl --request PUT \\\r\n  --url https://app.salesys.se/api/products/product-fields-v1/<productFieldId> \\\r\n  --header 'Authorization: Bearer <token>' \\\r\n  --header 'Content-Type: application/json' \\\r\n  --data '{\r\n  \"label\": \"Månadspris\"\r\n}'"
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/products/product-fields-v1/<productFieldId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"predefinedValues\": [\r\n    { \"value\": \"12 månader\" },\r\n    { \"value\": \"24 månader\" },\r\n    { \"value\": \"36 månader\" }\r\n  ]\r\n  }'",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      }
     },
     {
       "_id": {
@@ -6260,13 +6419,22 @@
         "$date": "2026-11-24T12:25:17.992Z"
       },
       "updatedAt": {
-        "$date": "2026-11-24T12:31:21.288Z"
+        "$date": "2026-12-01T08:57:02.575Z"
       },
       "method": "PUT",
       "path": "/api/products/products-v1/<productId>",
       "summary": "Uppdatera en produkt",
-      "requestBody": "{\r\n  // Alla fält är valfria – skicka bara de du vill ändra.\r\n\r\n  // Kategorin som produkten hör till.\r\n  \"categoryId\": \"64a1b2c3d4e5f6a7b8c9d0e1\",\r\n\r\n  // Produktens namn.\r\n  \"name\": \"Fastpris 24 mån\",\r\n\r\n  // Pris. Minst 0.\r\n  \"price\": 499,\r\n\r\n  // Lägsta tillåtna pris. Kan sättas till null.\r\n  \"priceMin\": 399,\r\n\r\n  // Högsta tillåtna pris. Kan sättas till null.\r\n  \"priceMax\": 599,\r\n\r\n  // Prisalternativ som kan väljas.\r\n  \"priceOptions\": [399, 499, 599],\r\n\r\n  // Underlag för provision. Minst 0. Kan sättas till null.\r\n  \"salaryBasis\": 250,\r\n\r\n  // Moms i procent, heltal 0–100.\r\n  \"vat\": 25,\r\n\r\n  // Ersätter en delmängd av produktens fältkopplingar.\r\n  \"fields\": [\r\n    { \"fieldId\": \"64a1b2c3d4e5f6a7b8c9d0e2\", \"value\": \"24 månader\" }\r\n  ],\r\n\r\n  // Visa produkten i expressflöden.\r\n  \"isVisibleInExpressFlows\": true,\r\n\r\n  // Visa produkten i webbformulär.\r\n  \"isVisibleInWebForms\": true\r\n}",
-      "parameters": [],
+      "requestBody": "{\r\n  // Kategorin som produkten hör till.\r\n  \"categoryId\": \"64a1b2c3d4e5f6a7b8c9d0e1\",\r\n\r\n  // Produktens namn.\r\n  \"name\": \"Fastpris 24 mån\",\r\n\r\n  // Pris. Minst 0.\r\n  \"price\": 499,\r\n\r\n  // Lägsta tillåtna pris. Kan sättas till null.\r\n  \"priceMin\": 399,\r\n\r\n  // Högsta tillåtna pris. Kan sättas till null.\r\n  \"priceMax\": 599,\r\n\r\n  // Prisalternativ som kan väljas.\r\n  \"priceOptions\": [399, 499, 599],\r\n\r\n  // Underlag för provision. Minst 0. Kan sättas till null.\r\n  \"salaryBasis\": 250,\r\n\r\n  // Moms i procent, heltal 0–100.\r\n  \"vat\": 25,\r\n\r\n  // Ersätter en delmängd av produktens fältkopplingar.\r\n  \"fields\": [\r\n    { \"fieldId\": \"64a1b2c3d4e5f6a7b8c9d0e2\", \"value\": \"24 månader\" }\r\n  ],\r\n\r\n  // Visa produkten i expressflöden.\r\n  \"isVisibleInExpressFlows\": true,\r\n\r\n  // Visa produkten i webbformulär.\r\n  \"isVisibleInWebForms\": true\r\n}",
+      "parameters": [
+        {
+          "name": "productId",
+          "in": "path",
+          "type": "string",
+          "required": true,
+          "description": "Produktens ID",
+          "id": "6b0e8bb54da63de2a4ae87b7"
+        }
+      ],
       "category": {
         "$oid": "6adf656b8107051a9a733c51"
       },
@@ -6274,8 +6442,39 @@
       "order": 0,
       "url": "/api-reference/products#put-api-products-products-v1-productid",
       "__v": 0,
-      "curlExample": null,
-      "responseExample": "{\r\n  \"recordId\": \"6b05825bca5ef62729c1fdf3\"\r\n}"
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/products/products-v1/<productId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"isVisibleInWebForms\": true\r\n  }'",
+      "responseExample": "{\r\n  \"recordId\": \"6b05825bca5ef62729c1fdf3\"\r\n}",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      }
     },
     {
       "_id": {
@@ -6285,20 +6484,61 @@
         "$date": "2026-11-30T14:45:30.420Z"
       },
       "updatedAt": {
-        "$date": "2026-11-30T14:45:30.420Z"
+        "$date": "2026-12-01T09:03:56.590Z"
       },
       "method": "PUT",
       "path": "/api/orders/after-order-work-v1/<orderWorkId>",
       "summary": "Uppdatera ett orderarbete",
-      "requestBody": "{\r\n  // Alla fält är valfria – skicka bara de du vill ändra.\r\n\r\n  \"name\": \"Uppföljningssamtal efter order\",\r\n\r\n  \"isEnabled\": true,\r\n\r\n  \"isAutomatic\": false,\r\n\r\n  // Hur långt efter datumet orderarbetet ska utföras.\r\n  \"after\": {},\r\n\r\n  // Hur långt före datumet orderarbetet ska utföras.\r\n  \"before\": {},\r\n\r\n  // Hur långt efter datumet orderarbetet fortfarande får utföras.\r\n  \"maxLag\": { \"amount\": 3, \"unit\": \"days\" },\r\n\r\n  \"toDo\": {},\r\n\r\n  // Instruktioner till den som utför orderarbetet. Kan sättas till null.\r\n  \"instructions\": {},\r\n\r\n  // Vilka som har åtkomst till orderarbetet.\r\n  \"access\": [],\r\n\r\n  // Hur orderarbetet visas. Kan sättas till null.\r\n  \"presentation\": {},\r\n\r\n  // Hur många gånger orderarbetet får utföras per order. Heltal, minst 0.\r\n  \"maxExecutions\": 1,\r\n\r\n  // Hur resultatet av orderarbetet visas.\r\n  \"resultPresentation\": {}\r\n}",
-      "parameters": [],
+      "requestBody": "{\r\n  // Orderarbetets namn.\r\n  \"name\": \"Uppföljningssamtal efter order\",\r\n\r\n  // Om orderarbetet är aktiverat.\r\n  \"isEnabled\": true,\r\n\r\n  // Om orderarbetet ska köras automatiskt.\r\n  \"isAutomatic\": false,\r\n\r\n  // Hur långt efter datumet orderarbetet ska utföras.\r\n  \"after\": {},\r\n\r\n  // Hur långt före datumet orderarbetet ska utföras.\r\n  \"before\": {},\r\n\r\n  // Hur långt efter datumet orderarbetet fortfarande får utföras.\r\n  \"maxLag\": { \"amount\": 3, \"unit\": \"days\" },\r\n\r\n  \"toDo\": {},\r\n\r\n  // Instruktioner till den som utför orderarbetet. Kan sättas till null.\r\n  \"instructions\": {},\r\n\r\n  // Vilka som har åtkomst till orderarbetet.\r\n  \"access\": [],\r\n\r\n  // Hur orderarbetet visas. Kan sättas till null.\r\n  \"presentation\": {},\r\n\r\n  // Hur många gånger orderarbetet får utföras per order. Heltal, minst 0.\r\n  \"maxExecutions\": 1,\r\n\r\n  // Hur resultatet av orderarbetet visas.\r\n  \"resultPresentation\": {}\r\n}",
+      "parameters": [
+        {
+          "name": "orderWorkId",
+          "in": "path",
+          "type": "string",
+          "required": true,
+          "description": "Orderarbetets ID",
+          "id": "6b0e8d704da63de2a4ae87bb"
+        }
+      ],
       "category": {
         "$oid": "6adf656b8107051a9a733c4d"
       },
       "group": "After order work",
       "order": 0,
       "url": "/api-reference/orders#put-api-orders-after-order-work-v1-orderworkid",
-      "__v": 0
+      "__v": 0,
+      "curlExample": "curl -X PUT \"https://app.salesys.se/api/orders/after-order-work-v1/<orderWorkId>\" \\\r\n  -H \"Authorization: Bearer <token>\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"isAutomatic\": false\r\n  }'",
+      "description": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Alla properties är valfria, skicka bara med de du vill ändra.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      }
     }
   ],
   "articles": [
