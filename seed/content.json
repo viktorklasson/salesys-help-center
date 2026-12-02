@@ -18385,7 +18385,7 @@
         "$date": "2026-11-27T08:18:52.907Z"
       },
       "updatedAt": {
-        "$date": "2026-11-30T10:15:42.447Z"
+        "$date": "2026-12-02T08:49:22.472Z"
       },
       "title": "Grunderna i vyer",
       "slug": "grunderna-i-vyer",
@@ -19163,7 +19163,25 @@
                               "format": 0,
                               "mode": "normal",
                               "style": "",
-                              "text": "Aktiv i bakgrunden: om vyn ska vara aktiv även i bakgrunden, det vill säga att du inte behöver ha uppe vyn för att den ska fungera. Passar bäst vyer som gör saker i bakgrunden, som att sätta avtalsmall eller liknande",
+                              "text": "Aktiv i bakgrunden: om vyn ska vara aktiv även i bakgrunden. Det innebär att skriptdelarna av din vy körs direkt utan att behöva gå in på vyn. Du kan använda detta i samband med ",
+                              "type": "text",
+                              "version": 1
+                            },
+                            {
+                              "detail": 0,
+                              "format": 16,
+                              "mode": "normal",
+                              "style": "",
+                              "text": "window.form.addHook",
+                              "type": "text",
+                              "version": 1
+                            },
+                            {
+                              "detail": 0,
+                              "format": 0,
+                              "mode": "normal",
+                              "style": "",
+                              "text": ". Passar bäst vyer som gör saker i bakgrunden, som att sätta avtalsmall eller liknande",
                               "type": "text",
                               "version": 1
                             }
@@ -19557,6 +19575,121 @@
                       "format": 0,
                       "mode": "normal",
                       "style": "",
+                      "text": "Visa inbyggda knappar: visa en eller flera knappar som visas bredvid vyns titel:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0fdaee92670af3ffac995e",
+                "code": "  window.form.addHook(\"setSettingsButton\", () => {\r\n    window.form.setButton(\"settings\", {\r\n      icon: \"cog\",\r\n      weight: \"primary\",\r\n      children: \"Inställningar\",\r\n      onClick: () => window.form.notify(\"Klickade på knappen\"),\r\n    });\r\n  });",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "I vyn ser detta ut såhär:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b0fdb1a92670af3ffac995f",
+              "fields": null,
+              "relationTo": "media",
+              "value": "6b0fda4d22b63454164dbb5e"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Visa tooltips, det finns flera olika inställningar som du kan göra:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0fd82a92670af3ffac9959",
+                "code": "<div style=\"display: flex; flex-direction: column; gap: 24px; align-items: flex-start;\">\r\n  <Tooltip tooltip=\"Hej hej\" delay=\"false\">\r\n    För musen över mig\r\n  </Tooltip>\r\n\r\n  <Tooltip tooltip=\"Hej hej\">\r\n    med fördröjning\r\n  </Tooltip>\r\n\r\n  <Tooltip tooltip=\"Hej hej\" delay=\"false\" position=\"bottom\">\r\n    under\r\n  </Tooltip>\r\n\r\n  <Tooltip tooltip=\"Hej hej\" delay=\"false\" position=\"top\">\r\n    över\r\n  </Tooltip>\r\n\r\n  <Tooltip tooltip=\"Hej hej\" delay=\"false\" position=\"left\">\r\n    vänster\r\n  </Tooltip>\r\n\r\n  <Tooltip tooltip=\"Hej hej\" delay=\"false\" position=\"right\">\r\n    höger\r\n  </Tooltip>\r\n</div>",
+                "language": "html",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
                       "text": "Skapa egna rättigheter för vyn: se ",
                       "type": "text",
                       "version": 1
@@ -19796,6 +19929,185 @@
               "fields": {},
               "relationTo": "media",
               "value": "6b0d49e02e62ded3fb52c764"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Öppna och ändra en modal: fungerar bra för inställningsmenyer och liknande. För att göra detta behövs två delar, först skriptet:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0fcc1a92670af3ffac9952",
+                "code": "window.form.openModal('.my-modal-content', {\r\n      title: 'Exempel 3',\r\n      size: 'medium',\r\n      cancel: {},\r\n      go: {\r\n        children: 'Fortsätt',\r\n        onClick: () => window.doSomethingAsync()\r\n          .then(() => true), // true stänger modalen.\r\n        type: 'next', //  'danger' | 'next' | 'nextSimple' | 'ok' | 'okSimple'\r\n      },\r\n      cancel: {\r\n        onClick: () => {\r\n          window.form.notify('Avbryt-knappen stänger vanligtvis modalen, men är ur funktion just nu!');\r\n          return false; //  returnera false för att stoppa.\r\n        }\r\n      },\r\n      separated: {\r\n        children: 'Ta bort',\r\n        tooltip: 'Något kommer gå snett...',\r\n        weight: 'danger', //  'primary' | 'normal' | 'dimmed' | 'danger' | 'simple' | 'accent'\r\n        onClick: () => window.doSomethingAsyncWithError()\r\n          .then(() => true),\r\n      }\r\n    });",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "... och sedan HTML:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0fcd4e92670af3ffac9953",
+                "code": "<div class=\"my-modal-content\" modal style=\"display: flex; flex-direction: column; gap: 24px;\">\r\n  <div>Klicka Fortsätt för att göra något asynkront och sedan stänga ner modalen.</div>\r\n  <div>Klicka Ta bort för att göra något asynkront som resulterar i ett fel.</div>\r\n</div>",
+                "language": "html",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "I SaleSys ser denna modal ut såhär:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b0fcee592670af3ffac9956",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b0fcee522b63454164db93c"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "För att ändra inställningar på nuvarande modal:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0fcf3092670af3ffac9957",
+                "code": "window.form.setModal({ title: \"Ny titel\" });\r\n\r\n\r\n// Som callback, exemeplvis ändra fortsätt-knappen.\r\nwindow.form.setModal(modal => ({\r\n  go: {\r\n    ...modal.go,\r\n    disabled: true\r\n  }\r\n}));\r\n",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Ändra beteende på order- och kontaktfält: Du kan göra vissa fält ej redigerbara via en vy, när man skapar ett avtal, lägger en order, eller förhandsgranskar nästa kontakt. Vyn gör detta typiskt i bakgrunden.",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b0fd4c992670af3ffac9958",
+                "code": "//  Gör kontakt och orderfälten ej redigerbara:\r\n//  Telefonnummer, Mobilnummer, Phone number, osv.\r\nwindow.form.setFieldProperties('telefonnummer', { readOnly: true });\r\n\r\n//  Förnamn, first name, fornavn, etc.\r\nwindow.form.setFieldProperties('förnamn', { readOnly: true });\r\n\r\n//  Ska enbart gälla orderfält eller kontaktfält.\r\nwindow.form.setFieldProperties('telefonnummer', { readOnly: true, orderField: true, contactField: false });\r\nwindow.form.setFieldProperties('telefonnummer', { readOnly: true, contactField: true, orderField: false });\r\n\r\n//  Gör ett specifikt fält ej redigerbart.\r\nwindow.form.setFieldProperties('6a69ade93e46511962ddb601', { readOnly: true });\r\n\r\n//  Återställ.\r\nwindow.form.setFieldProperties('telefonnummer', { readOnly: null });\r\nwindow.form.setFieldProperties('telefonnummer', null);\r\n\r\n//  Ändra alla fältinställningar samtidigt.\r\nwindow.form.setAllFieldProperties({\r\n  \"telefonnummer\": { readOnly: true },\r\n  \"förnamn\": { readOnly: false },\r\n  //  ...\r\n});\r\n\r\n//  Återställ funktionaliteten helt\r\nwindow.form.setAllFieldProperties({});\r\nwindow.form.setAllFieldProperties(null);\r\n\r\n//  Ändra standardbeteende på alla fält\r\nwindow.form.setDefaultFieldProperties({\r\n  readOnly: true, //  Alla fält är ej redigerbara, om ej specifierat med setFieldProperties.\r\n});\r\n",
+                "language": "javascript",
+                "blockName": "",
+                "blockType": "Code"
+              }
             },
             {
               "children": [
@@ -28383,6 +28695,48 @@
       "focalX": 50,
       "focalY": 50,
       "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0fcee522b63454164db93c"
+      },
+      "createdAt": {
+        "$date": "2026-12-02T07:55:17.061Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-02T07:55:17.061Z"
+      },
+      "alt": "Exempel på en modal i en vy",
+      "url": "/api/media/file/vymodal-example.gif",
+      "filename": "vymodal-example.gif",
+      "mimeType": "image/gif",
+      "filesize": 1156733,
+      "width": 960,
+      "height": 468,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b0fda4d22b63454164dbb5e"
+      },
+      "createdAt": {
+        "$date": "2026-12-02T08:43:57.412Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-02T08:43:57.412Z"
+      },
+      "alt": "Exempel på en knapp i en vy",
+      "url": "/api/media/file/knapp-i-vy-example.png",
+      "filename": "knapp-i-vy-example.png",
+      "mimeType": "image/png",
+      "filesize": 7529,
+      "width": 522,
+      "height": 135,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
     }
   ],
   "globals": [
@@ -28499,7 +28853,7 @@
         "$date": "2026-10-28T07:41:48.402Z"
       },
       "updatedAt": {
-        "$date": "2026-11-27T08:06:19.798Z"
+        "$date": "2026-12-02T07:20:53.304Z"
       },
       "globalType": "api-reference-page",
       "lead": {
@@ -28512,7 +28866,7 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": "Koppla ihop SaleSys med dina egna system. Här hittar du allt du behöver för att hämta och skicka data via vårt REST-API.",
+                  "text": "Koppla ihop SaleSys med ditt egna system. Här hittar du allt du behöver för att hämta och skicka data via vårt REST-API",
                   "type": "text",
                   "version": 1
                 }
