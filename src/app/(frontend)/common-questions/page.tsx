@@ -54,9 +54,7 @@ export default async function CommonQuestionsPage() {
       <div className="glow" />
       <div className="container">
         <header className="page-header">
-          <h1>
-            {page.title} {page.highlightedTitle && <b>{page.highlightedTitle}</b>}.
-          </h1>
+          <h1>Vanliga frågor</h1>
           <FormattedText className="lead" data={page.lead} />
         </header>
 

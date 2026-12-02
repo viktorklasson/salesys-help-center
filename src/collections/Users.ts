@@ -18,7 +18,6 @@ export const Users: CollectionConfig = {
     // No email verification: there's no email adapter, admins add users manually in the admin panel
     maxLoginAttempts: 5,
     lockTime: 600000, // 10 minutes
-    useAPIKey: true,
   },
   fields: [
     // Merged with Payload's built-in email field: only SaleSys addresses can get an account

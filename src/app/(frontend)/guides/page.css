@@ -1,0 +1,18 @@
+/* A category on /guides: heading, optional description and its guides */
+.guide-category {
+  /* The first heading sits closer to the page header, like "Börja här" on /api-reference */
+  &:first-of-type h2 {
+    margin-top: 0;
+  }
+
+  /* The heading has room below it; with a description, that room goes below the description */
+  &:has(.guide-category-description) h2 {
+    margin-bottom: 12px;
+  }
+}
+
+.guide-category-description {
+  max-width: 640px;
+  margin-bottom: 32px;
+  color: var(--muted);
+}

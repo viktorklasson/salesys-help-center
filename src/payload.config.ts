@@ -13,6 +13,7 @@ import { Endpoints } from './collections/Endpoints';
 import { ApiCategories } from './collections/ApiCategories';
 import { runContentMigrations } from './lib/contentMigrations';
 import { Articles } from './collections/Articles';
+import { GuideCategories } from './collections/GuideCategories';
 import { codeBlockFeature } from './fields/codeBlockFeature';
 import { linkFeature } from './fields/linkFeature';
 import { ApiReferencePage } from './globals/ApiReferencePage';
@@ -31,7 +32,11 @@ export default buildConfig({
     },
     meta: {
       robots: "noindex, nofollow"
-    }
+    },
+    components: {
+      // Ctrl+C/V and other keys work inside code blocks in rich text (admin/CodeBlockKeyboardProvider)
+      providers: ['/admin/CodeBlockKeyboardProvider#CodeBlockKeyboardProvider'],
+    },
   },
   // Grouped in the admin panel by the page they belong to (admin.group). Groups appear in the order
   // they're first used here, collections before globals, so this follows the site's menu.
@@ -39,6 +44,7 @@ export default buildConfig({
     Endpoints,
     ApiCategories,
     Articles,
+    GuideCategories,
     Questions,
     QuestionCategories,
     Media,

@@ -5,9 +5,9 @@ import { notFound } from 'next/navigation';
 import { getPayload } from 'payload';
 import React from 'react';
 
-import { getIcon } from '@/icons';
 import type { Endpoint } from '@/payload-types';
 import config from '@/payload.config';
+import { CmsIcon } from '../../components/CmsIcon/CmsIcon';
 import { CodeBlock } from '../../components/CodeBlock/CodeBlock';
 import { FormattedText } from '../../components/FormattedText/FormattedText';
 import { SectionHeading } from '../../components/SectionHeading/SectionHeading';
@@ -169,8 +169,6 @@ export default async function Page({ params }: Props) {
     // 1 so images and files in descriptions come with their URL
     depth: 1,
   });
-  const Icon = getIcon(category.icon);
-
   return (
     <div className="page">
       <div className="glow" />
@@ -181,7 +179,12 @@ export default async function Page({ params }: Props) {
 
         <header className="page-header api-category-header">
           <div className="page-title-container">
-            <Icon className="api-category-icon" size={48} strokeWidth={1.5} />
+            <CmsIcon
+              className="api-category-icon"
+              name={category.icon}
+              size={48}
+              strokeWidth={1.5}
+            />
             <h1>{category.name}</h1>
           </div>
           <p className="lead">{category.description}</p>

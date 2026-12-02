@@ -1,6 +1,6 @@
 import type { CollectionConfig } from 'payload';
 
-import { iconOptions } from '../icons';
+import { iconField } from '../fields/iconField';
 
 /** The categories of the API reference ("Tjänster" on /api-reference). Each endpoint belongs to one. */
 export const ApiCategories: CollectionConfig = {
@@ -50,7 +50,9 @@ export const ApiCategories: CollectionConfig = {
           required: true,
           unique: true,
           index: true,
-          admin: { description: 'Visas i adressen: /api-reference/<adress>, och som /api/<adress>.' },
+          admin: {
+            description: 'Visas i adressen: /api-reference/<adress>, och som /api/<adress>.',
+          },
         },
       ],
     },
@@ -61,14 +63,7 @@ export const ApiCategories: CollectionConfig = {
       required: true,
       admin: { description: 'En mening som visas i listan och under rubriken.' },
     },
-    {
-      name: 'icon',
-      label: 'Ikon',
-      type: 'select',
-      options: iconOptions,
-      defaultValue: 'circle-help',
-      admin: { position: 'sidebar' },
-    },
+    iconField('circle-help'),
     {
       name: 'order',
       label: 'Ordning',

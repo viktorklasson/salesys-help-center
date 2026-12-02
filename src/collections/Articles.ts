@@ -1,7 +1,7 @@
 import type { CollectionConfig } from 'payload';
 
 import { richContent } from '../fields/richContent';
-import { iconOptions } from '../icons';
+import { iconField } from '../fields/iconField';
 
 /** Guides, listed on /guides. Called "articles" internally (database, API). */
 export const Articles: CollectionConfig = {
@@ -13,7 +13,7 @@ export const Articles: CollectionConfig = {
   admin: {
     group: 'Guider',
     useAsTitle: 'title',
-    defaultColumns: ['title', 'description', 'order'],
+    defaultColumns: ['title', 'description', 'category', 'order'],
   },
   defaultSort: 'order',
   access: {
@@ -56,18 +56,23 @@ export const Articles: CollectionConfig = {
       type: 'checkbox',
       defaultValue: true,
       admin: {
-        description: 'Rubrikerna i texten, bredvid guiden. Visas när guiden har minst två rubriker.',
+        description:
+          'Rubrikerna i texten, bredvid guiden. Visas när guiden har minst två rubriker.',
         position: 'sidebar',
       },
     },
     {
-      name: 'icon',
-      label: 'Ikon',
-      type: 'select',
-      options: iconOptions,
-      defaultValue: 'file-text',
-      admin: { position: 'sidebar' },
+      name: 'category',
+      label: 'Kategori',
+      type: 'relationship',
+      relationTo: 'guide-categories',
+      admin: {
+        description:
+          'Avsnittet guiden visas i på /guides. Utan kategori hamnar den under Övriga guider.',
+        position: 'sidebar',
+      },
     },
+    iconField('file-text'),
     {
       name: 'order',
       label: 'Ordning',

@@ -15,7 +15,10 @@ import {
   Wrench,
 } from 'lucide-react';
 
-// Icons that editors can pick in the CMS
+/**
+ * The site's own icons, by the name typed in the CMS (fields/iconField). Any other name is a free
+ * Font Awesome icon (lib/fontAwesome). Drawn by components/CmsIcon.
+ */
 export const icons = {
   'calendar-days': { label: 'Kalender', icon: CalendarDays },
   'circle-help': { label: 'Frågetecken', icon: CircleHelp },
@@ -33,8 +36,3 @@ export const icons = {
 } satisfies Record<string, { label: string; icon: LucideIcon }>;
 
 export type IconName = keyof typeof icons;
-
-export const iconOptions = Object.entries(icons).map(([value, { label }]) => ({ label, value }));
-
-export const getIcon = (name: string | null | undefined): LucideIcon =>
-  icons[name as IconName]?.icon ?? CircleHelp;

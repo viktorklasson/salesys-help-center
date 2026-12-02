@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
 
-import { getIcon } from '@/icons';
 import config from '@/payload.config';
+import { CmsIcon } from '../components/CmsIcon/CmsIcon';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
 import { slugify } from '@/lib/slugify';
@@ -30,9 +30,7 @@ export default async function ApiReferencePage() {
       <div className="container">
         <section className="api-hero">
           <div>
-            <h1>
-              API-referens
-            </h1>
+            <h1>API-referens</h1>
             <FormattedText className="lead" data={page.lead} />
           </div>
         </section>
@@ -81,22 +79,24 @@ export default async function ApiReferencePage() {
           <div>
             <SectionHeading id="tjanster">Tjänster</SectionHeading>
             <ul className="endpoint-list">
-              {categories.docs.map((category) => {
-                const Icon = getIcon(category.icon);
-                return (
-                  <li key={category.id}>
-                    <Link href={`/api-reference/${category.slug}`}>
-                      <Icon className="endpoint-icon" size={20} strokeWidth={1.7} />
-                      <span className="endpoint-name">
-                        <strong>{category.name}</strong>
-                        <span>{category.description}</span>
-                      </span>
-                      <code className="endpoint-path">/{category.slug}</code>
-                      <ChevronRight className="endpoint-arrow" size={18} />
-                    </Link>
-                  </li>
-                );
-              })}
+              {categories.docs.map((category) => (
+                <li key={category.id}>
+                  <Link href={`/api-reference/${category.slug}`}>
+                    <CmsIcon
+                      className="endpoint-icon"
+                      name={category.icon}
+                      size={20}
+                      strokeWidth={1.7}
+                    />
+                    <span className="endpoint-name">
+                      <strong>{category.name}</strong>
+                      <span>{category.description}</span>
+                    </span>
+                    <code className="endpoint-path">/{category.slug}</code>
+                    <ChevronRight className="endpoint-arrow" size={18} />
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </section>

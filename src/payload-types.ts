@@ -70,6 +70,7 @@ export interface Config {
     endpoints: Endpoint;
     'api-categories': ApiCategory;
     articles: Article;
+    'guide-categories': GuideCategory;
     questions: Question;
     'question-categories': QuestionCategory;
     media: Media;
@@ -84,6 +85,7 @@ export interface Config {
     endpoints: EndpointsSelect<false> | EndpointsSelect<true>;
     'api-categories': ApiCategoriesSelect<false> | ApiCategoriesSelect<true>;
     articles: ArticlesSelect<false> | ArticlesSelect<true>;
+    'guide-categories': GuideCategoriesSelect<false> | GuideCategoriesSelect<true>;
     questions: QuestionsSelect<false> | QuestionsSelect<true>;
     'question-categories': QuestionCategoriesSelect<false> | QuestionCategoriesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
@@ -215,23 +217,10 @@ export interface ApiCategory {
    * En mening som visas i listan och under rubriken.
    */
   description: string;
-  icon?:
-    | (
-        | 'calendar-days'
-        | 'circle-help'
-        | 'contact'
-        | 'file-text'
-        | 'log-in'
-        | 'message-circle'
-        | 'package'
-        | 'pen-line'
-        | 'phone-call'
-        | 'shopping-cart'
-        | 'users'
-        | 'webhook'
-        | 'wrench'
-      )
-    | null;
+  /**
+   * Namnet på en gratisikon från fontawesome.com, t.ex. house, fa-regular fa-bell eller fa-brands fa-github. Sajtens egna ikoner fungerar också: calendar-days, circle-help, contact, file-text, log-in, message-circle, package, pen-line, phone-call, shopping-cart, users, webhook, wrench.
+   */
+  icon?: string | null;
   /**
    * Lägre nummer visas först.
    */
@@ -276,23 +265,32 @@ export interface Article {
    * Rubrikerna i texten, bredvid guiden. Visas när guiden har minst två rubriker.
    */
   tableOfContents?: boolean | null;
-  icon?:
-    | (
-        | 'calendar-days'
-        | 'circle-help'
-        | 'contact'
-        | 'file-text'
-        | 'log-in'
-        | 'message-circle'
-        | 'package'
-        | 'pen-line'
-        | 'phone-call'
-        | 'shopping-cart'
-        | 'users'
-        | 'webhook'
-        | 'wrench'
-      )
-    | null;
+  /**
+   * Avsnittet guiden visas i på /guides. Utan kategori hamnar den under Övriga guider.
+   */
+  category?: (string | null) | GuideCategory;
+  /**
+   * Namnet på en gratisikon från fontawesome.com, t.ex. house, fa-regular fa-bell eller fa-brands fa-github. Sajtens egna ikoner fungerar också: calendar-days, circle-help, contact, file-text, log-in, message-circle, package, pen-line, phone-call, shopping-cart, users, webhook, wrench.
+   */
+  icon?: string | null;
+  /**
+   * Lägre nummer visas först.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "guide-categories".
+ */
+export interface GuideCategory {
+  id: string;
+  name: string;
+  /**
+   * Valfri. En mening som visas under rubriken.
+   */
+  description?: string | null;
   /**
    * Lägre nummer visas först.
    */
@@ -378,10 +376,6 @@ export interface User {
   id: string;
   updatedAt: string;
   createdAt: string;
-  enableAPIKey?: boolean | null;
-  apiKey?: string | null;
-  apiKeyIndex?: string | null;
-  hasAPIKey?: boolean | null;
   email: string;
   resetPasswordToken?: string | null;
   resetPasswordExpiration?: string | null;
@@ -435,6 +429,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'articles';
         value: string | Article;
+      } | null)
+    | ({
+        relationTo: 'guide-categories';
+        value: string | GuideCategory;
       } | null)
     | ({
         relationTo: 'questions';
@@ -547,7 +545,19 @@ export interface ArticlesSelect<T extends boolean = true> {
   description?: T;
   content?: T;
   tableOfContents?: T;
+  category?: T;
   icon?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "guide-categories_select".
+ */
+export interface GuideCategoriesSelect<T extends boolean = true> {
+  name?: T;
+  description?: T;
   order?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -605,10 +615,6 @@ export interface MediaSelect<T extends boolean = true> {
 export interface UsersSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
-  enableAPIKey?: T;
-  apiKey?: T;
-  apiKeyIndex?: T;
-  hasAPIKey?: T;
   email?: T;
   resetPasswordToken?: T;
   resetPasswordExpiration?: T;
