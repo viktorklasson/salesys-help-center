@@ -14,7 +14,7 @@ export const Users: CollectionConfig = {
     useAsTitle: 'email',
   },
   auth: {
-    tokenExpiration: 7200, // 2 hours
+    tokenExpiration: 32400, // 9 hours
     // No email verification: there's no email adapter, admins add users manually in the admin panel
     maxLoginAttempts: 5,
     lockTime: 600000, // 10 minutes
