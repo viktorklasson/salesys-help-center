@@ -12,7 +12,7 @@ export const linkFeature = () =>
       'question-categories',
       'endpoints',
       'api-categories',
-      'articles',
+      'guides',
     ],
     fields: ({ defaultFields }) => [
       ...defaultFields.map((field) =>
@@ -33,7 +33,9 @@ export const linkFeature = () =>
                     }
                     // A localhost address only works on your own computer: keep just the path,
                     // so the link also works on the live site
-                    url = url?.replace(/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?(?=\/|#|$)/i, '') || url;
+                    url =
+                      url?.replace(/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?(?=\/|#|$)/i, '') ||
+                      url;
                     return url || undefined;
                   },
                 ],

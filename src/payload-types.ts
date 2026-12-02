@@ -69,7 +69,7 @@ export interface Config {
   collections: {
     endpoints: Endpoint;
     'api-categories': ApiCategory;
-    articles: Article;
+    guides: Guide;
     'guide-categories': GuideCategory;
     questions: Question;
     'question-categories': QuestionCategory;
@@ -84,7 +84,7 @@ export interface Config {
   collectionsSelect: {
     endpoints: EndpointsSelect<false> | EndpointsSelect<true>;
     'api-categories': ApiCategoriesSelect<false> | ApiCategoriesSelect<true>;
-    articles: ArticlesSelect<false> | ArticlesSelect<true>;
+    guides: GuidesSelect<false> | GuidesSelect<true>;
     'guide-categories': GuideCategoriesSelect<false> | GuideCategoriesSelect<true>;
     questions: QuestionsSelect<false> | QuestionsSelect<true>;
     'question-categories': QuestionCategoriesSelect<false> | QuestionCategoriesSelect<true>;
@@ -225,14 +225,41 @@ export interface ApiCategory {
    * Lägre nummer visas först.
    */
   order?: number | null;
+  meta?: {
+    title?: string | null;
+    description?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (string | null) | Media;
+  };
   updatedAt: string;
   createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "articles".
+ * via the `definition` "media".
  */
-export interface Article {
+export interface Media {
+  id: string;
+  alt: string;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "guides".
+ */
+export interface Guide {
   id: string;
   title: string;
   /**
@@ -277,6 +304,14 @@ export interface Article {
    * Lägre nummer visas först.
    */
   order?: number | null;
+  meta?: {
+    title?: string | null;
+    description?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (string | null) | Media;
+  };
   updatedAt: string;
   createdAt: string;
 }
@@ -351,25 +386,6 @@ export interface QuestionCategory {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "media".
- */
-export interface Media {
-  id: string;
-  alt: string;
-  updatedAt: string;
-  createdAt: string;
-  url?: string | null;
-  thumbnailURL?: string | null;
-  filename?: string | null;
-  mimeType?: string | null;
-  filesize?: number | null;
-  width?: number | null;
-  height?: number | null;
-  focalX?: number | null;
-  focalY?: number | null;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
 export interface User {
@@ -427,8 +443,8 @@ export interface PayloadLockedDocument {
         value: string | ApiCategory;
       } | null)
     | ({
-        relationTo: 'articles';
-        value: string | Article;
+        relationTo: 'guides';
+        value: string | Guide;
       } | null)
     | ({
         relationTo: 'guide-categories';
@@ -532,14 +548,21 @@ export interface ApiCategoriesSelect<T extends boolean = true> {
   description?: T;
   icon?: T;
   order?: T;
+  meta?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "articles_select".
+ * via the `definition` "guides_select".
  */
-export interface ArticlesSelect<T extends boolean = true> {
+export interface GuidesSelect<T extends boolean = true> {
   title?: T;
   slug?: T;
   description?: T;
@@ -548,6 +571,13 @@ export interface ArticlesSelect<T extends boolean = true> {
   category?: T;
   icon?: T;
   order?: T;
+  meta?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }
@@ -692,6 +722,14 @@ export interface HomePage {
     };
     [k: string]: unknown;
   };
+  meta?: {
+    title?: string | null;
+    description?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (string | null) | Media;
+  };
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -761,6 +799,14 @@ export interface ApiReferencePage {
         id?: string | null;
       }[]
     | null;
+  meta?: {
+    title?: string | null;
+    description?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (string | null) | Media;
+  };
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -790,6 +836,14 @@ export interface CommonQuestionsPage {
     };
     [k: string]: unknown;
   } | null;
+  meta?: {
+    title?: string | null;
+    description?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (string | null) | Media;
+  };
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -810,6 +864,13 @@ export interface SiteSetting {
  */
 export interface HomePageSelect<T extends boolean = true> {
   lead?: T;
+  meta?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;
@@ -834,6 +895,13 @@ export interface ApiReferencePageSelect<T extends boolean = true> {
             };
         id?: T;
       };
+  meta?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;
@@ -846,6 +914,13 @@ export interface CommonQuestionsPageSelect<T extends boolean = true> {
   title?: T;
   highlightedTitle?: T;
   lead?: T;
+  meta?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

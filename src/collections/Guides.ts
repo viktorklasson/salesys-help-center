@@ -3,9 +3,9 @@ import type { CollectionConfig } from 'payload';
 import { richContent } from '../fields/richContent';
 import { iconField } from '../fields/iconField';
 
-/** Guides, listed on /guides. Called "articles" internally (database, API). */
-export const Articles: CollectionConfig = {
-  slug: 'articles',
+/** Guides, listed on /guides and shown at /guides/<slug> */
+export const Guides: CollectionConfig = {
+  slug: 'guides',
   labels: {
     singular: 'Guide',
     plural: 'Guider',

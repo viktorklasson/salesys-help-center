@@ -1,15 +1,24 @@
 import { ArrowRight } from 'lucide-react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
 import Image from 'next/image';
 
+import { SITE_NAME, seoMetadata } from '@/lib/seo';
 import config from '@/payload.config';
 import { FormattedText } from './components/FormattedText/FormattedText';
 import './page.css';
 
 // Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata(): Promise<Metadata> {
+  const payload = await getPayload({ config });
+  const page = await payload.findGlobal({ slug: 'home-page', depth: 1 });
+  // Without a description of its own, the site-wide one from the layout (site settings) applies
+  return seoMetadata(page.meta, { title: SITE_NAME });
+}
 
 export default async function HomePage() {
   const payload = await getPayload({ config });
@@ -29,7 +38,12 @@ export default async function HomePage() {
       <section className="container home-hero">
         <div>
           <div style={{ display: 'flex' }}>
-            <Image alt="SaleSys logo" width={64} height={64} src="/api/media/file/salesys-logo-img.png" />
+            <Image
+              alt="SaleSys logo"
+              width={64}
+              height={64}
+              src="/api/media/file/salesys-logo-img.png"
+            />
             <h1>Docs</h1>
           </div>
           <FormattedText className="lead" data={page.lead} />

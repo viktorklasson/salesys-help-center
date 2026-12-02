@@ -12,6 +12,7 @@ import { NavLink } from './components/NavLink/NavLink';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
 import { Metadata } from 'next';
 
+import { SITE_NAME, SITE_URL } from '@/lib/seo';
 import { THEME_SCRIPT } from '@/lib/theme';
 import config from '@/payload.config';
 
@@ -29,7 +30,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings();
   return {
     description: settings.metaDescription ?? undefined,
-    title: 'SaleSys Docs',
+    title: SITE_NAME,
+    // Makes share images (e.g. /api/media/file/…) full addresses on the live site
+    metadataBase: new URL(SITE_URL),
   };
 }
 

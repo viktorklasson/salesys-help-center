@@ -4,7 +4,6 @@ import path from 'path';
 import { buildConfig } from 'payload';
 import { fileURLToPath } from 'url';
 import sharp from 'sharp';
-
 import { Users } from './collections/Users';
 import { Media } from './collections/Media';
 import { QuestionCategories } from './collections/QuestionCategories';
@@ -12,7 +11,8 @@ import { Questions } from './collections/Questions';
 import { Endpoints } from './collections/Endpoints';
 import { ApiCategories } from './collections/ApiCategories';
 import { runContentMigrations } from './lib/contentMigrations';
-import { Articles } from './collections/Articles';
+import { seo } from './plugins/seo';
+import { Guides } from './collections/Guides';
 import { GuideCategories } from './collections/GuideCategories';
 import { codeBlockFeature } from './fields/codeBlockFeature';
 import { linkFeature } from './fields/linkFeature';
@@ -31,7 +31,7 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
     meta: {
-      robots: "noindex, nofollow"
+      robots: 'noindex, nofollow',
     },
     components: {
       // Ctrl+C/V and other keys work inside code blocks in rich text (admin/CodeBlockKeyboardProvider)
@@ -43,14 +43,14 @@ export default buildConfig({
   collections: [
     Endpoints,
     ApiCategories,
-    Articles,
+    Guides,
     GuideCategories,
     Questions,
     QuestionCategories,
     Media,
     Users,
   ],
-  globals: [HomePage, ApiReferencePage,CommonQuestionsPage, SiteSettings],
+  globals: [HomePage, ApiReferencePage, CommonQuestionsPage, SiteSettings],
   // Default editor (e.g. FAQ answers), with the same link options as every other text field
   editor: lexicalEditor({
     features: ({ defaultFeatures }) => [
@@ -67,7 +67,8 @@ export default buildConfig({
     url: process.env.DATABASE_URL || '',
   }),
   sharp,
-  plugins: [],
+  // SEO fields on guides, API categories and the page settings (plugins/seo.ts)
+  plugins: [seo],
   // Bring existing content up to date with schema changes (lib/contentMigrations); no-op when done
   onInit: runContentMigrations,
 });

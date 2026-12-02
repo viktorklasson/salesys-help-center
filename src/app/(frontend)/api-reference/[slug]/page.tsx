@@ -20,6 +20,7 @@ import {
   toCurl,
   toLines,
 } from '@/lib/apiReference';
+import { SITE_NAME, apiCategoryTitle, seoMetadata } from '@/lib/seo';
 import { endpointAnchor, slugify } from '@/lib/slugify';
 import './page.css';
 
@@ -153,7 +154,13 @@ const Method = ({ method }: { method: Endpoint['method'] }) => (
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = await getApiCategory((await params).slug);
-  return { title: category ? `${category.name} - API | SaleSys Docs` : 'SaleSys Docs' };
+  if (!category) {
+    return { title: SITE_NAME };
+  }
+  return seoMetadata(category.meta, {
+    title: apiCategoryTitle(category.name),
+    description: category.description,
+  });
 }
 
 export default async function Page({ params }: Props) {

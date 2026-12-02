@@ -35,7 +35,7 @@ export function internalLinkHref(fields: LinkFields): string {
       return withAnchor(String(doc.url ?? '/api-reference'));
     case 'api-categories':
       return withAnchor(`/api-reference/${doc.slug}`);
-    case 'articles':
+    case 'guides':
       return withAnchor(`/guides/${doc.slug}`);
     default:
       return '#';

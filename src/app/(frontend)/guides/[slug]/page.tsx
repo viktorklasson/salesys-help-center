@@ -7,6 +7,7 @@ import React from 'react';
 
 import { getHeadings } from '@/lib/headings';
 import { richTextToMarkdown, richTextToPlainText } from '@/lib/richTextToText';
+import { SITE_NAME, pageTitle, seoMetadata } from '@/lib/seo';
 import config from '@/payload.config';
 import { CopyPageButton } from '../../components/CopyPageButton/CopyPageButton';
 import { FormattedText } from '../../components/FormattedText/FormattedText';
@@ -21,7 +22,7 @@ type Props = { params: Promise<{ slug: string }> };
 const getGuide = async (slug: string) => {
   const payload = await getPayload({ config });
   const { docs } = await payload.find({
-    collection: 'articles',
+    collection: 'guides',
     where: { slug: { equals: slug } },
     limit: 1,
     // 1 so images, files and linked pages in the text come with their URL
@@ -32,9 +33,10 @@ const getGuide = async (slug: string) => {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guide = await getGuide((await params).slug);
-  return guide
-    ? { title: `${guide.title} | SaleSys Docs`, description: guide.description }
-    : { title: 'SaleSys Docs' };
+  if (!guide) {
+    return { title: SITE_NAME };
+  }
+  return seoMetadata(guide.meta, { title: pageTitle(guide.title), description: guide.description });
 }
 
 export default async function GuidePage({ params }: Props) {

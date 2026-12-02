@@ -2507,7 +2507,7 @@
                   "fields": {
                     "doc": {
                       "label": "Allt om webbformulär",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6aedb449dee21484a5ff76ae"
                     },
                     "newTab": true,
@@ -2595,7 +2595,7 @@
                   "fields": {
                     "doc": {
                       "label": "Grunderna i orderarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121237"
                     },
                     "newTab": true,
@@ -3359,7 +3359,7 @@
                   "fields": {
                     "doc": {
                       "label": "Grunderna i orderarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121237"
                     },
                     "newTab": true,
@@ -3396,7 +3396,7 @@
                   "fields": {
                     "doc": {
                       "label": "Grunderna i samtalsarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121244"
                     },
                     "newTab": true,
@@ -4071,7 +4071,7 @@
       "__v": 0
     }
   ],
-  "articles": [
+  "guides": [
     {
       "_id": {
         "$oid": "6aed9fe0e1a6bb0d0719c9ef"
@@ -15021,7 +15021,7 @@
                   "fields": {
                     "doc": {
                       "label": "Grunderna i orderarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121237"
                     },
                     "anchor": "automatiska-orderarbeten",
@@ -15097,7 +15097,7 @@
                   "version": 3,
                   "fields": {
                     "doc": {
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121237"
                     },
                     "newTab": true,
@@ -15187,7 +15187,7 @@
                   "fields": {
                     "doc": {
                       "label": "Orderarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121237"
                     },
                     "newTab": true,
@@ -15224,7 +15224,7 @@
                   "fields": {
                     "doc": {
                       "label": "Samtalsarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121244"
                     },
                     "newTab": true,
@@ -16088,7 +16088,7 @@
                   "fields": {
                     "doc": {
                       "label": "Hur du skapar en enkel ringlistintegration",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6aed9fe0e1a6bb0d0719c9ef"
                     },
                     "newTab": true,
@@ -18392,7 +18392,7 @@
                   "fields": {
                     "doc": {
                       "label": "Allt om webbformulär",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6aedb449dee21484a5ff76ae"
                     },
                     "newTab": true,
@@ -23171,7 +23171,7 @@
                   "fields": {
                     "doc": {
                       "label": "Orderarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121237"
                     },
                     "newTab": true,
@@ -23852,7 +23852,7 @@
                   "fields": {
                     "doc": {
                       "label": "Samtalsarbeten",
-                      "relationTo": "articles",
+                      "relationTo": "guides",
                       "value": "6af2f753aa73d91cea121244"
                     },
                     "newTab": true,

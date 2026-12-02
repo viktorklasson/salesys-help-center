@@ -76,7 +76,8 @@ export const getApiCategory = async (slug: string) => {
     collection: 'api-categories',
     where: { slug: { equals: slug } },
     limit: 1,
-    depth: 0,
+    // 1 so the share image in the SEO fields comes with its URL
+    depth: 1,
   });
   return docs[0];
 };

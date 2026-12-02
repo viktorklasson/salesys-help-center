@@ -1,4 +1,5 @@
 import { ChevronRight } from 'lucide-react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
@@ -7,15 +8,22 @@ import config from '@/payload.config';
 import { CmsIcon } from '../components/CmsIcon/CmsIcon';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
+import { richTextToPlainText } from '@/lib/richTextToText';
+import { pageTitle, seoMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
 import './page.css';
 
 // Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
-export const metadata = {
-  title: 'API-referens | SaleSys Docs',
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const payload = await getPayload({ config });
+  const page = await payload.findGlobal({ slug: 'api-reference-page', depth: 1 });
+  return seoMetadata(page.meta, {
+    title: pageTitle('API-referens'),
+    description: richTextToPlainText(page.lead),
+  });
+}
 
 export default async function ApiReferencePage() {
   const payload = await getPayload({ config });

@@ -1,4 +1,5 @@
 import { ArrowRight, Plus } from 'lucide-react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
@@ -6,7 +7,9 @@ import React from 'react';
 import config from '@/payload.config';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
+import { richTextToPlainText } from '@/lib/richTextToText';
 import { normalize } from '@/lib/search';
+import { pageTitle, seoMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
 import { FaqSearch } from './FaqSearch';
 import './page.css';
@@ -24,9 +27,14 @@ const searchText = (question: string, answer: unknown) =>
 // Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
-export const metadata = {
-  title: 'Vanliga frågor | SaleSys Docs',
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const payload = await getPayload({ config });
+  const page = await payload.findGlobal({ slug: 'common-questions-page', depth: 1 });
+  return seoMetadata(page.meta, {
+    title: pageTitle('Vanliga frågor'),
+    description: richTextToPlainText(page.lead),
+  });
+}
 
 export default async function CommonQuestionsPage() {
   const payload = await getPayload({ config });

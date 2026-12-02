@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
 
-import type { Article } from '@/payload-types';
+import type { Guide } from '@/payload-types';
 import config from '@/payload.config';
 import { slugify } from '@/lib/slugify';
 import { CmsIcon } from '../components/CmsIcon/CmsIcon';
@@ -19,7 +19,7 @@ export const metadata = {
   title: 'Guider | SaleSys Docs',
 };
 
-type GuideListItem = Pick<Article, 'id' | 'title' | 'slug' | 'description' | 'icon' | 'category'>;
+type GuideListItem = Pick<Guide, 'id' | 'title' | 'slug' | 'description' | 'icon' | 'category'>;
 
 /** Guides as rows with icon, title, description and an arrow, like the categories on /api-reference */
 function GuideList({ guides }: { guides: GuideListItem[] }) {
@@ -46,7 +46,7 @@ export default async function GuidesPage() {
   const [categories, guides] = await Promise.all([
     payload.find({ collection: 'guide-categories', sort: 'order', limit: 0, depth: 0 }),
     payload.find({
-      collection: 'articles',
+      collection: 'guides',
       sort: 'order',
       limit: 0,
       depth: 0,
