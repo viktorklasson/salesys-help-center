@@ -4080,7 +4080,7 @@
         "$date": "2026-11-06T09:37:36.639Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T13:27:40.403Z"
+        "$date": "2026-12-02T11:25:26.545Z"
       },
       "title": "Hur du skapar en enkel ringlistintegration",
       "slug": "hur-du-skapar-en-enkel-ringlistintegration",
@@ -4244,10 +4244,6 @@
             {
               "children": [
                 {
-                  "type": "linebreak",
-                  "version": 1
-                },
-                {
                   "detail": 0,
                   "format": 0,
                   "mode": "normal",
@@ -4294,16 +4290,6 @@
                 "blockName": "",
                 "blockType": "Code"
               }
-            },
-            {
-              "children": [],
-              "direction": null,
-              "format": "",
-              "indent": 0,
-              "type": "paragraph",
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": ""
             },
             {
               "children": [
@@ -4424,10 +4410,6 @@
             {
               "children": [
                 {
-                  "type": "linebreak",
-                  "version": 1
-                },
-                {
                   "detail": 0,
                   "format": 0,
                   "mode": "normal",
@@ -4476,16 +4458,6 @@
               }
             },
             {
-              "children": [],
-              "direction": null,
-              "format": "",
-              "indent": 0,
-              "type": "paragraph",
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": ""
-            },
-            {
               "children": [
                 {
                   "children": [
@@ -4499,22 +4471,13 @@
                       "version": 1
                     },
                     {
-                      "detail": 0,
-                      "format": 16,
-                      "mode": "normal",
-                      "style": "",
-                      "text": "POST ",
-                      "type": "text",
-                      "version": 1
-                    },
-                    {
                       "children": [
                         {
                           "detail": 0,
                           "format": 16,
                           "mode": "normal",
                           "style": "",
-                          "text": "https://app.salesys.se/api/dial/dial-group-contacts-v1/",
+                          "text": "POST /api/dial/dial-group-contacts-v1/<dialGroupId>",
                           "type": "text",
                           "version": 1
                         }
@@ -4533,6 +4496,15 @@
                     },
                     {
                       "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": ". ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
                       "format": 16,
                       "mode": "normal",
                       "style": "",
@@ -4545,25 +4517,7 @@
                       "format": 0,
                       "mode": "normal",
                       "style": "",
-                      "text": " . ",
-                      "type": "text",
-                      "version": 1
-                    },
-                    {
-                      "detail": 0,
-                      "format": 16,
-                      "mode": "normal",
-                      "style": "",
-                      "text": "<dialgroupid>",
-                      "type": "text",
-                      "version": 1
-                    },
-                    {
-                      "detail": 0,
-                      "format": 0,
-                      "mode": "normal",
-                      "style": "",
-                      "text": " är id:t på ringlistan du skapade i steg 1. Bodyn ska innehålla en ",
+                      "text": " är ID:t på ringlistan du skapade i steg 1. Bodyn ska innehålla en ",
                       "type": "text",
                       "version": 1
                     },
@@ -4683,16 +4637,6 @@
                 "blockName": "",
                 "blockType": "Code"
               }
-            },
-            {
-              "children": [],
-              "direction": null,
-              "format": "",
-              "indent": 0,
-              "type": "paragraph",
-              "version": 1,
-              "textFormat": 0,
-              "textStyle": ""
             }
           ],
           "direction": "ltr",
@@ -4702,10 +4646,13 @@
           "version": 1
         }
       },
-      "icon": "file-text",
+      "icon": "code",
       "order": 0,
       "__v": 0,
-      "tableOfContents": true
+      "tableOfContents": true,
+      "category": {
+        "$oid": "6b0ff4d2757d48bfbc0c43e4"
+      }
     },
     {
       "_id": {
@@ -4715,7 +4662,7 @@
         "$date": "2026-11-06T11:04:41.929Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T13:27:45.205Z"
+        "$date": "2026-12-02T10:41:18.306Z"
       },
       "title": "Allt om webbformulär",
       "slug": "allt-om-webbformular",
@@ -7808,10 +7755,13 @@
           "version": 1
         }
       },
-      "icon": "file-text",
+      "icon": "pen-to-square",
       "order": 0,
       "__v": 0,
-      "tableOfContents": true
+      "tableOfContents": true,
+      "category": {
+        "$oid": "6b0feb42757d48bfbc0c3e1c"
+      }
     },
     {
       "_id": {
@@ -7821,7 +7771,7 @@
         "$date": "2026-11-06T11:50:50.110Z"
       },
       "updatedAt": {
-        "$date": "2026-11-30T12:54:07.023Z"
+        "$date": "2026-12-02T10:42:23.318Z"
       },
       "title": "JSONPath och operatorer",
       "slug": "jsonpath-och-operatorer",
@@ -7836,7 +7786,7 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": "Vad är operatorer?e",
+                  "text": "Vad är operatorer?",
                   "type": "text",
                   "version": 1
                 }
@@ -11981,10 +11931,13 @@
           "version": 1
         }
       },
-      "icon": "file-text",
-      "order": 0,
+      "icon": "code",
+      "order": 3,
       "__v": 0,
-      "tableOfContents": true
+      "tableOfContents": true,
+      "category": {
+        "$oid": "6b0feb1c757d48bfbc0c3dc7"
+      }
     },
     {
       "_id": {
@@ -11994,7 +11947,7 @@
         "$date": "2026-11-10T10:52:03.922Z"
       },
       "updatedAt": {
-        "$date": "2026-11-20T10:17:29.541Z"
+        "$date": "2026-12-02T10:39:40.258Z"
       },
       "title": "Grunderna i orderarbeten",
       "slug": "grunderna-i-orderarbeten",
@@ -14794,10 +14747,13 @@
           "version": 1
         }
       },
-      "icon": "wrench",
-      "order": 10,
+      "icon": "robot",
+      "order": 0,
       "__v": 0,
-      "tableOfContents": true
+      "tableOfContents": true,
+      "category": {
+        "$oid": "6b0feb1c757d48bfbc0c3dc7"
+      }
     },
     {
       "_id": {
@@ -14807,7 +14763,7 @@
         "$date": "2026-11-10T10:52:03.979Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T10:43:25.645Z"
+        "$date": "2026-12-02T10:39:48.172Z"
       },
       "title": "Grunderna i samtalsarbeten",
       "slug": "grunderna-i-samtalsarbeten",
@@ -15176,10 +15132,13 @@
           "version": 1
         }
       },
-      "icon": "phone-call",
-      "order": 20,
+      "icon": "robot",
+      "order": 2,
       "__v": 0,
-      "tableOfContents": true
+      "tableOfContents": true,
+      "category": {
+        "$oid": "6b0feb1c757d48bfbc0c3dc7"
+      }
     },
     {
       "_id": {
@@ -15189,7 +15148,7 @@
         "$date": "2026-11-10T10:52:03.992Z"
       },
       "updatedAt": {
-        "$date": "2026-11-20T10:16:41.290Z"
+        "$date": "2026-12-02T10:35:59.591Z"
       },
       "title": "Grunderna i webhooks",
       "slug": "grunderna-i-webhooks",
@@ -16077,7 +16036,10 @@
       "icon": "webhook",
       "order": 30,
       "__v": 0,
-      "tableOfContents": true
+      "tableOfContents": true,
+      "category": {
+        "$oid": "6b0feb1c757d48bfbc0c3dc7"
+      }
     },
     {
       "_id": {
@@ -16087,7 +16049,7 @@
         "$date": "2026-11-17T13:31:10.648Z"
       },
       "updatedAt": {
-        "$date": "2026-11-20T10:13:47.393Z"
+        "$date": "2026-12-02T10:38:32.519Z"
       },
       "title": "Hur du sätter upp en ringlista",
       "slug": "hur-du-satter-upp-en-ringlista",
@@ -17162,9 +17124,12 @@
         }
       },
       "tableOfContents": true,
-      "icon": "phone-call",
+      "icon": "address-book",
       "order": 0,
-      "__v": 0
+      "__v": 0,
+      "category": {
+        "$oid": "6b0ff4c9757d48bfbc0c43d1"
+      }
     },
     {
       "_id": {
@@ -17174,7 +17139,7 @@
         "$date": "2026-11-20T11:20:50.759Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T10:20:37.744Z"
+        "$date": "2026-12-02T10:38:53.115Z"
       },
       "title": "Hur du sätter upp en avtalsmall",
       "slug": "hur-du-satter-upp-en-avtalsmall",
@@ -18373,9 +18338,12 @@
         }
       },
       "tableOfContents": true,
-      "icon": "file-text",
+      "icon": "file-contract",
       "order": 0,
-      "__v": 0
+      "__v": 0,
+      "category": {
+        "$oid": "6b0ff4c9757d48bfbc0c43d1"
+      }
     },
     {
       "_id": {
@@ -18385,7 +18353,7 @@
         "$date": "2026-11-27T08:18:52.907Z"
       },
       "updatedAt": {
-        "$date": "2026-12-02T08:49:22.472Z"
+        "$date": "2026-12-02T10:42:08.775Z"
       },
       "title": "Grunderna i vyer",
       "slug": "grunderna-i-vyer",
@@ -20226,9 +20194,74 @@
         }
       },
       "tableOfContents": true,
-      "icon": "file-text",
+      "icon": "code",
+      "order": 1,
+      "__v": 0,
+      "category": {
+        "$oid": "6b0feb42757d48bfbc0c3e1c"
+      }
+    }
+  ],
+  "guide-categories": [
+    {
+      "_id": {
+        "$oid": "6b0feb1c757d48bfbc0c3dc7"
+      },
+      "createdAt": {
+        "$date": "2026-12-02T09:55:40.832Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-02T11:07:35.597Z"
+      },
+      "name": "Order- och samtalsarbeten",
       "order": 0,
-      "__v": 0
+      "__v": 0,
+      "description": "Orderarbeten samt samtalsarbeten, och webhooks"
+    },
+    {
+      "_id": {
+        "$oid": "6b0feb42757d48bfbc0c3e1c"
+      },
+      "createdAt": {
+        "$date": "2026-12-02T09:56:18.527Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-02T11:07:19.129Z"
+      },
+      "name": "Webbformulär och vyer",
+      "order": 0,
+      "__v": 0,
+      "description": "Om vyer och webbformulär"
+    },
+    {
+      "_id": {
+        "$oid": "6b0ff4c9757d48bfbc0c43d1"
+      },
+      "createdAt": {
+        "$date": "2026-12-02T10:36:57.700Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-02T11:06:46.991Z"
+      },
+      "name": "Inne i SaleSys",
+      "order": 0,
+      "__v": 0,
+      "description": "Guider om funktioner i systemet"
+    },
+    {
+      "_id": {
+        "$oid": "6b0ff4d2757d48bfbc0c43e4"
+      },
+      "createdAt": {
+        "$date": "2026-12-02T10:37:06.775Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-02T10:43:09.397Z"
+      },
+      "name": "Integrationer",
+      "order": 0,
+      "__v": 0,
+      "description": "Exempel på integrationer"
     }
   ],
   "questions": [
