@@ -102,12 +102,14 @@ export interface Config {
   globals: {
     'home-page': HomePage;
     'api-reference-page': ApiReferencePage;
+    'guides-page': GuidesPage;
     'common-questions-page': CommonQuestionsPage;
     'site-settings': SiteSetting;
   };
   globalsSelect: {
     'home-page': HomePageSelect<false> | HomePageSelect<true>;
     'api-reference-page': ApiReferencePageSelect<false> | ApiReferencePageSelect<true>;
+    'guides-page': GuidesPageSelect<false> | GuidesPageSelect<true>;
     'common-questions-page': CommonQuestionsPageSelect<false> | CommonQuestionsPageSelect<true>;
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
   };
@@ -812,6 +814,41 @@ export interface ApiReferencePage {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "guides-page".
+ */
+export interface GuidesPage {
+  id: string;
+  /**
+   * Texten under rubriken. Tom: "Guider och fördjupningar om SaleSys".
+   */
+  lead?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  meta?: {
+    title?: string | null;
+    description?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (string | null) | Media;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "common-questions-page".
  */
 export interface CommonQuestionsPage {
@@ -895,6 +932,23 @@ export interface ApiReferencePageSelect<T extends boolean = true> {
             };
         id?: T;
       };
+  meta?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        image?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "guides-page_select".
+ */
+export interface GuidesPageSelect<T extends boolean = true> {
+  lead?: T;
   meta?:
     | T
     | {

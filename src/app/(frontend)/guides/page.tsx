@@ -1,12 +1,17 @@
 import { ChevronRight } from 'lucide-react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
 
+import { GUIDES_PAGE_DEFAULT_LEAD } from '@/globals/GuidesPage';
+import { richTextToPlainText } from '@/lib/richTextToText';
+import { pageTitle, seoMetadata } from '@/lib/seo';
+import { slugify } from '@/lib/slugify';
 import type { Guide } from '@/payload-types';
 import config from '@/payload.config';
-import { slugify } from '@/lib/slugify';
 import { CmsIcon } from '../components/CmsIcon/CmsIcon';
+import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
 // Same list style as the categories on the API reference page
 import '../api-reference/page.css';
@@ -15,9 +20,14 @@ import './page.css';
 // Always render with the latest content from the CMS (and not at build time, which has no PAYLOAD_SECRET)
 export const dynamic = 'force-dynamic';
 
-export const metadata = {
-  title: 'Guider | SaleSys Docs',
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const payload = await getPayload({ config });
+  const page = await payload.findGlobal({ slug: 'guides-page', depth: 1 });
+  return seoMetadata(page.meta, {
+    title: pageTitle('Guider'),
+    description: richTextToPlainText(page.lead) || GUIDES_PAGE_DEFAULT_LEAD,
+  });
+}
 
 type GuideListItem = Pick<Guide, 'id' | 'title' | 'slug' | 'description' | 'icon' | 'category'>;
 
@@ -43,7 +53,8 @@ function GuideList({ guides }: { guides: GuideListItem[] }) {
 
 export default async function GuidesPage() {
   const payload = await getPayload({ config });
-  const [categories, guides] = await Promise.all([
+  const [page, categories, guides] = await Promise.all([
+    payload.findGlobal({ slug: 'guides-page', depth: 1 }),
     payload.find({ collection: 'guide-categories', sort: 'order', limit: 0, depth: 0 }),
     payload.find({
       collection: 'guides',
@@ -72,7 +83,11 @@ export default async function GuidesPage() {
       <div className="container">
         <header className="page-header">
           <h1>Guider</h1>
-          <p className="lead">Guider och fördjupningar om SaleSys</p>
+          {page.lead?.root?.children?.length ? (
+            <FormattedText className="lead" data={page.lead} />
+          ) : (
+            <p className="lead">{GUIDES_PAGE_DEFAULT_LEAD}</p>
+          )}
         </header>
 
         {guides.docs.length === 0 && <p>Det finns inga guider ännu.</p>}

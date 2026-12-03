@@ -18,6 +18,7 @@ import { codeBlockFeature } from './fields/codeBlockFeature';
 import { linkFeature } from './fields/linkFeature';
 import { ApiReferencePage } from './globals/ApiReferencePage';
 import { CommonQuestionsPage } from './globals/CommonQuestionsPage';
+import { GuidesPage } from './globals/GuidesPage';
 import { HomePage } from './globals/HomePage';
 import { SiteSettings } from './globals/SiteSettings';
 
@@ -50,7 +51,7 @@ export default buildConfig({
     Media,
     Users,
   ],
-  globals: [HomePage, ApiReferencePage, CommonQuestionsPage, SiteSettings],
+  globals: [HomePage, ApiReferencePage, GuidesPage, CommonQuestionsPage, SiteSettings],
   // Default editor (e.g. FAQ answers), with the same link options as every other text field
   editor: lexicalEditor({
     features: ({ defaultFeatures }) => [

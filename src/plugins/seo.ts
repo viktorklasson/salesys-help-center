@@ -1,6 +1,7 @@
 import { seoPlugin } from '@payloadcms/plugin-seo';
 import type { GenerateDescription, GenerateTitle, GenerateURL } from '@payloadcms/plugin-seo/types';
 
+import { GUIDES_PAGE_DEFAULT_LEAD } from '../globals/GuidesPage';
 import { SITE_NAME, SITE_URL, apiCategoryTitle, pageTitle } from '../lib/seo';
 import { richTextToPlainText } from '../lib/richTextToText';
 
@@ -18,6 +19,8 @@ const generateTitle: GenerateTitle = ({ collectionConfig, globalConfig, doc }) =
       return apiCategoryTitle(doc.name);
     case 'api-reference-page':
       return pageTitle('API-referens');
+    case 'guides-page':
+      return pageTitle('Guider');
     case 'common-questions-page':
       return pageTitle('Vanliga frågor');
     default:
@@ -26,8 +29,13 @@ const generateTitle: GenerateTitle = ({ collectionConfig, globalConfig, doc }) =
 };
 
 /** Guides and API categories have a short description; the pages have an intro text (lead) */
-const generateDescription: GenerateDescription = ({ doc }) =>
-  doc.description ?? (doc.lead ? richTextToPlainText(doc.lead) : '');
+const generateDescription: GenerateDescription = ({ doc, globalConfig }) => {
+  const lead = doc.lead ? richTextToPlainText(doc.lead) : '';
+  if (!lead && globalConfig?.slug === 'guides-page') {
+    return GUIDES_PAGE_DEFAULT_LEAD;
+  }
+  return doc.description ?? lead;
+};
 
 const generateURL: GenerateURL = ({ collectionConfig, globalConfig, doc }) => {
   switch (collectionConfig?.slug ?? globalConfig?.slug) {
@@ -37,6 +45,8 @@ const generateURL: GenerateURL = ({ collectionConfig, globalConfig, doc }) => {
       return `${SITE_URL}/api-reference/${doc.slug}`;
     case 'api-reference-page':
       return `${SITE_URL}/api-reference`;
+    case 'guides-page':
+      return `${SITE_URL}/guides`;
     case 'common-questions-page':
       return `${SITE_URL}/common-questions`;
     default:
@@ -46,7 +56,7 @@ const generateURL: GenerateURL = ({ collectionConfig, globalConfig, doc }) => {
 
 export const seo = seoPlugin({
   collections: ['guides', 'api-categories'],
-  globals: ['home-page', 'api-reference-page', 'common-questions-page'],
+  globals: ['home-page', 'api-reference-page', 'guides-page', 'common-questions-page'],
   uploadsCollection: 'media',
   generateTitle,
   generateDescription,
