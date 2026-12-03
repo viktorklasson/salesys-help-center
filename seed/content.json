@@ -28781,7 +28781,7 @@
         "$date": "2026-10-26T13:27:29.842Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T12:02:50.049Z"
+        "$date": "2026-12-03T07:24:19.737Z"
       },
       "globalType": "common-questions-page",
       "title": "Vanliga",
@@ -28817,7 +28817,14 @@
           "version": 1
         }
       },
-      "__v": 0
+      "__v": 0,
+      "meta": {
+        "title": "Vanliga frågor | SaleSys Docs - Svar på dina frågor",
+        "description": "Undrar du något om SaleSys? Vi har svaren. Här listar vi de allra mest förekommande frågorna, och svaren på dessa.",
+        "image": {
+          "$oid": "6ae83a12f5ccc30b9f3fc783"
+        }
+      }
     },
     {
       "_id": {
@@ -28827,7 +28834,7 @@
         "$date": "2026-10-26T14:36:27.645Z"
       },
       "updatedAt": {
-        "$date": "2026-11-26T12:02:26.785Z"
+        "$date": "2026-12-03T07:27:54.117Z"
       },
       "globalType": "home-page",
       "lead": {
@@ -28861,7 +28868,14 @@
           "version": 1
         }
       },
-      "__v": 0
+      "__v": 0,
+      "meta": {
+        "title": "SaleSys Docs - Information om allt du behöver kring SaleSys",
+        "description": "Här samlar vi all information om hur våra API:er funkar, hur du kommer igång med det mesta i Systemet, och hur allt hänger ihop.",
+        "image": {
+          "$oid": "6ae83a12f5ccc30b9f3fc783"
+        }
+      }
     },
     {
       "_id": {
@@ -28886,7 +28900,7 @@
         "$date": "2026-10-28T07:41:48.402Z"
       },
       "updatedAt": {
-        "$date": "2026-12-02T07:20:53.304Z"
+        "$date": "2026-12-03T07:22:54.930Z"
       },
       "globalType": "api-reference-page",
       "lead": {
@@ -30204,7 +30218,14 @@
           ],
           "id": "6ae1af72e3bc98f82515358f"
         }
-      ]
+      ],
+      "meta": {
+        "title": "API-referens | SaleSys Docs - Information om våra API:er",
+        "description": "Koppla ihop SaleSys med ditt egna system. Här hittar du allt du behöver för att hämta och skicka data via vårt REST-API",
+        "image": {
+          "$oid": "6ae83a12f5ccc30b9f3fc783"
+        }
+      }
     }
   ]
 }
