@@ -38,7 +38,7 @@ function GuideList({ guides }: { guides: GuideListItem[] }) {
       {guides.map((guide) => (
         <li key={guide.id}>
           <Link href={`/guides/${guide.slug}`}>
-            <CmsIcon className="endpoint-icon" name={guide.icon} size={20} strokeWidth={1.7} />
+            <CmsIcon className="endpoint-icon" name={guide.icon} size={20} />
             <span className="endpoint-name">
               <strong>{guide.title}</strong>
               <span>{guide.description}</span>

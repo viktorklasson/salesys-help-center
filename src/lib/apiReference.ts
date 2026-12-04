@@ -5,19 +5,41 @@ import config from '@/payload.config';
 
 const API_ORIGIN = 'https://app.salesys.se';
 
-/** Splits a line at its // comment. A // inside a string (e.g. "https://…") is not a comment. */
-export const splitComment = (line: string): [code: string, comment: string | null] => {
+/**
+ * Splits a line into its code and its // comment (null when there is none).
+ * A // inside a string, e.g. "https://…", is part of the string, not a comment.
+ *
+ *   splitComment('"id": 1, // The user')  →  ['"id": 1, ', '// The user']
+ */
+export function splitComment(line: string): [code: string, comment: string | null] {
   let inString = false;
+
   for (let i = 0; i < line.length; i++) {
     const char = line[i];
-    if (inString && char === '\\')
-      i++; // Skip escaped characters, e.g. \"
-    else if (char === '"') inString = !inString;
-    else if (!inString && char === '/' && line[i + 1] === '/')
+
+    if (inString) {
+      if (char === '\\') {
+        // An escaped character, e.g. \" doesn't end the string: skip it
+        i++;
+      } else if (char === '"') {
+        inString = false;
+      }
+      continue;
+    }
+
+    if (char === '"') {
+      inString = true;
+      continue;
+    }
+
+    const commentStarts = char === '/' && line[i + 1] === '/';
+    if (commentStarts) {
       return [line.slice(0, i), line.slice(i)];
+    }
   }
+
   return [line, null];
-};
+}
 
 /** Splits text into lines. Text pasted on Windows uses \r\n, which would otherwise leave a stray \r on every line. */
 export const toLines = (text: string) => text.split(/\r\n?|\n/);

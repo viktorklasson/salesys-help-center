@@ -63,7 +63,7 @@ export const ApiCategories: CollectionConfig = {
       required: true,
       admin: { description: 'En mening som visas i listan och under rubriken.' },
     },
-    iconField('circle-help'),
+    iconField('circle-question'),
     {
       name: 'order',
       label: 'Ordning',

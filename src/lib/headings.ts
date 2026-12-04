@@ -11,7 +11,7 @@ export const textOf = (node: Node): string =>
  * A second heading with the same text gets "-2", a third "-3". Create one per text block, and call it
  * for every heading in order, so the text (FormattedText) and its table of contents get the same ids.
  */
-export const createHeadingIds = () => {
+export function createHeadingIds() {
   const used = new Map<string, number>();
   return (text: string) => {
     const base = slugify(text) || 'avsnitt';
@@ -19,19 +19,23 @@ export const createHeadingIds = () => {
     used.set(base, count);
     return count > 1 ? `${base}-${count}` : base;
   };
-};
+}
 
 export type Heading = { id: string; text: string; level: number };
 
 /** The headings in a rich text field, in order. h1 counts as h2, the same as it's shown. */
-export const getHeadings = (data: { root?: Node } | null | undefined): Heading[] => {
+export function getHeadings(data: { root?: Node } | null | undefined): Heading[] {
   const idFor = createHeadingIds();
   const headings: Heading[] = [];
   const walk = (nodes: Node[] = []) => {
     for (const node of nodes) {
       if (node.type === 'heading') {
         const text = textOf(node);
-        headings.push({ id: idFor(text), text, level: Math.max(2, Number(node.tag?.slice(1)) || 2) });
+        headings.push({
+          id: idFor(text),
+          text,
+          level: Math.max(2, Number(node.tag?.slice(1)) || 2),
+        });
       } else {
         walk(node.children);
       }
@@ -39,4 +43,4 @@ export const getHeadings = (data: { root?: Node } | null | undefined): Heading[]
   };
   walk(data?.root?.children);
   return headings;
-};
+}

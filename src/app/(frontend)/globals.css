@@ -29,6 +29,11 @@
   --danger-tint: #fde8eb;
   /* The POST label's text */
   --method-post: #1665c0;
+  /* Labels in the header search: guides yellow, FAQ questions orange */
+  --guide: #8a6a00;
+  --guide-tint: #fdf6c7;
+  --question: #c2410c;
+  --question-tint: #ffedd5;
   /* A shade deeper than --blue-tint, for labels on a hovered row */
   --blue-tint-strong: #e3eefa;
   --glow-inner: rgba(12, 74, 150, 0.14);
@@ -93,6 +98,10 @@
   --danger: #f87171;
   --danger-tint: rgba(248, 113, 113, 0.18);
   --method-post: #60aff0;
+  --guide: #fde047;
+  --guide-tint: rgba(253, 224, 71, 0.16);
+  --question: #fb923c;
+  --question-tint: rgba(251, 146, 60, 0.18);
   /* No glow: the page is flat */
   --glow-inner: transparent;
   --glow-outer: transparent;

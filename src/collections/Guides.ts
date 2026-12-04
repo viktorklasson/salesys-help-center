@@ -72,7 +72,7 @@ export const Guides: CollectionConfig = {
         position: 'sidebar',
       },
     },
-    iconField('file-text'),
+    iconField('file-lines'),
     {
       name: 'order',
       label: 'Ordning',

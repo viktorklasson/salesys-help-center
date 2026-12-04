@@ -10,7 +10,6 @@ import { QuestionCategories } from './collections/QuestionCategories';
 import { Questions } from './collections/Questions';
 import { Endpoints } from './collections/Endpoints';
 import { ApiCategories } from './collections/ApiCategories';
-import { runContentMigrations } from './lib/contentMigrations';
 import { seo } from './plugins/seo';
 import { Guides } from './collections/Guides';
 import { GuideCategories } from './collections/GuideCategories';
@@ -70,6 +69,4 @@ export default buildConfig({
   sharp,
   // SEO fields on guides, API categories and the page settings (plugins/seo.ts)
   plugins: [seo],
-  // Bring existing content up to date with schema changes (lib/contentMigrations); no-op when done
-  onInit: runContentMigrations,
 });

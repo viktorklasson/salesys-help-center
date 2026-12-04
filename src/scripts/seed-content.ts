@@ -1,6 +1,6 @@
 /**
  * Replaces all content with the backup in seed/: every collection and global, and the uploaded files.
- * Users are never touched. Older backups are brought up to date afterwards (lib/contentMigrations).
+ * Users are never touched.
  *
  *   npm run content:seed                     (locally)
  *   docker compose run --rm --build seed     (on the server)
@@ -11,7 +11,6 @@ import { BSON } from 'mongodb';
 import { getPayload } from 'payload';
 
 import config from '../payload.config';
-import { runContentMigrations } from '../lib/contentMigrations';
 import { CONTENT_FILE, MEDIA_DIR, getContentCollections, getUploadDirs } from './content';
 
 if (!fs.existsSync(CONTENT_FILE)) {
@@ -40,9 +39,6 @@ for (const { slug, dir } of getUploadDirs(payload)) {
   fs.cpSync(source, dir, { recursive: true });
   console.log(`${slug} files: ${fs.readdirSync(source).length}`);
 }
-
-// A backup from before a schema change gets the same update as the live database
-await runContentMigrations(payload);
 
 console.log('\nReplaced all content with the backup.');
 process.exit(0);

@@ -1,0 +1,157 @@
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 260px;
+
+  /* No room next to the logo and buttons on small screens */
+  @media (max-width: 640px) {
+    display: none;
+  }
+
+  .search-bar-icon {
+    position: absolute;
+    left: 12px;
+    color: var(--muted);
+    pointer-events: none;
+  }
+
+  .search-bar-input {
+    width: 100%;
+    height: 38px;
+    padding: 0 12px 0 38px;
+    font: inherit;
+    font-size: 15px;
+    color: var(--control-text);
+    background: var(--surface);
+    border: 1px solid var(--control-border);
+    border-radius: 10px;
+    transition:
+      border-color 0.15s var(--ease),
+      box-shadow 0.15s var(--ease);
+
+    &::placeholder {
+      color: var(--muted);
+    }
+
+    &:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px var(--blue-tint);
+    }
+
+    /* Escape clears the field; the browser's own × button is left out to match the design */
+    &::-webkit-search-cancel-button {
+      display: none;
+    }
+  }
+
+  /* Results below the field, wider than it, aligned to its right edge */
+  .search-bar-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 420px;
+    max-width: calc(100vw - 20px);
+    padding: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow-menu);
+  }
+
+  .search-bar-message {
+    margin: 0;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .search-bar-results {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .search-bar-result {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 10px;
+    border-radius: 8px;
+  }
+
+  [aria-selected='true'] .search-bar-result {
+    background: var(--blue-tint);
+
+    .search-bar-result-title {
+      color: var(--blue);
+    }
+  }
+
+  .search-bar-result-type {
+    flex-shrink: 0;
+    min-width: 52px;
+    margin-top: 2px;
+    padding: 2px 6px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    /* API categories: blue */
+    color: var(--blue);
+    background: var(--blue-tint-strong);
+    border-radius: 6px;
+
+    &[data-kind='guide'] {
+      color: var(--guide);
+      background: var(--guide-tint);
+    }
+
+    &[data-kind='question'] {
+      color: var(--question);
+      background: var(--question-tint);
+    }
+
+    /* Endpoints: the same colors as their method on the API pages */
+    &[data-kind='get'] {
+      color: var(--success);
+      background: var(--success-tint);
+    }
+
+    &[data-kind='post'] {
+      color: var(--method-post);
+      background: var(--blue-tint-strong);
+    }
+
+    &[data-kind='put'],
+    &[data-kind='patch'] {
+      color: var(--warning);
+      background: var(--warning-tint);
+    }
+
+    &[data-kind='delete'] {
+      color: var(--danger);
+      background: var(--danger-tint);
+    }
+  }
+
+  .search-bar-result-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .search-bar-result-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--heading);
+  }
+
+  .search-bar-result-description {
+    overflow: hidden;
+    font-size: 13px;
+    color: var(--muted);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}

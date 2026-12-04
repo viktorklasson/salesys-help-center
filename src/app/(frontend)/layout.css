@@ -27,11 +27,15 @@
   }
 }
 
-/* The theme button and, on small screens, the hamburger menu, at the far right */
+/* Search, the theme button and, on small screens, the hamburger menu, at the far right */
 .site-header-actions {
   display: flex;
   align-items: center;
   gap: 4px;
+
+  .search-bar {
+    margin-right: 8px;
+  }
   margin-left: auto;
 }
 

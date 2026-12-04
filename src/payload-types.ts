@@ -220,7 +220,7 @@ export interface ApiCategory {
    */
   description: string;
   /**
-   * Namnet på en gratisikon från fontawesome.com, t.ex. house, fa-regular fa-bell eller fa-brands fa-github. Sajtens egna ikoner fungerar också: calendar-days, circle-help, contact, file-text, log-in, message-circle, package, pen-line, phone-call, shopping-cart, users, webhook, wrench.
+   * Namnet på en gratisikon från fontawesome.com, t.ex. house, fa-regular fa-bell eller fa-brands fa-github.
    */
   icon?: string | null;
   /**
@@ -299,7 +299,7 @@ export interface Guide {
    */
   category?: (string | null) | GuideCategory;
   /**
-   * Namnet på en gratisikon från fontawesome.com, t.ex. house, fa-regular fa-bell eller fa-brands fa-github. Sajtens egna ikoner fungerar också: calendar-days, circle-help, contact, file-text, log-in, message-circle, package, pen-line, phone-call, shopping-cart, users, webhook, wrench.
+   * Namnet på en gratisikon från fontawesome.com, t.ex. house, fa-regular fa-bell eller fa-brands fa-github.
    */
   icon?: string | null;
   /**

@@ -186,12 +186,7 @@ export default async function Page({ params }: Props) {
 
         <header className="page-header api-category-header">
           <div className="page-title-container">
-            <CmsIcon
-              className="api-category-icon"
-              name={category.icon}
-              size={48}
-              strokeWidth={1.5}
-            />
+            <CmsIcon className="api-category-icon" name={category.icon} size={48} />
             <h1>{category.name}</h1>
           </div>
           <p className="lead">{category.description}</p>

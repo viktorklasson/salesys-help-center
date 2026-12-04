@@ -14,8 +14,6 @@ import { slugify } from '@/lib/slugify';
 import { FaqSearch } from './FaqSearch';
 import './page.css';
 
-type TextNode = { text?: string; children?: TextNode[] };
-
 /** All text in a rich text answer, with a space between paragraphs and list items */
 const plainText = (node: TextNode | undefined): string =>
   node?.text ?? (node?.children ?? []).map(plainText).join(' ');

@@ -3941,7 +3941,7 @@
       "name": "Samtal",
       "slug": "dial",
       "description": "Samtal, SMS, samtalsarbeten, ringlistor, och e-post",
-      "icon": "phone-call",
+      "icon": "phone-volume",
       "order": 10,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
@@ -3958,7 +3958,7 @@
       "name": "Kontakter",
       "slug": "contacts",
       "description": "Kontakter och kontaktfält",
-      "icon": "contact",
+      "icon": "address-card",
       "order": 20,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
@@ -3992,7 +3992,7 @@
       "name": "Avtal",
       "slug": "offers",
       "description": "Avtal och webbformulär",
-      "icon": "pen-line",
+      "icon": "pen",
       "order": 40,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
@@ -4009,7 +4009,7 @@
       "name": "Produkter",
       "slug": "products",
       "description": "Produkter, produktkategorier och produktfält",
-      "icon": "package",
+      "icon": "box",
       "order": 50,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
@@ -4066,7 +4066,7 @@
       "name": "Händelser",
       "slug": "events",
       "description": "Webhooks",
-      "icon": "webhook",
+      "icon": "plug",
       "order": 80,
       "__v": 0
     }
@@ -16208,7 +16208,7 @@
           "version": 1
         }
       },
-      "icon": "webhook",
+      "icon": "plug",
       "order": 30,
       "__v": 0,
       "tableOfContents": true,

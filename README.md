@@ -27,10 +27,6 @@ uploaded files. Admin users are never part of it.
 
 Seeding replaces all content, including edits made since the last export, so export first if in doubt.
 
-When the schema changes in a way that affects stored content, the update is written in
-`src/lib/contentMigrations.ts`. It runs by itself when the app starts and after every seed (so older
-backups are upgraded too); there is no separate command.
-
 ## Production
 
 The app runs with Docker Compose: the app (built from the `Dockerfile`) and MongoDB. The app listens on

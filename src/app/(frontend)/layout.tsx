@@ -9,6 +9,7 @@ import './layout.css';
 import { MobileMenu } from './components/MobileMenu/MobileMenu';
 import { HashTarget } from './components/HashTarget/HashTarget';
 import { NavLink } from './components/NavLink/NavLink';
+import { SearchBar } from './components/SearchBar/SearchBar';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
 import { Metadata } from 'next';
 
@@ -80,6 +81,7 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
             </Link>
             <nav className="site-nav">{navLinks}</nav>
             <div className="site-header-actions">
+              <SearchBar />
               <ThemeToggle />
               <MobileMenu>{navLinks}</MobileMenu>
             </div>

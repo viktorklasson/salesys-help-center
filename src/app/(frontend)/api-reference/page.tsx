@@ -90,12 +90,7 @@ export default async function ApiReferencePage() {
               {categories.docs.map((category) => (
                 <li key={category.id}>
                   <Link href={`/api-reference/${category.slug}`}>
-                    <CmsIcon
-                      className="endpoint-icon"
-                      name={category.icon}
-                      size={20}
-                      strokeWidth={1.7}
-                    />
+                    <CmsIcon className="endpoint-icon" name={category.icon} size={20} />
                     <span className="endpoint-name">
                       <strong>{category.name}</strong>
                       <span>{category.description}</span>
