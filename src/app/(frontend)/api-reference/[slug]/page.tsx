@@ -20,7 +20,7 @@ import {
   toCurl,
   toLines,
 } from '@/lib/apiReference';
-import { SITE_NAME, apiCategoryTitle, seoMetadata } from '@/lib/seo';
+import { SITE_NAME, apiCategoryTitle, pageMetadata } from '@/lib/seo';
 import { endpointAnchor, slugify } from '@/lib/slugify';
 import './page.css';
 
@@ -157,7 +157,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!category) {
     return { title: SITE_NAME };
   }
-  return seoMetadata(category.meta, {
+  return pageMetadata({
     title: apiCategoryTitle(category.name),
     description: category.description,
   });

@@ -3949,8 +3949,7 @@
       "updatedAt": {
         "$date": "2026-12-04T09:17:03.114Z"
       },
-      "__v": 0,
-      "meta": {}
+      "__v": 0
     },
     {
       "_id": {
@@ -3967,8 +3966,7 @@
       "updatedAt": {
         "$date": "2026-12-04T09:17:15.013Z"
       },
-      "__v": 0,
-      "meta": {}
+      "__v": 0
     },
     {
       "_id": {
@@ -4002,8 +4000,7 @@
       "updatedAt": {
         "$date": "2026-12-04T09:17:48.979Z"
       },
-      "__v": 0,
-      "meta": {}
+      "__v": 0
     },
     {
       "_id": {
@@ -4020,8 +4017,7 @@
       "updatedAt": {
         "$date": "2026-12-04T09:18:16.167Z"
       },
-      "__v": 0,
-      "meta": {}
+      "__v": 0
     },
     {
       "_id": {
@@ -4072,8 +4068,7 @@
       "description": "Webhooks",
       "icon": "clock",
       "order": 80,
-      "__v": 0,
-      "meta": {}
+      "__v": 0
     }
   ],
   "guides": [
@@ -4831,8 +4826,7 @@
       "tableOfContents": true,
       "category": {
         "$oid": "6b0ff4d2757d48bfbc0c43e4"
-      },
-      "meta": {}
+      }
     },
     {
       "_id": {
@@ -16219,8 +16213,7 @@
       "tableOfContents": true,
       "category": {
         "$oid": "6b0feb1c757d48bfbc0c3dc7"
-      },
-      "meta": {}
+      }
     },
     {
       "_id": {
@@ -21267,7 +21260,6 @@
       "tableOfContents": true,
       "icon": "user",
       "order": 3,
-      "meta": {},
       "__v": 0,
       "category": {
         "$oid": "6b0ff4c9757d48bfbc0c43d1"
@@ -29889,14 +29881,7 @@
           "version": 1
         }
       },
-      "__v": 0,
-      "meta": {
-        "title": "Vanliga frågor | SaleSys Docs - Svar på dina frågor",
-        "description": "Undrar du något om SaleSys? Vi har svaren. Här listar vi de allra mest förekommande frågorna, och svaren på dessa.",
-        "image": {
-          "$oid": "6ae83a12f5ccc30b9f3fc783"
-        }
-      }
+      "__v": 0
     },
     {
       "_id": {
@@ -29940,14 +29925,7 @@
           "version": 1
         }
       },
-      "__v": 0,
-      "meta": {
-        "title": "SaleSys Docs - Information om allt du behöver kring SaleSys",
-        "description": "Här samlar vi all information om hur våra API:er funkar, hur du kommer igång med det mesta i Systemet, och hur allt hänger ihop.",
-        "image": {
-          "$oid": "6ae83a12f5ccc30b9f3fc783"
-        }
-      }
+      "__v": 0
     },
     {
       "_id": {
@@ -29960,7 +29938,6 @@
         "$date": "2026-11-26T12:02:33.292Z"
       },
       "globalType": "site-settings",
-      "metaDescription": "Guider och svar på vanliga frågor om SaleSys",
       "footerText": "© 2026 SaleSys Sverige AB",
       "__v": 0
     },
@@ -31290,14 +31267,7 @@
           ],
           "id": "6ae1af72e3bc98f82515358f"
         }
-      ],
-      "meta": {
-        "title": "API-referens | SaleSys Docs - Information om våra API:er",
-        "description": "Koppla ihop SaleSys med ditt egna system. Här hittar du allt du behöver för att hämta och skicka data via vårt REST-API",
-        "image": {
-          "$oid": "6ae83a12f5ccc30b9f3fc783"
-        }
-      }
+      ]
     },
     {
       "_id": {
@@ -31310,13 +31280,6 @@
         "$date": "2026-12-03T08:16:47.228Z"
       },
       "globalType": "guides-page",
-      "meta": {
-        "title": "Guider | SaleSys Docs - Djupgående information om allt",
-        "description": "Här finns mer djupgående information om det allra mesta, exempelvis hur du kommer igång med integrationer, hur du sätter upp en ringlista, m.m.",
-        "image": {
-          "$oid": "6ae83a12f5ccc30b9f3fc783"
-        }
-      },
       "__v": 0
     }
   ]

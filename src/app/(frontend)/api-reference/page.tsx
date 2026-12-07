@@ -8,22 +8,14 @@ import config from '@/payload.config';
 import { CmsIcon } from '../components/CmsIcon/CmsIcon';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
-import { richTextToPlainText } from '@/lib/richTextToText';
-import { pageTitle, seoMetadata } from '@/lib/seo';
+import { PAGE_SEO, pageMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
 import './page.css';
 
 // Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata(): Promise<Metadata> {
-  const payload = await getPayload({ config });
-  const page = await payload.findGlobal({ slug: 'api-reference-page', depth: 1 });
-  return seoMetadata(page.meta, {
-    title: pageTitle('API-referens'),
-    description: richTextToPlainText(page.lead),
-  });
-}
+export const metadata: Metadata = pageMetadata(PAGE_SEO.apiReference);
 
 export default async function ApiReferencePage() {
   const payload = await getPayload({ config });

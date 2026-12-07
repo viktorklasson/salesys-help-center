@@ -1,16 +1,20 @@
 import type { Metadata } from 'next';
 
-import type { Media } from '@/payload-types';
-
 /**
- * Page titles, descriptions and share images. The SEO fields (plugin-seo, set up in plugins/seo.ts)
- * let editors override them per page; when they're empty, pages use their own title and description.
+ * Page titles, descriptions and the share image, set here in code (not in the CMS). Guides and API
+ * categories use their own title and description.
  */
 
 export const SITE_NAME = 'SaleSys Docs';
 
 /** The live site, for full addresses, e.g. in share previews */
 export const SITE_URL = 'https://docs.salesys.io';
+
+/** For pages without a description of their own */
+export const SITE_DESCRIPTION = 'Guider och svar på vanliga frågor om SaleSys';
+
+/** The picture in share previews (public/share-image.png) */
+const SHARE_IMAGE = '/share-image.png';
 
 /** "Guider | SaleSys Docs" */
 export function pageTitle(name: string) {
@@ -22,37 +26,43 @@ export function apiCategoryTitle(name: string) {
   return pageTitle(`${name} - API`);
 }
 
-/** The SEO fields as stored on a document (the "meta" group added by plugin-seo) */
-type SeoFields =
-  | {
-      title?: string | null;
-      description?: string | null;
-      image?: string | Media | null;
-    }
-  | null
-  | undefined;
+type PageSeo = { title: string; description?: string | null };
 
-/**
- * A page's metadata: the SEO fields where filled in, otherwise the page's own title and description.
- * The image (when the field is queried with depth ≥ 1) becomes the picture in share previews.
- */
-export function seoMetadata(
-  seo: SeoFields,
-  fallback: { title: string; description?: string | null },
-): Metadata {
-  const title = seo?.title?.trim() || fallback.title;
-  const description = seo?.description?.trim() || fallback.description || undefined;
-  const image = typeof seo?.image === 'object' ? seo.image?.url : undefined;
+/** The fixed pages */
+export const PAGE_SEO = {
+  home: {
+    title: 'SaleSys Docs - Information om allt du behöver kring SaleSys',
+    description:
+      'Här samlar vi all information om hur våra API:er funkar, hur du kommer igång med det mesta i Systemet, och hur allt hänger ihop.',
+  },
+  apiReference: {
+    title: 'API-referens | SaleSys Docs - Information om våra API:er',
+    description:
+      'Koppla ihop SaleSys med ditt egna system. Här hittar du allt du behöver för att hämta och skicka data via vårt REST-API',
+  },
+  guides: {
+    title: 'Guider | SaleSys Docs - Djupgående information om allt',
+    description:
+      'Här finns mer djupgående information om det allra mesta, exempelvis hur du kommer igång med integrationer, hur du sätter upp en ringlista, m.m.',
+  },
+  commonQuestions: {
+    title: 'Vanliga frågor | SaleSys Docs - Svar på dina frågor',
+    description:
+      'Undrar du något om SaleSys? Vi har svaren. Här listar vi de allra mest förekommande frågorna, och svaren på dessa.',
+  },
+} satisfies Record<string, PageSeo>;
 
-  // Only set what's known, so the layout's description still applies when a page has none
+/** A page's title, description and share preview */
+export function pageMetadata({ title, description }: PageSeo): Metadata {
+  const text = description?.trim() || SITE_DESCRIPTION;
   return {
     title,
-    ...(description && { description }),
+    description: text,
     openGraph: {
       title,
+      description: text,
       siteName: SITE_NAME,
-      ...(description && { description }),
-      ...(image && { images: [image] }),
+      images: [SHARE_IMAGE],
     },
   };
 }

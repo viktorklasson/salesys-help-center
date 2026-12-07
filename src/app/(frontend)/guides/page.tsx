@@ -5,8 +5,7 @@ import { getPayload } from 'payload';
 import React from 'react';
 
 import { GUIDES_PAGE_DEFAULT_LEAD } from '@/globals/GuidesPage';
-import { richTextToPlainText } from '@/lib/richTextToText';
-import { pageTitle, seoMetadata } from '@/lib/seo';
+import { PAGE_SEO, pageMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
 import type { Guide } from '@/payload-types';
 import config from '@/payload.config';
@@ -20,14 +19,7 @@ import './page.css';
 // Always render with the latest content from the CMS (and not at build time, which has no PAYLOAD_SECRET)
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata(): Promise<Metadata> {
-  const payload = await getPayload({ config });
-  const page = await payload.findGlobal({ slug: 'guides-page', depth: 1 });
-  return seoMetadata(page.meta, {
-    title: pageTitle('Guider'),
-    description: richTextToPlainText(page.lead) || GUIDES_PAGE_DEFAULT_LEAD,
-  });
-}
+export const metadata: Metadata = pageMetadata(PAGE_SEO.guides);
 
 type GuideListItem = Pick<Guide, 'id' | 'title' | 'slug' | 'description' | 'icon' | 'category'>;
 

@@ -10,7 +10,6 @@ import { QuestionCategories } from './collections/QuestionCategories';
 import { Questions } from './collections/Questions';
 import { Endpoints } from './collections/Endpoints';
 import { ApiCategories } from './collections/ApiCategories';
-import { seo } from './plugins/seo';
 import { Guides } from './collections/Guides';
 import { GuideCategories } from './collections/GuideCategories';
 import { codeBlockFeature } from './fields/codeBlockFeature';
@@ -67,6 +66,4 @@ export default buildConfig({
     url: process.env.DATABASE_URL || '',
   }),
   sharp,
-  // SEO fields on guides, API categories and the page settings (plugins/seo.ts)
-  plugins: [seo],
 });

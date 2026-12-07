@@ -5,7 +5,7 @@ import { getPayload } from 'payload';
 import React from 'react';
 import Image from 'next/image';
 
-import { SITE_NAME, seoMetadata } from '@/lib/seo';
+import { PAGE_SEO, pageMetadata } from '@/lib/seo';
 import config from '@/payload.config';
 import { FormattedText } from './components/FormattedText/FormattedText';
 import './page.css';
@@ -13,12 +13,7 @@ import './page.css';
 // Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata(): Promise<Metadata> {
-  const payload = await getPayload({ config });
-  const page = await payload.findGlobal({ slug: 'home-page', depth: 1 });
-  // Without a description of its own, the site-wide one from the layout (site settings) applies
-  return seoMetadata(page.meta, { title: SITE_NAME });
-}
+export const metadata: Metadata = pageMetadata(PAGE_SEO.home);
 
 export default async function HomePage() {
   const payload = await getPayload({ config });

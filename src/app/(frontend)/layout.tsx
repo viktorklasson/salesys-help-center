@@ -13,7 +13,7 @@ import { SearchBar } from './components/SearchBar/SearchBar';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
 import { Metadata } from 'next';
 
-import { SITE_NAME, SITE_URL } from '@/lib/seo';
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/seo';
 import { THEME_SCRIPT } from '@/lib/theme';
 import config from '@/payload.config';
 
@@ -27,15 +27,12 @@ const getSiteSettings = async () => {
   return payload.findGlobal({ slug: 'site-settings' });
 };
 
-export async function generateMetadata(): Promise<Metadata> {
-  const settings = await getSiteSettings();
-  return {
-    description: settings.metaDescription ?? undefined,
-    title: SITE_NAME,
-    // Makes share images (e.g. /api/media/file/…) full addresses on the live site
-    metadataBase: new URL(SITE_URL),
-  };
-}
+export const metadata: Metadata = {
+  description: SITE_DESCRIPTION,
+  title: SITE_NAME,
+  // Makes share images full addresses on the live site
+  metadataBase: new URL(SITE_URL),
+};
 
 export default async function RootLayout(props: { children: React.ReactNode }) {
   const { children } = props;

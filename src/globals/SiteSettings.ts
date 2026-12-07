@@ -11,11 +11,6 @@ export const SiteSettings: GlobalConfig = {
   },
   fields: [
     {
-      name: 'metaDescription',
-      label: 'Beskrivning för sökmotorer',
-      type: 'textarea',
-    },
-    {
       name: 'footerText',
       label: 'Text i sidfoten',
       type: 'text',

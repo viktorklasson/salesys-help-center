@@ -7,7 +7,7 @@ import React from 'react';
 
 import { getHeadings } from '@/lib/headings';
 import { richTextToMarkdown, richTextToPlainText } from '@/lib/richTextToText';
-import { SITE_NAME, pageTitle, seoMetadata } from '@/lib/seo';
+import { SITE_NAME, pageMetadata, pageTitle } from '@/lib/seo';
 import config from '@/payload.config';
 import { CopyPageButton } from '../../components/CopyPageButton/CopyPageButton';
 import { FormattedText } from '../../components/FormattedText/FormattedText';
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!guide) {
     return { title: SITE_NAME };
   }
-  return seoMetadata(guide.meta, { title: pageTitle(guide.title), description: guide.description });
+  return pageMetadata({ title: pageTitle(guide.title), description: guide.description });
 }
 
 export default async function GuidePage({ params }: Props) {
