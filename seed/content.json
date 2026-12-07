@@ -3941,15 +3941,16 @@
       "name": "Samtal",
       "slug": "dial",
       "description": "Samtal, SMS, samtalsarbeten, ringlistor, och e-post",
-      "icon": "phone-volume",
+      "icon": "phone",
       "order": 10,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T11:02:06.104Z"
+        "$date": "2026-12-04T09:17:03.114Z"
       },
-      "__v": 0
+      "__v": 0,
+      "meta": {}
     },
     {
       "_id": {
@@ -3958,15 +3959,16 @@
       "name": "Kontakter",
       "slug": "contacts",
       "description": "Kontakter och kontaktfält",
-      "icon": "address-card",
+      "icon": "address-book",
       "order": 20,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T11:02:09.817Z"
+        "$date": "2026-12-04T09:17:15.013Z"
       },
-      "__v": 0
+      "__v": 0,
+      "meta": {}
     },
     {
       "_id": {
@@ -3992,15 +3994,16 @@
       "name": "Avtal",
       "slug": "offers",
       "description": "Avtal och webbformulär",
-      "icon": "pen",
+      "icon": "file-contract",
       "order": 40,
       "createdAt": {
         "$date": "2026-11-17T10:42:44.756Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T11:02:17.839Z"
+        "$date": "2026-12-04T09:17:48.979Z"
       },
-      "__v": 0
+      "__v": 0,
+      "meta": {}
     },
     {
       "_id": {
@@ -4015,9 +4018,10 @@
         "$date": "2026-11-17T10:42:44.756Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T11:02:23.183Z"
+        "$date": "2026-12-04T09:18:16.167Z"
       },
-      "__v": 0
+      "__v": 0,
+      "meta": {}
     },
     {
       "_id": {
@@ -4061,14 +4065,15 @@
         "$date": "2026-11-17T10:56:50.715Z"
       },
       "updatedAt": {
-        "$date": "2026-11-17T11:01:54.372Z"
+        "$date": "2026-12-04T09:19:06.655Z"
       },
       "name": "Händelser",
       "slug": "events",
       "description": "Webhooks",
-      "icon": "plug",
+      "icon": "clock",
       "order": 80,
-      "__v": 0
+      "__v": 0,
+      "meta": {}
     }
   ],
   "guides": [
@@ -15323,7 +15328,7 @@
         "$date": "2026-11-10T10:52:03.992Z"
       },
       "updatedAt": {
-        "$date": "2026-12-02T10:35:59.591Z"
+        "$date": "2026-12-04T09:20:35.140Z"
       },
       "title": "Grunderna i webhooks",
       "slug": "grunderna-i-webhooks",
@@ -16208,13 +16213,14 @@
           "version": 1
         }
       },
-      "icon": "plug",
+      "icon": "clock",
       "order": 30,
       "__v": 0,
       "tableOfContents": true,
       "category": {
         "$oid": "6b0feb1c757d48bfbc0c3dc7"
-      }
+      },
+      "meta": {}
     },
     {
       "_id": {
