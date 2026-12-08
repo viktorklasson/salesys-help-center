@@ -1301,7 +1301,7 @@
         "$date": "2026-10-28T10:03:49.217Z"
       },
       "updatedAt": {
-        "$date": "2026-11-03T09:44:21.426Z"
+        "$date": "2026-12-08T07:50:37.131Z"
       },
       "method": "POST",
       "path": "/api/dial/call-actions-v1",
@@ -1321,7 +1321,44 @@
                   "format": 0,
                   "mode": "normal",
                   "style": "",
-                  "text": "Ett samtalsarbete utför någonting löpande på ringda samtal, eller pågående samtal. Läs mer på sidan om samtalsarbeten.",
+                  "text": "Ett samtalsarbete utför någonting löpande på ringda samtal, eller pågående samtal. Läs mer på ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "sidan om samtalsarbeten",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "doc": {
+                      "label": "Grunderna i samtalsarbeten",
+                      "relationTo": "guides",
+                      "value": "6af2f753aa73d91cea121244"
+                    },
+                    "newTab": true,
+                    "linkType": "internal"
+                  },
+                  "id": "6b17b6c0877c2c4471a67090"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ".",
                   "type": "text",
                   "version": 1
                 }
