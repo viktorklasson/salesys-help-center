@@ -4,18 +4,11 @@ import { Search } from 'lucide-react';
 import Link from 'next/link';
 import React, { useEffect, useId, useRef, useState } from 'react';
 
-import type { SearchEntry } from '@/lib/search';
+import { SEARCH_DEBOUNCE_MS } from '@/lib/constants';
+import type { SearchEntry } from '@/types/search';
 import { search } from './searchApi';
 import './SearchBar.css';
 
-/** Wait this long after the last keystroke before asking the API */
-const DEBOUNCE_MS = 200;
-
-/**
- * Search field in the header: finds guides, API categories, endpoints and FAQ questions
- * (every word typed has to match, filtered by Payload's API) and lists them below the field.
- * Arrow keys pick a result, Enter opens it, Escape clears the field.
- */
 export function SearchBar() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchEntry[]>([]);
@@ -37,7 +30,6 @@ export function SearchBar() {
       return;
     }
 
-    // A newer query cancels the request for the previous one
     const controller = new AbortController();
     setLoading(true);
     const timer = setTimeout(async () => {
@@ -53,7 +45,7 @@ export function SearchBar() {
         setFailed(true);
       }
       setLoading(false);
-    }, DEBOUNCE_MS);
+    }, SEARCH_DEBOUNCE_MS);
 
     return () => {
       clearTimeout(timer);

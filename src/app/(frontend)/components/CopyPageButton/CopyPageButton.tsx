@@ -5,17 +5,12 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import './CopyPageButton.css';
 
-/**
- * "Kopiera sida" copies the page as plain text; the arrow next to it opens a menu for copying it
- * as Markdown instead, or asking Claude or ChatGPT about the page. Shows "Kopierat" for a moment after copying.
- */
 export function CopyPageButton({ markdown, text }: { markdown: string; text: string }) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const resetTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
-  // Close the menu on a click outside it or Escape
   useEffect(() => {
     if (!open) {
       return;
@@ -40,7 +35,6 @@ export function CopyPageButton({ markdown, text }: { markdown: string; text: str
 
   useEffect(() => () => clearTimeout(resetTimer.current), []);
 
-  /** A new chat with the AI service, with a question about this page already typed in (not sent) */
   function askUrl(chatUrl: string) {
     const question = `Läs ${window.location.href} så att jag kan ställa frågor om innehållet.`;
     return `${chatUrl}?q=${encodeURIComponent(question)}`;

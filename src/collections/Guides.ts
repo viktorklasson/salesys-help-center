@@ -3,7 +3,6 @@ import type { CollectionConfig } from 'payload';
 import { richContent } from '../fields/richContent';
 import { iconField } from '../fields/iconField';
 
-/** Guides, listed on /guides and shown at /guides/<slug> */
 export const Guides: CollectionConfig = {
   slug: 'guides',
   labels: {

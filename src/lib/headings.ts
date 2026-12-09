@@ -1,9 +1,7 @@
+import type { Heading, RichText, RichTextNode } from '@/types/richText';
 import { slugify } from './slugify';
 
-type Node = { type?: string; tag?: string; text?: string; children?: Node[] };
-
-/** All text inside a node, e.g. a heading with bold parts */
-export const textOf = (node: Node): string =>
+export const textOf = (node: RichTextNode): string =>
   node.text ?? (node.children ?? []).map(textOf).join('');
 
 /**
@@ -21,13 +19,11 @@ export function createHeadingIds() {
   };
 }
 
-export type Heading = { id: string; text: string; level: number };
-
-/** The headings in a rich text field, in order. h1 counts as h2, the same as it's shown. */
-export function getHeadings(data: { root?: Node } | null | undefined): Heading[] {
+/** h1 counts as h2, the same as it's shown */
+export function getHeadings(data: RichText): Heading[] {
   const idFor = createHeadingIds();
   const headings: Heading[] = [];
-  const walk = (nodes: Node[] = []) => {
+  const walk = (nodes: RichTextNode[] = []) => {
     for (const node of nodes) {
       if (node.type === 'heading') {
         const text = textOf(node);

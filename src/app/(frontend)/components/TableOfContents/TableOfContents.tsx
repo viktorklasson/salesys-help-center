@@ -2,13 +2,9 @@
 
 import React, { useEffect, useState } from 'react';
 
-import type { Heading } from '@/lib/headings';
+import type { Heading } from '@/types/richText';
 import './TableOfContents.css';
 
-/**
- * The headings of a text as links. Clicking one jumps to that chapter; the chapter you're
- * reading is highlighted while scrolling.
- */
 export function TableOfContents({ headings }: { headings: Heading[] }) {
   const [activeId, setActiveId] = useState<string | null>(null);
 

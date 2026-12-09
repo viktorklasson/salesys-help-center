@@ -38,8 +38,7 @@
     background: none;
   }
 
-  /* The copy button, in the top right corner of the code (below the title bar, if any), left of
-     the code's scrollbar. CopyButton measures the scrollbar. */
+  /* --scrollbar-width is measured by CopyButton */
   .code-block-copy {
     position: absolute;
     right: calc(10px + var(--scrollbar-width, 0px));
@@ -47,12 +46,10 @@
     margin-top: 10px;
   }
 
-  /* Room for the copy button, so the first line of code doesn't run under it */
   &.has-copy pre {
     padding-right: 52px;
   }
 
-  /* Comments inside the code, e.g. field descriptions */
   .code-comment {
     color: var(--code-comment);
     font-style: italic;

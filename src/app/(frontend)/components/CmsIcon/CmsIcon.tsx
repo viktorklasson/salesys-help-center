@@ -1,22 +1,10 @@
 import React from 'react';
 
+import { FALLBACK_ICON } from '@/lib/constants';
 import { findFontAwesomeIcon } from '@/lib/fontAwesome';
+import type { CmsIconProps } from '@/types/components';
 
-type Props = {
-  /** The name picked in the CMS: a free Font Awesome icon */
-  name: string | null | undefined;
-  size: number;
-  className?: string;
-};
-
-/** Shown for names that aren't a free Font Awesome icon */
-const FALLBACK_ICON = 'circle-question';
-
-/**
- * An icon picked in the CMS, looked up among the free Font Awesome icons and drawn as an inline SVG.
- * Unknown names get a question mark.
- */
-export function CmsIcon({ name, size, className }: Props) {
+export function CmsIcon({ name, size, className }: CmsIconProps) {
   const definition = (name && findFontAwesomeIcon(name)) || findFontAwesomeIcon(FALLBACK_ICON)!;
 
   const [width, height, , , path] = definition.icon;

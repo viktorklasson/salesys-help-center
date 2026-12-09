@@ -1,9 +1,8 @@
 import type { CollectionConfig } from 'payload';
 
 import { formattedText } from '../fields/formattedText';
+import { HTTP_METHODS } from '../lib/constants';
 import { endpointAnchor } from '../lib/slugify';
-
-export const HTTP_METHODS = ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'] as const;
 
 export const Endpoints: CollectionConfig = {
   slug: 'endpoints',
@@ -86,7 +85,6 @@ export const Endpoints: CollectionConfig = {
         language: 'json',
         description:
           'Kommentarer med // visas på sidan, men tas bort i cURL-exemplet så att det skickar giltig JSON.',
-        // GET requests have no body
         condition: (data) => data?.method !== 'GET',
         components: {
           Field: '/components/admin/JsoncField#JsoncField',

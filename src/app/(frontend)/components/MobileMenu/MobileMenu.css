@@ -16,7 +16,6 @@
     display: inline-flex;
   }
 
-  /* Swap the hamburger for an × while the menu is open */
   .menu-icon-close {
     display: none;
   }
@@ -32,7 +31,6 @@
   }
 }
 
-/* Drops down below the header and spans the full width */
 .mobile-menu:popover-open {
   position: fixed;
   inset: 68px 0 auto;

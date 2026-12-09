@@ -20,26 +20,16 @@ import {
   toCurl,
   toLines,
 } from '@/lib/apiReference';
-import { SITE_NAME, apiCategoryTitle, pageMetadata } from '@/lib/seo';
+import { PARAMETER_LOCATION, SITE_NAME } from '@/lib/constants';
+import { apiCategoryTitle, pageMetadata } from '@/lib/seo';
 import { endpointAnchor, slugify } from '@/lib/slugify';
+import type { EndpointParameter } from '@/types/apiReference';
+import type { SlugPageProps } from '@/types/pages';
 import './page.css';
 
-// Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
-type Props = { params: Promise<{ slug: string }> };
-
-const PARAMETER_LOCATION = {
-  path: 'sökväg',
-  query: 'query',
-  header: 'header',
-  body: 'body',
-} as const;
-
-type Parameter = NonNullable<Endpoint['parameters']>[number];
-
-/** Path, query and header parameters */
-const ParameterList = ({ params }: { params?: Parameter[] }) => {
+const ParameterList = ({ params }: { params?: EndpointParameter[] }) => {
   if (!params?.length) return null;
 
   return (
@@ -72,8 +62,7 @@ const placeholderFor = (type: string | null | undefined): string => {
   return `"${base || 'string'}"`;
 };
 
-/** Body fields as JSON, with each field's description as a comment beside it */
-function BodySchema({ params }: { params?: Parameter[] }) {
+function BodySchema({ params }: { params?: EndpointParameter[] }) {
   if (!params?.length) {
     return null;
   }
@@ -115,7 +104,6 @@ function BodySchema({ params }: { params?: Parameter[] }) {
   );
 }
 
-/** JSON with // comments, the comments shown in grey. The copy button copies it without them. */
 function CommentedJson({ text }: { text: string }) {
   return (
     <CodeBlock copyText={stripComments(text.trim())}>
@@ -133,7 +121,6 @@ function CommentedJson({ text }: { text: string }) {
   );
 }
 
-/** Highlights <placeholders> in a path */
 const PathText = ({ path }: { path: string }) => (
   <>
     {path.split(/(<[^>]+>)/).map((part, i) =>
@@ -152,7 +139,7 @@ const Method = ({ method }: { method: Endpoint['method'] }) => (
   <span className={`method method--${method.toLowerCase()}`}>{method}</span>
 );
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: SlugPageProps): Promise<Metadata> {
   const category = await getApiCategory((await params).slug);
   if (!category) {
     return { title: SITE_NAME };
@@ -163,7 +150,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-export default async function Page({ params }: Props) {
+export default async function Page({ params }: SlugPageProps) {
   const category = await getApiCategory((await params).slug);
   if (!category) notFound();
 
@@ -214,7 +201,6 @@ export default async function Page({ params }: Props) {
                       key={endpoint.id}
                     >
                       <details>
-                        {/* One compact row; the details open on click */}
                         <summary>
                           <Method method={endpoint.method} />
                           <span className="row-summary">
@@ -263,7 +249,6 @@ export default async function Page({ params }: Props) {
                             <h3 className="details-heading">cURL-exempel</h3>
                             <CodeBlock copyText={curl}>{curl}</CodeBlock>
                           </div>
-                          {/* Only when something is known about the response */}
                           {endpoint.responseExample && (
                             <div>
                               <h3 className="details-heading">Exempelrespons</h3>

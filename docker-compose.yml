@@ -1,7 +1,3 @@
-# Production stack: app + MongoDB. nginx on the server proxies the domain to the app on
-# 127.0.0.1:3000 and handles HTTPS.
-# Variables come from .env.production (see .env.example). DATABASE_URL must use the host `mongo`.
-
 x-logging: &logging
   driver: json-file
   options:
@@ -13,7 +9,6 @@ services:
     image: adamsalesys/salesys-help-center-app:latest
     restart: unless-stopped
     env_file: .env.production
-    # Only reachable from this machine; nginx in front of it handles public traffic
     ports:
       - '127.0.0.1:3000:3000'
     depends_on:
@@ -25,10 +20,8 @@ services:
     logging: *logging
 
   mongo:
-    # Pinned major version: existing data was created by 9.x, and mongod can't open data from a newer major
     image: mongo:9
     restart: unless-stopped
-    # Only reachable from this machine (e.g. `npm run dev` locally, or an SSH tunnel), never publicly
     ports:
       - '127.0.0.1:27017:27017'
     volumes:
@@ -56,22 +49,17 @@ services:
         condition: service_healthy
     volumes:
       - media:/app/media
-      # The current backup, not the one copied into the image when it was built
       - ./seed:/app/seed:ro
 
-  # One-off: write all content (and uploads) to seed/ in this folder.
   #   docker compose run --rm export
   export:
     mem_limit: 1g
     memswap_limit: 2g
     profiles: [tools]
-    # Always rebuilt from the current code first. An image built from older code exports only the
-    # collections it knows, and the backup silently loses newer ones (this lost the API categories twice).
     pull_policy: build
     build:
       context: .
       target: seed
-    # The server user (ubuntu), so it can write to ./seed
     user: '1000:1000'
     env_file: .env.production
     command: ['node_modules/.bin/payload', 'run', 'src/scripts/export-content.ts']
@@ -81,6 +69,7 @@ services:
     volumes:
       - media:/app/media
       - ./seed:/app/seed
+      
 
 volumes:
   data:

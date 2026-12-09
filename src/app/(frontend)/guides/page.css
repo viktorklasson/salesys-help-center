@@ -1,4 +1,3 @@
-/* A category on /guides: heading, optional description and its guides */
 .guide-category {
   /* The first heading sits closer to the page header, like "Börja här" on /api-reference */
   &:first-of-type h2 {

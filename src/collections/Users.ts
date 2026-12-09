@@ -1,7 +1,7 @@
 import type { CollectionConfig } from 'payload';
 import { email } from 'payload/shared';
 
-const ALLOWED_EMAIL_DOMAIN = '@salesys.se';
+import { ALLOWED_EMAIL_DOMAIN } from '../lib/constants';
 
 export const Users: CollectionConfig = {
   slug: 'users',

@@ -19,7 +19,6 @@ const openTarget = (id: string, behavior: ScrollBehavior) => {
       : target.querySelector<HTMLDetailsElement>(':scope > details');
   if (own) own.open = true;
 
-  // Every <details> around it
   let parent = target.parentElement?.closest('details');
   while (parent) {
     parent.open = true;
@@ -39,10 +38,8 @@ const smooth = (): ScrollBehavior =>
 const hashId = () => decodeURIComponent(window.location.hash.slice(1));
 
 /**
- * Makes #links work everywhere, also for content inside a closed <details>
- * (e.g. /common-questions#q-… or /api-reference/dial#get-api-dial-calls-v1):
- * - opening a page with a #link jumps straight to the section
- * - clicking a #link on the page glides there (instantly for visitors who prefer less motion)
+ * The browser doesn't open a closed <details> for a #link, e.g. /common-questions#q-… or
+ * /api-reference/dial#get-api-dial-calls-v1, so #links are handled here.
  */
 export function HashTarget() {
   const pathname = usePathname();

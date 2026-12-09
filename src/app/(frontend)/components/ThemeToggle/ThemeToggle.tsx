@@ -3,25 +3,16 @@
 import { Moon, Sun } from 'lucide-react';
 import React, { useEffect, useLayoutEffect } from 'react';
 
-import {
-  SYSTEM_DARK_QUERY,
-  THEME_STORAGE_KEY,
-  storedTheme,
-  systemTheme,
-  type Theme,
-} from '@/lib/theme';
+import { REDUCED_MOTION_QUERY, SYSTEM_DARK_QUERY, THEME_STORAGE_KEY } from '@/lib/constants';
+import { storedTheme, systemTheme } from '@/lib/theme';
+import type { Theme } from '@/types/theme';
 import './ThemeToggle.css';
-
-const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)';
 
 function applyTheme(theme: Theme) {
   document.documentElement.dataset.theme = theme;
 }
 
-/**
- * Switches between light and dark, and remembers the choice. The icon shows the theme you switch to,
- * picked with CSS from <html data-theme>, so the server and the browser render the same button.
- */
+/** The icon is picked with CSS from <html data-theme>, so the server and the browser render the same button */
 export function ThemeToggle() {
   // In development React resets <html>'s attributes when it remounts, clearing the theme the <head>
   // script set; set it again before the page is painted. Does nothing in production.
@@ -29,7 +20,6 @@ export function ThemeToggle() {
     applyTheme(storedTheme() ?? systemTheme());
   }, []);
 
-  // Follow changes to the system setting, as long as no theme was picked with the button
   useEffect(() => {
     const controller = new AbortController();
     matchMedia(SYSTEM_DARK_QUERY).addEventListener(
@@ -52,7 +42,6 @@ export function ThemeToggle() {
       // Not remembered when localStorage is blocked, but still switched for this page
     }
 
-    // Instant where the browser can't animate it, or the system asks for less motion
     if (!document.startViewTransition || matchMedia(REDUCED_MOTION_QUERY).matches) {
       applyTheme(next);
       return;

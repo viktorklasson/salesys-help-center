@@ -8,20 +8,19 @@ import config from '@/payload.config';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
 import { normalize } from '@/lib/search';
-import { PAGE_SEO, pageMetadata } from '@/lib/seo';
+import { PAGE_SEO } from '@/lib/constants';
+import { pageMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
+import type { RichText, RichTextNode } from '@/types/richText';
 import { FaqSearch } from './FaqSearch';
 import './page.css';
 
-/** All text in a rich text answer, with a space between paragraphs and list items */
-const plainText = (node: TextNode | undefined): string =>
+const plainText = (node: RichTextNode | undefined): string =>
   node?.text ?? (node?.children ?? []).map(plainText).join(' ');
 
-/** What the search box matches against: the question and its answer, lowercase */
 const searchText = (question: string, answer: unknown) =>
-  normalize(`${question} ${plainText((answer as { root?: TextNode } | null)?.root)}`);
+  normalize(`${question} ${plainText((answer as RichText)?.root)}`);
 
-// Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = pageMetadata(PAGE_SEO.commonQuestions);

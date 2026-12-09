@@ -1,4 +1,3 @@
-/* One pill split in two: copy as text, and an arrow for the menu */
 .copy-page {
   position: relative;
   display: inline-flex;
@@ -90,7 +89,6 @@
       color: var(--icon);
     }
 
-    /* Opens in a new tab */
     .copy-page-external {
       margin-left: auto;
       color: var(--muted);

@@ -1,10 +1,3 @@
-/**
- * Replaces all content with the backup in seed/: every collection and global, and the uploaded files.
- * Users are never touched.
- *
- *   npm run content:seed                     (locally)
- *   docker compose run --rm --build seed     (on the server)
- */
 import fs from 'fs';
 import path from 'path';
 import { BSON } from 'mongodb';

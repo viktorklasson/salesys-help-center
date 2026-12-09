@@ -1,14 +1,5 @@
-/**
- * Light or dark theme, set as <html data-theme="…"> (colors in globals.css). The theme picked with the
- * header's button (components/ThemeToggle) is remembered in localStorage; without one, the site
- * follows the system setting.
- */
-
-export type Theme = 'light' | 'dark';
-
-export const THEME_STORAGE_KEY = 'theme';
-
-export const SYSTEM_DARK_QUERY = '(prefers-color-scheme: dark)';
+import type { Theme } from '@/types/theme';
+import { SYSTEM_DARK_QUERY, THEME_STORAGE_KEY } from './constants';
 
 /**
  * Runs in <head> while the page loads, before anything is shown, so the page never flashes in the

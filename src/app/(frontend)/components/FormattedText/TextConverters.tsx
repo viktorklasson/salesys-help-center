@@ -20,14 +20,13 @@ import { CodeBlock } from '../CodeBlock/CodeBlock';
 import { SectionHeading } from '../SectionHeading/SectionHeading';
 
 /**
- * How each part of a CMS text is shown. Create one per text block, so the heading ids start over:
- * two headings with the same text in one block get unique ids (…-2, …-3).
+ * Create one per text block, so the heading ids start over: two headings with the same text in one
+ * block get unique ids (…-2, …-3).
  */
 export class TextConverters {
   // Shared with the table of contents (lib/headings), so its links match these ids
   private readonly idFor = createHeadingIds();
 
-  /** Headings get an id from their text (and a # link), so every section can be linked to */
   heading({ node, nodesToJSX }: JSXConverterArgs<SerializedHeadingNode>) {
     return (
       <SectionHeading as={node.tag === 'h1' ? 'h2' : node.tag} id={this.idFor(textOf(node))}>
@@ -36,15 +35,10 @@ export class TextConverters {
     );
   }
 
-  /** Code blocks from the CMS (fields/codeBlockFeature), in the same dark panel as the API examples */
   codeBlock({ node }: { node: { fields: { code?: string; language?: string } } }) {
     return <CodeBlock>{node.fields.code ?? ''}</CodeBlock>;
   }
 
-  /**
-   * Images use Payload's default rendering. Videos and audio get native players,
-   * and any other file (PDF, zip, …) becomes a download link.
-   */
   upload(args: JSXConverterArgs<SerializedUploadNode>) {
     // Only populated when the page queries with depth ≥ 1
     const file = args.node.value;
@@ -80,13 +74,11 @@ export class TextConverters {
     return typeof defaultUpload === 'function' ? defaultUpload(args) : null;
   }
 
-  /** Payload's converters, with the ones above in place of the defaults */
   toJSXConverters(
     defaultConverters: JSXConverters<DefaultNodeTypes>,
   ): JSXConverters<DefaultNodeTypes> {
     return {
       ...defaultConverters,
-      // Addresses of pages picked with the CMS link button
       ...LinkJSXConverter({
         internalDocToHref: ({ linkNode }: { linkNode: SerializedLinkNode }) =>
           internalLinkHref(linkNode.fields),

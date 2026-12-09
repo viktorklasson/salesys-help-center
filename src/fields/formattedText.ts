@@ -11,19 +11,13 @@ import {
 } from '@payloadcms/richtext-lexical';
 import type { RichTextField } from 'payload';
 
+import type { FormattedTextOptions } from '@/types/fields';
+
 import { codeBlockFeature } from './codeBlockFeature';
 import { linkFeature } from './linkFeature';
 
-type Options = Omit<RichTextField, 'type' | 'editor'> & {
-  /** Also allow `inline code`, e.g. for API texts */
-  code?: boolean;
-};
-
-/**
- * Body text with light formatting: bold, italic, underline, links, and images or other files from Media.
- * Use this for paragraphs on the site, not for titles, labels or links.
- */
-export const formattedText = ({ code = false, ...field }: Options): RichTextField => ({
+/** For paragraphs on the site, not for titles, labels or links; use `richContent` for long-form content */
+export const formattedText = ({ code = false, ...field }: FormattedTextOptions): RichTextField => ({
   ...field,
   type: 'richText',
   editor: lexicalEditor({
@@ -33,10 +27,8 @@ export const formattedText = ({ code = false, ...field }: Options): RichTextFiel
       ItalicFeature(),
       UnderlineFeature(),
       ...(code ? [InlineCodeFeature()] : []),
-      // Links to other websites, typed addresses, or a function, FAQ question/category or endpoint
       linkFeature(),
       codeBlockFeature(),
-      // Images, videos, audio and other files from the Media collection
       UploadFeature(),
       FixedToolbarFeature(),
       InlineToolbarFeature(),

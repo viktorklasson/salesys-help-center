@@ -3,11 +3,7 @@ import React from 'react';
 import { CopyButton } from '../CopyButton/CopyButton';
 import './CodeBlock.css';
 
-/**
- * Dark code panel with a small title bar, e.g. for request and response examples.
- * With `copyText`, a button in the corner copies that text (which can differ from what's shown,
- * e.g. a body without its comments).
- */
+/** `copyText` can differ from what's shown, e.g. a request body without its comments */
 export function CodeBlock({
   children,
   copyText,

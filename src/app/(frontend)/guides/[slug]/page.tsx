@@ -7,17 +7,16 @@ import React from 'react';
 
 import { getHeadings } from '@/lib/headings';
 import { richTextToMarkdown, richTextToPlainText } from '@/lib/richTextToText';
-import { SITE_NAME, pageMetadata, pageTitle } from '@/lib/seo';
+import { SITE_NAME } from '@/lib/constants';
+import { pageMetadata, pageTitle } from '@/lib/seo';
 import config from '@/payload.config';
+import type { SlugPageProps } from '@/types/pages';
 import { CopyPageButton } from '../../components/CopyPageButton/CopyPageButton';
 import { FormattedText } from '../../components/FormattedText/FormattedText';
 import { TableOfContents } from '../../components/TableOfContents/TableOfContents';
 import './page.css';
 
-// Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
-
-type Props = { params: Promise<{ slug: string }> };
 
 const getGuide = async (slug: string) => {
   const payload = await getPayload({ config });
@@ -31,7 +30,7 @@ const getGuide = async (slug: string) => {
   return docs[0];
 };
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: SlugPageProps): Promise<Metadata> {
   const guide = await getGuide((await params).slug);
   if (!guide) {
     return { title: SITE_NAME };
@@ -39,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({ title: pageTitle(guide.title), description: guide.description });
 }
 
-export default async function GuidePage({ params }: Props) {
+export default async function GuidePage({ params }: SlugPageProps) {
   const guide = await getGuide((await params).slug);
   if (!guide) notFound();
 

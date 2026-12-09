@@ -3,25 +3,8 @@ import { fab } from '@fortawesome/free-brands-svg-icons';
 import { far } from '@fortawesome/free-regular-svg-icons';
 import { fas } from '@fortawesome/free-solid-svg-icons';
 
-/**
- * The free Font Awesome icons (fontawesome.com), looked up by the name shown on the site. Only used on
- * the server: the site renders the icon's SVG directly, so visitors never download the icon packs.
- */
-
-type Style = 'solid' | 'regular' | 'brands';
-
-// How the style can be written, e.g. "fa-solid fa-house" or the older "fas fa-house"
-const STYLE_WORDS: Record<string, Style> = {
-  'fa-solid': 'solid',
-  fas: 'solid',
-  solid: 'solid',
-  'fa-regular': 'regular',
-  far: 'regular',
-  regular: 'regular',
-  'fa-brands': 'brands',
-  fab: 'brands',
-  brands: 'brands',
-};
+import type { IconStyle } from '@/types/fontAwesome';
+import { ICON_STYLE_WORDS } from './constants';
 
 /** Every icon in a pack by its name, and by its older names (e.g. "home" for "house") */
 function indexPack(pack: IconPack) {
@@ -39,7 +22,7 @@ function indexPack(pack: IconPack) {
   return byName;
 }
 
-const iconsByStyle: Record<Style, Map<string, IconDefinition>> = {
+const iconsByStyle: Record<IconStyle, Map<string, IconDefinition>> = {
   solid: indexPack(fas),
   regular: indexPack(far),
   brands: indexPack(fab),
@@ -52,8 +35,8 @@ const iconsByStyle: Record<Style, Map<string, IconDefinition>> = {
  */
 export function findFontAwesomeIcon(input: string): IconDefinition | undefined {
   const words = input.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const style = words.map((word) => STYLE_WORDS[word]).find(Boolean);
-  const name = words.find((word) => !STYLE_WORDS[word])?.replace(/^fa-/, '');
+  const style = words.map((word) => ICON_STYLE_WORDS[word]).find(Boolean);
+  const name = words.find((word) => !ICON_STYLE_WORDS[word])?.replace(/^fa-/, '');
   if (!name) {
     return undefined;
   }

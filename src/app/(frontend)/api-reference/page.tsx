@@ -8,11 +8,11 @@ import config from '@/payload.config';
 import { CmsIcon } from '../components/CmsIcon/CmsIcon';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
-import { PAGE_SEO, pageMetadata } from '@/lib/seo';
+import { PAGE_SEO } from '@/lib/constants';
+import { pageMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
 import './page.css';
 
-// Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = pageMetadata(PAGE_SEO.apiReference);

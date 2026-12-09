@@ -46,7 +46,6 @@
     }
   }
 
-  /* Results below the field, wider than it, aligned to its right edge */
   .search-bar-panel {
     position: absolute;
     top: calc(100% + 8px);

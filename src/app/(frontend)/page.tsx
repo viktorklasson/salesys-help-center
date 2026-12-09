@@ -5,12 +5,12 @@ import { getPayload } from 'payload';
 import React from 'react';
 import Image from 'next/image';
 
-import { PAGE_SEO, pageMetadata } from '@/lib/seo';
+import { PAGE_SEO } from '@/lib/constants';
+import { pageMetadata } from '@/lib/seo';
 import config from '@/payload.config';
 import { FormattedText } from './components/FormattedText/FormattedText';
 import './page.css';
 
-// Always render with the latest content from the CMS
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = pageMetadata(PAGE_SEO.home);

@@ -5,11 +5,7 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import { normalize } from '@/lib/search';
 
-/**
- * A search box above the questions. Filters on the question and the answer text
- * (each <details> carries it in data-search); every word typed has to match.
- * Categories without any match are hidden.
- */
+/** Each question's <details> carries its question and answer text in data-search; every typed word has to match */
 export function FaqSearch({ children }: { children: React.ReactNode }) {
   const [query, setQuery] = useState('');
   const [matches, setMatches] = useState<number | null>(null);

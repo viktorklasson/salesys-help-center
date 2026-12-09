@@ -2,8 +2,7 @@ import { getPayload } from 'payload';
 
 import type { Endpoint } from '@/payload-types';
 import config from '@/payload.config';
-
-const API_ORIGIN = 'https://app.salesys.se';
+import { API_ORIGIN, HTTP_METHODS } from './constants';
 
 /**
  * Splits a line into its code and its // comment (null when there is none).
@@ -41,11 +40,14 @@ export function splitComment(line: string): [code: string, comment: string | nul
   return [line, null];
 }
 
-/** Splits text into lines. Text pasted on Windows uses \r\n, which would otherwise leave a stray \r on every line. */
-export const toLines = (text: string) => text.split(/\r\n?|\n/);
+/** Text pasted on Windows uses \r\n, which would otherwise leave a stray \r on every line */
+export function toLines(text: string) {
+  return text.split(/\r\n?|\n/);
+}
 
-export const hasComments = (text: string | null | undefined) =>
-  !!text && toLines(text).some((line) => splitComment(line)[1] !== null);
+export function hasComments(text: string | null | undefined) {
+  return !!text && toLines(text).some((line) => splitComment(line)[1] !== null);
+}
 
 /**
  * Removes // comments, and commas before a closing } or ] (allowed in JavaScript, not in JSON), so the
@@ -64,8 +66,7 @@ export function stripComments(text: string) {
   }
 }
 
-/** Builds a copy-pasteable curl command from the endpoint's method, path, required query params and body */
-export const toCurl = (endpoint: Endpoint) => {
+export function toCurl(endpoint: Endpoint) {
   const query = (endpoint.parameters ?? [])
     .filter((param) => param.in === 'query' && param.required)
     .map((param) => `${param.name}=<${param.name}>`)
@@ -89,25 +90,20 @@ export const toCurl = (endpoint: Endpoint) => {
   }
 
   return lines.join(' \\\n');
-};
+}
 
-/** An API reference category by its address, e.g. "dial" for /api-reference/dial */
-export const getApiCategory = async (slug: string) => {
+export async function getApiCategory(slug: string) {
   const payload = await getPayload({ config });
   const { docs } = await payload.find({
     collection: 'api-categories',
     where: { slug: { equals: slug } },
     limit: 1,
-    // 1 so the share image in the SEO fields comes with its URL
-    depth: 1,
+    depth: 0,
   });
   return docs[0];
-};
+}
 
-const METHOD_ORDER: Endpoint['method'][] = ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'];
-
-/** Groups endpoints by section, keeping the order they come in */
-export const groupEndpoints = (endpoints: Endpoint[]) => {
+export function groupEndpoints(endpoints: Endpoint[]) {
   const groups = new Map<string, Endpoint[]>();
   for (const endpoint of endpoints) {
     const name = endpoint.group || 'Övrigt';
@@ -119,7 +115,7 @@ export const groupEndpoints = (endpoints: Endpoint[]) => {
     ([name, items]) =>
       [
         name,
-        [...items].sort((a, b) => METHOD_ORDER.indexOf(a.method) - METHOD_ORDER.indexOf(b.method)),
+        [...items].sort((a, b) => HTTP_METHODS.indexOf(a.method) - HTTP_METHODS.indexOf(b.method)),
       ] as const,
   );
-};
+}

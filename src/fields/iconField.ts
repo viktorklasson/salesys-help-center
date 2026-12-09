@@ -2,10 +2,7 @@ import type { TextField } from 'payload';
 
 import { findFontAwesomeIcon } from '../lib/fontAwesome';
 
-/**
- * The icon of a guide or API category: the name of any free Font Awesome icon, as written on
- * fontawesome.com. Drawn on the site by components/CmsIcon.
- */
+/** The name of any free Font Awesome icon, as written on fontawesome.com */
 export function iconField(defaultValue: string): TextField {
   return {
     name: 'icon',

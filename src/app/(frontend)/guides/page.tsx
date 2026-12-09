@@ -4,11 +4,11 @@ import Link from 'next/link';
 import { getPayload } from 'payload';
 import React from 'react';
 
-import { GUIDES_PAGE_DEFAULT_LEAD } from '@/globals/GuidesPage';
-import { PAGE_SEO, pageMetadata } from '@/lib/seo';
+import { GUIDES_PAGE_DEFAULT_LEAD, PAGE_SEO } from '@/lib/constants';
+import { pageMetadata } from '@/lib/seo';
 import { slugify } from '@/lib/slugify';
-import type { Guide } from '@/payload-types';
 import config from '@/payload.config';
+import type { GuideListItem } from '@/types/pages';
 import { CmsIcon } from '../components/CmsIcon/CmsIcon';
 import { FormattedText } from '../components/FormattedText/FormattedText';
 import { SectionHeading } from '../components/SectionHeading/SectionHeading';
@@ -16,14 +16,11 @@ import { SectionHeading } from '../components/SectionHeading/SectionHeading';
 import '../api-reference/page.css';
 import './page.css';
 
-// Always render with the latest content from the CMS (and not at build time, which has no PAYLOAD_SECRET)
+// Not at build time, which has no PAYLOAD_SECRET
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = pageMetadata(PAGE_SEO.guides);
 
-type GuideListItem = Pick<Guide, 'id' | 'title' | 'slug' | 'description' | 'icon' | 'category'>;
-
-/** Guides as rows with icon, title, description and an arrow, like the categories on /api-reference */
 function GuideList({ guides }: { guides: GuideListItem[] }) {
   return (
     <ul className="endpoint-list">
@@ -58,7 +55,6 @@ export default async function GuidesPage() {
     }),
   ]);
 
-  // One section per category that has guides, in the categories' order
   const sections = categories.docs
     .map((category) => ({
       category,

@@ -7,7 +7,6 @@ export function slugify(text: string) {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
-/** The id of an endpoint on its API page, e.g. "get-api-dial-calls-v1" */
 export function endpointAnchor(method: string, path: string) {
   return slugify(`${method} ${path}`);
 }

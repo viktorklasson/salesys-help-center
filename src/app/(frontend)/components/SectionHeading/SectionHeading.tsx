@@ -2,7 +2,6 @@ import React from 'react';
 
 import './SectionHeading.css';
 
-/** A heading you can link to: it gets an id, and a # link on hover for copying the address */
 export function SectionHeading({
   as: Tag = 'h2',
   children,

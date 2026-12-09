@@ -19,7 +19,6 @@ for (const name of getContentCollections(payload)) {
 fs.mkdirSync(SEED_DIR, { recursive: true });
 fs.writeFileSync(CONTENT_FILE, BSON.EJSON.stringify(content, undefined, 2));
 
-// Copy uploaded files, one folder per upload collection
 fs.rmSync(MEDIA_DIR, { recursive: true, force: true });
 for (const { slug, dir } of getUploadDirs(payload)) {
   if (!fs.existsSync(dir)) continue;

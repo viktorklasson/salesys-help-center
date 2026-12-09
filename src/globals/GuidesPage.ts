@@ -1,11 +1,8 @@
 import type { GlobalConfig } from 'payload';
 
 import { formattedText } from '../fields/formattedText';
+import { GUIDES_PAGE_DEFAULT_LEAD } from '../lib/constants';
 
-/** The text under the heading on /guides while the ingress is empty */
-export const GUIDES_PAGE_DEFAULT_LEAD = 'Guider och fördjupningar om SaleSys';
-
-/** Settings for the guides list (/guides); its SEO fields come from plugins/seo.ts */
 export const GuidesPage: GlobalConfig = {
   slug: 'guides-page',
   label: 'Sidinställningar',

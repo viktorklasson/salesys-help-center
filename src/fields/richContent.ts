@@ -1,16 +1,13 @@
 import { FixedToolbarFeature, lexicalEditor } from '@payloadcms/richtext-lexical';
 import type { RichTextField } from 'payload';
 
+import type { RichContentOptions } from '@/types/fields';
+
 import { codeBlockFeature } from './codeBlockFeature';
 import { linkFeature } from './linkFeature';
 
-type Options = Omit<RichTextField, 'type' | 'editor'>;
-
-/**
- * Long-form content with the full editor: headings, lists, quotes, links, images/files and more.
- * Use this for larger content blocks; use `formattedText` for short paragraphs.
- */
-export const richContent = (field: Options): RichTextField => ({
+/** For larger content blocks; use `formattedText` for short paragraphs */
+export const richContent = (field: RichContentOptions): RichTextField => ({
   ...field,
   type: 'richText',
   editor: lexicalEditor({

@@ -5,10 +5,7 @@ import React, { useRef } from 'react';
 
 import './MobileMenu.css';
 
-/**
- * Hamburger menu for small screens, built on the native Popover API:
- * the browser handles opening, closing on outside click and Escape.
- */
+/** Built on the Popover API, so the browser handles opening, and closing on outside click and Escape */
 export function MobileMenu({ children }: { children: React.ReactNode }) {
   const menuRef = useRef<HTMLDivElement>(null);
 

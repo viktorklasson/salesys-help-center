@@ -8,7 +8,6 @@ import './NavLink.css';
 
 export function NavLink({ children, href }: { children: React.ReactNode; href: string }) {
   const pathname = usePathname();
-  // "/reference" is also active on "/reference/dial" etc.
   const isActive = pathname === href || pathname.startsWith(`${href}/`);
 
   return (

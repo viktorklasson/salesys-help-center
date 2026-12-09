@@ -1,14 +1,9 @@
+import type { LinkFields } from '@/types/richText';
 import { slugify } from './slugify';
-
-type LinkFields = {
-  doc?: { relationTo?: string; value?: unknown } | null;
-  anchor?: unknown;
-};
 
 /**
  * The address of something picked with the CMS link button: a FAQ question, FAQ category,
  * endpoint, API category or guide. The optional "Avsnitt på sidan" field adds #<section>.
- * Used by the site (components/FormattedText) and the Markdown copy of a guide (lib/richTextToText).
  */
 export function internalLinkHref(fields: LinkFields): string {
   const { relationTo, value } = fields.doc ?? {};

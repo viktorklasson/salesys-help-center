@@ -1,13 +1,12 @@
 import type { MetadataRoute } from 'next';
 import { getPayload } from 'payload';
 
-import { SITE_URL } from '@/lib/seo';
+import { SITE_URL } from '@/lib/constants';
 import config from '@/payload.config';
 
 // Built from the CMS on every request (the build has no database), so new guides show up right away
 export const dynamic = 'force-dynamic';
 
-/** /sitemap.xml: every page on the site, for search engines (linked from /robots.txt) */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const payload = await getPayload({ config });
   const [guides, categories] = await Promise.all([

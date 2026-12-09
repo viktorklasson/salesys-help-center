@@ -13,7 +13,7 @@ import { SearchBar } from './components/SearchBar/SearchBar';
 import { ThemeToggle } from './components/ThemeToggle/ThemeToggle';
 import { Metadata } from 'next';
 
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/seo';
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/constants';
 import { THEME_SCRIPT } from '@/lib/theme';
 import config from '@/payload.config';
 
@@ -55,7 +55,6 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
       suppressHydrationWarning
     >
       <head>
-        {/* Light or dark before anything is shown (lib/theme) */}
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body>

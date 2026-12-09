@@ -2,8 +2,7 @@
 
 import React, { useEffect } from 'react';
 
-// Events that belong to the code editor when typed inside it
-const CODE_EDITOR_EVENTS = ['copy', 'cut', 'paste', 'keydown'] as const;
+import { CODE_EDITOR_EVENTS } from '../lib/constants';
 
 /**
  * Lets the code editor (Monaco) in the rich text editor's code blocks handle Ctrl+C/X/V and other

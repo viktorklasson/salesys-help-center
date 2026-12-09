@@ -1,6 +1,5 @@
 import type { CollectionConfig } from 'payload';
 
-/** The categories on /guides: each is a section with its guides. A guide belongs to one, or none. */
 export const GuideCategories: CollectionConfig = {
   slug: 'guide-categories',
   labels: {

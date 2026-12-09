@@ -2,7 +2,6 @@ import type { CollectionConfig } from 'payload';
 
 import { iconField } from '../fields/iconField';
 
-/** The categories of the API reference ("Tjänster" on /api-reference). Each endpoint belongs to one. */
 export const ApiCategories: CollectionConfig = {
   slug: 'api-categories',
   labels: {

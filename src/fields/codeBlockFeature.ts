@@ -1,9 +1,5 @@
 import { BlocksFeature, CodeBlock } from '@payloadcms/richtext-lexical';
 
-/**
- * A code block in the editor: pick a language and paste code. Shown on the site in the same dark
- * panel as the API examples (components/FormattedText).
- */
 export const codeBlockFeature = () =>
   BlocksFeature({
     blocks: [

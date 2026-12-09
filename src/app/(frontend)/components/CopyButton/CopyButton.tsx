@@ -5,10 +5,6 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import './CopyButton.css';
 
-/**
- * A small icon button that copies the given text, and shows a check mark for a moment after.
- * Inside a code panel (components/CodeBlock) it moves left of the code's scrollbar.
- */
 export function CopyButton({ text }: { text: string }) {
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLButtonElement>(null);

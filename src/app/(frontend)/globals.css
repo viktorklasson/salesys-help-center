@@ -5,7 +5,6 @@
   --blue: #1665c0;
   --blue-hover: #125aad;
   --blue-tint: #f2f8ff;
-  /* Text on a solid --blue background */
   --on-blue: #fff;
   /* Icons, e.g. in lists, the FAQ's + and arrows in links */
   --icon: #1665c0;
@@ -14,7 +13,6 @@
   --muted: #6b7480;
   --border: #e7ecf2;
   --divider: #f1f3f7;
-  /* The page, and panels on it (header, cards, menus, inputs) */
   --bg: #fff;
   --surface: #fff;
   --header-bg: #fff;
@@ -27,7 +25,6 @@
   --warning-tint: #fff4dc;
   --danger: #b42335;
   --danger-tint: #fde8eb;
-  /* The POST label's text */
   --method-post: #1665c0;
   /* Labels in the header search: guides yellow, FAQ questions orange */
   --guide: #8a6a00;
@@ -116,7 +113,6 @@
   --logo-sale: #f5f5f5;
   --logo-sys: #6cb6f2;
   --logo-weight: 400;
-  /* The symbol's blue, a little brighter */
   --logo-symbol-filter: brightness(1.35);
   --nav-text: #e5e5e5;
   --nav-active: #5aa9ec;
@@ -238,8 +234,6 @@ code {
   filter: blur(40px);
 }
 
-/* Buttons */
-
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -295,8 +289,6 @@ code {
   }
 }
 
-/* Inner pages */
-
 /* Linked sections (#id) end up below the sticky header instead of under it */
 [id] {
   scroll-margin-top: 90px;
@@ -338,7 +330,6 @@ html[data-instant-open] details::details-content {
   }
 }
 
-/* Long-form CMS content: a function's content block, an article */
 .long-text {
   max-width: 760px;
   padding: 0 12px;
