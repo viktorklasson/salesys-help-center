@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(__filename);
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  output: 'standalone',
   // No email is sent, so the "forgot password" page can't work; passwords are reset by an admin
   async redirects() {
     return [
@@ -29,6 +29,9 @@ const nextConfig: NextConfig = {
     localPatterns: [
       {
         pathname: '/api/media/file/**',
+      },
+      {
+        pathname: '/**',
       },
     ],
   },

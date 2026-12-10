@@ -42,11 +42,7 @@
   --code-muted: #8d9aaf;
   --code-comment: #a6aab1;
   --code-border: transparent;
-  /* The "SaleSys" name in the header logo (layout.css), in the brand's colors */
-  --logo-sale: #282828;
-  --logo-sys: #1876bd;
-  --logo-weight: 200;
-  --logo-symbol-filter: none;
+  --logo-filter: none;
   /* Header: menu links, the current or hovered link, and "Docs" beside the logo */
   --nav-text: #39424f;
   --nav-active: #1665c0;
@@ -108,12 +104,8 @@
   --code-border: #262626;
   --code-muted: #8f8f8f;
   --code-comment: #8f8f8f;
-  /* White "Sale", as in the brand's dark logo, a lighter "Sys", and heavier than in light mode,
-     since thin letters fade on a dark background */
-  --logo-sale: #f5f5f5;
-  --logo-sys: #6cb6f2;
-  --logo-weight: 400;
-  --logo-symbol-filter: brightness(1.35);
+  /* The logo's text is black: invert makes it white, and hue-rotate turns the blue back to a light blue */
+  --logo-filter: invert(1) hue-rotate(180deg);
   --nav-text: #e5e5e5;
   --nav-active: #5aa9ec;
   --logo-suffix: #c4c4c4;

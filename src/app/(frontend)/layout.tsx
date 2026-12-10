@@ -60,19 +60,15 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
       <body>
         <header className="site-header">
           <div className="site-header-inner">
-            {/* The symbol as an image, the name as text, so its colors can follow the theme */}
             <Link className="logo" href="/">
               <Image
-                alt=""
-                className="logo-symbol"
-                height={32}
-                width={32}
+                alt="SaleSys"
+                className="logo-image"
+                height={117}
+                width={500}
                 priority
-                src="/api/media/file/salesys-logo-img.png"
+                src="/salesys-logo.png"
               />
-              <span className="logo-name">
-                Sale<span>Sys</span>
-              </span>
               <span className="logo-suffix">Docs</span>
             </Link>
             <nav className="site-nav">{navLinks}</nav>
