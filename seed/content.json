@@ -4005,12 +4005,12 @@
         "$date": "2026-11-30T14:45:30.420Z"
       },
       "updatedAt": {
-        "$date": "2026-12-01T09:03:56.590Z"
+        "$date": "2026-12-15T09:38:23.938Z"
       },
       "method": "PUT",
       "path": "/api/orders/after-order-work-v1/<orderWorkId>",
       "summary": "Uppdatera ett orderarbete",
-      "requestBody": "{\r\n  // Orderarbetets namn.\r\n  \"name\": \"Uppföljningssamtal efter order\",\r\n\r\n  // Om orderarbetet är aktiverat.\r\n  \"isEnabled\": true,\r\n\r\n  // Om orderarbetet ska köras automatiskt.\r\n  \"isAutomatic\": false,\r\n\r\n  // Hur långt efter datumet orderarbetet ska utföras.\r\n  \"after\": {},\r\n\r\n  // Hur långt före datumet orderarbetet ska utföras.\r\n  \"before\": {},\r\n\r\n  // Hur långt efter datumet orderarbetet fortfarande får utföras.\r\n  \"maxLag\": { \"amount\": 3, \"unit\": \"days\" },\r\n\r\n  \"toDo\": {},\r\n\r\n  // Instruktioner till den som utför orderarbetet. Kan sättas till null.\r\n  \"instructions\": {},\r\n\r\n  // Vilka som har åtkomst till orderarbetet.\r\n  \"access\": [],\r\n\r\n  // Hur orderarbetet visas. Kan sättas till null.\r\n  \"presentation\": {},\r\n\r\n  // Hur många gånger orderarbetet får utföras per order. Heltal, minst 0.\r\n  \"maxExecutions\": 1,\r\n\r\n  // Hur resultatet av orderarbetet visas.\r\n  \"resultPresentation\": {}\r\n}",
+      "requestBody": "{\r\n  // Orderarbetets namn.\r\n  \"name\": \"Uppföljningssamtal efter order\",\r\n\r\n  // Om orderarbetet är aktiverat.\r\n  \"isEnabled\": true,\r\n\r\n  // Om orderarbetet ska köras automatiskt.\r\n  \"isAutomatic\": false,\r\n\r\n  // Hur långt efter datumet orderarbetet ska utföras.\r\n  \"after\": {},\r\n\r\n  // Hur långt före datumet orderarbetet ska utföras.\r\n  \"before\": {},\r\n\r\n  // Hur långt efter datumet orderarbetet fortfarande får utföras.\r\n  \"maxLag\": { \"amount\": 1, \"unit\": \"hours\" },\r\n\r\n  \"toDo\": {},\r\n\r\n  // Instruktioner till den som utför orderarbetet. Kan sättas till null.\r\n  \"instructions\": {},\r\n\r\n  // Vilka som har åtkomst till orderarbetet.\r\n  \"access\": [],\r\n\r\n  // Hur orderarbetet visas. Kan sättas till null.\r\n  \"presentation\": {},\r\n\r\n  // Hur många gånger orderarbetet får utföras per order. Heltal, minst 0.\r\n  \"maxExecutions\": 1,\r\n\r\n  // Hur resultatet av orderarbetet visas.\r\n  \"resultPresentation\": {}\r\n}",
       "parameters": [
         {
           "name": "orderWorkId",
@@ -4232,7 +4232,7 @@
         "$date": "2026-11-06T09:37:36.639Z"
       },
       "updatedAt": {
-        "$date": "2026-12-14T09:53:41.056Z"
+        "$date": "2026-12-15T07:38:33.563Z"
       },
       "title": "Hur du skapar en enkel ringlistintegration",
       "slug": "hur-du-skapar-en-enkel-ringlistintegration",
@@ -4578,7 +4578,44 @@
                       "format": 0,
                       "mode": "normal",
                       "style": "",
-                      "text": " är projektet som ringlistan ska ligga i. Nedan finns ett exempel där vi skapar en ringlista vid namn \"Min testlista\" på ett exempelprojekt. Mer info om denna endpoint hittar du i ",
+                      "text": " är projektet som ringlistan ska ligga i. Projekt kan du hämta antingen i SaleSys under Inställningar > Projekt eller via ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "children": [
+                        {
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "text": "denna",
+                          "type": "text",
+                          "version": 1
+                        }
+                      ],
+                      "direction": null,
+                      "format": "",
+                      "indent": 0,
+                      "type": "link",
+                      "version": 3,
+                      "fields": {
+                        "doc": {
+                          "label": "Lista projekt",
+                          "relationTo": "endpoints",
+                          "value": "6ae1c4e0bab63cbf762bc757"
+                        },
+                        "newTab": true,
+                        "linkType": "internal"
+                      },
+                      "id": "6b20ee6c74ba4ec6251a9ac4"
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " endpoint. Nedan finns ett exempel där vi skapar en ringlista vid namn \"Min testlista\" på ett exempelprojekt. Mer info om denna endpoint hittar du i ",
                       "type": "text",
                       "version": 1
                     },
@@ -22757,6 +22794,1126 @@
       "category": {
         "$oid": "6b0ff4c9757d48bfbc0c43d1"
       }
+    },
+    {
+      "_id": {
+        "$oid": "6b20ef842271cec750f859cf"
+      },
+      "createdAt": {
+        "$date": "2026-12-15T07:43:00.880Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-15T10:56:30.307Z"
+      },
+      "title": "Hur du kopplar SaleSys till ett CRM",
+      "slug": "hur-du-kopplar-salesys-till-ett-crm",
+      "description": "Komplett exempel på ett orderarbete som gör ett anrop till ett exempel-CRM",
+      "content": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Innan du börjar",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Denna guide antar att du redan har läst ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "artikeln om grunderna i orderarbeten",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "doc": {
+                      "label": "Grunderna i orderarbeten",
+                      "relationTo": "guides",
+                      "value": "6af2f753aa73d91cea121237"
+                    },
+                    "newTab": true,
+                    "linkType": "internal"
+                  },
+                  "id": "6b20f27074ba4ec6251a9ac5"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ". Innan vi sätter igång med orderarbetet så behöver du följande:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "En endpoint att anropa, med tillhörande credentials",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "En token, du kan hämta denna från DevTools > Network > Klicka på valfri request till app.salesys.se > Headers > Kopiera värdet för headern ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 2,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Authorization",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 2
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Integrationen",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Börja med att skapa ett nytt orderarbete av typen ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Integration",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ". Öppna sedan din API-testningsklient (t.ex. Postman, Bruno, m.m.) och anropa ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "GET /api/orders/after-order-work-v1/<orderWorkId>",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " där ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "<orderWorkId>",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " är ID:t på orderarbetet du precis skapat. Om du inte vet hur du hämtar detta så finns en kort och koncis guide på ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "hur du hämtar ID:n på entiteter",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "url": "https://docs.salesys.io/api-reference#hur-du-enklast-hamtar-id-n-pa-entiteter-i-salesys",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "id": "6b20f40f74ba4ec6251a9ac7"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ". Gör anropet, du bör få något liknande följande respons:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b20f5e274ba4ec6251a9ac8",
+                "code": "{\r\n  \"id\": \"6b20f2e4f5086e167936e238\",\r\n  \"name\": \"Integration\",\r\n  \"organizationId\": \"6862579b2cb8d0a855888243\",\r\n  \"isEnabled\": false,\r\n  \"isAutomatic\": true,\r\n  \"conditions\": {\r\n    \"count\": 50,\r\n    \"offset\": 0,\r\n    \"isTest\": \"false\",\r\n    \"isDeleted\": \"false\",\r\n    \"projectIds\": null\r\n  },\r\n  \"dateStrategy\": \"dateOnly\",\r\n  \"maxLag\": {\r\n    \"days\": 2\r\n  },\r\n  \"toDo\": {\r\n    \"http\": {\r\n      \"method\": \"GET\",\r\n      \"url\": {},\r\n      \"headers\": {\r\n        \"content-type\": \"application/json\"\r\n      },\r\n      \"query\": {},\r\n      \"body\": {},\r\n      \"isResponseBodyAlwaysAvailable\": false\r\n    }\r\n  },\r\n  \"instructions\": null,\r\n  \"access\": [],\r\n  \"presentation\": null,\r\n  \"maxExecutions\": 1,\r\n  \"executeAgainConditions\": [],\r\n  \"resultPresentation\": null\r\n}",
+                "language": "json",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Nu kan vi börja redigera orderarbetet. Börja med kopiera responset, ändra sedan ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "http",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "-blocket till följande. Ersätt url:en och nyckeln med riktiga värden.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b20f71e74ba4ec6251a9ac9",
+                "code": "\"http\": {\r\n\t\"method\": \"POST\",\r\n\t\"url\": \"https://example.com/api/crm\",\r\n\t\"headers\": {\r\n\t\"content-type\": \"application/json\",\r\n\t\"authorization\": {\r\n\t\t\"_confidential\": \"Bearer mintestnyckel\"\r\n\t}\r\n\t},\r\n\t\"query\": {},\r\n\t\"body\": {},\r\n\t\"isResponseBodyAlwaysAvailable\": false\r\n}",
+                "language": "json",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Nu har vi satt upp url:en, metoden, och headers. Nu är det dags att ändra bodyn, ändra ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "http",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "-blocket till följande:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b20fc1874ba4ec6251a9aca",
+                "code": "\"http\": {\r\n\t\"method\": \"POST\",\r\n\t\"url\": \"https://example.com/api/crm\",\r\n\t\"headers\": {\r\n\t\"content-type\": \"application/json\",\r\n\t\"authorization\": {\r\n\t\t\"_confidential\": \"Bearer mintestnyckel\"\r\n\t}\r\n\t},\r\n\t\"query\": {},\r\n\t\"body\": {\r\n\t\"orderId\": {\r\n\t\t\"_path\": \"$.id\"\r\n\t},\r\n\t\"orderSerialId\": {\r\n\t\t\"_path\": \"$.serialId\"\r\n\t},\r\n\t\"projectName\": {\r\n\t\t\"_path\": \"$.project.name\"\r\n\t},\r\n\t\"fileKey\": {\r\n\t\t\"_path\": \"$.files[?(@.name == 'Avtal.pdf')].key\"\r\n\t},\r\n\t\"email\": {\r\n\t\t\"_field\": \"6b20fb6b1820ee755cdd4055\"\r\n\t},\r\n\t\"fullName\": {\r\n\t\t\"_concat\": [\r\n\t\t{\r\n\t\t\t\"_field\": \"6b20fb7172b1e225d1584cb4\"\r\n\t\t},\r\n\t\t\" \",\r\n\t\t{\r\n\t\t\t\"_field\": \"6b20fbe150311ced101b7216\"\r\n\t\t}\r\n\t\t]\r\n\t},\r\n\t\"phone\": {\r\n\t\t\"_field\": \"6b20fb779cc00853e654e3ea\",\r\n\t\t\"_normalizePhoneNumber\": \"countryCodeNoSpecialCharacters\"\r\n\t},\r\n\t\"address\": {\r\n\t\t\"_field\": \"6b20fb7d14951fda15c2cc68\"\r\n\t},\r\n\t\"zipCode\": {\r\n\t\t\"_field\": \"6b20fb8178a7b017935916af\"\r\n\t},\r\n\t\"city\": {\r\n\t\t\"_field\": \"6b20fb8500e42409cf2c5f4b\"\r\n\t},\r\n\t\"personalNumber\": {\r\n\t\t\"_field\": \"6b20fbfd5f170a71ba19c95d\",\r\n\t\t\"_normalizeIdentityNumber\": \"twelveDigitsDash\"\r\n\t},\r\n\t\"products\": {\r\n\t\t\"_path\": \"$.products\"\r\n\t}\r\n\t},\r\n\t\"isResponseBodyAlwaysAvailable\": false\r\n}\r\n ",
+                "language": "json",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "I exemplet ovan skickar vi med en mängd olika properties, dessa är endast exempel - välj de du vill ha eller lägg till helt nya. Du hittar alla möjliga ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "_path",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "-värden via ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "denna",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "url": "https://docs.salesys.io/api-reference/users#get-api-users-files-v1-filekey",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "id": "6b20fc8474ba4ec6251a9acb"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " endpoint. Propertyn ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "fileKey",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " är filnyckeln till avtalsdokumentet på ordern. Du kan sedan i din integration hämta själva avtals-PDF:en via ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "denna",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "doc": {
+                      "label": "Hämta ett dokument",
+                      "relationTo": "endpoints",
+                      "value": "6ae1c885649571a981ca41ec"
+                    },
+                    "newTab": true,
+                    "linkType": "internal"
+                  },
+                  "id": "6b20fd940e7c2197d0dbe6f9"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " endpoint. Slutligen kan du anropa ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "PUT /api/orders/after-order-work-v1/<orderWorkId>",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " på det kompletta orderarbetet:",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b20fe850e7c2197d0dbe6fa",
+                "code": "{\r\n  \"id\": \"6b20f2e4f5086e167936e238\",\r\n  \"name\": \"Portera till CRM\",\r\n  \"organizationId\": \"6862579b2cb8d0a855888243\",\r\n  \"isEnabled\": true,\r\n  \"isAutomatic\": false,\r\n  \"conditions\": {\r\n    \"count\": 50,\r\n    \"offset\": 0,\r\n    \"anyTagId\": [\r\n      \"6a99177e8bbc04ebb7b1782c\"\r\n    ],\r\n    \"isTest\": \"false\",\r\n    \"isDeleted\": \"false\",\r\n    \"projectIds\": null\r\n  },\r\n  \"dateStrategy\": \"dateOnly\",\r\n  \"maxLag\": {\r\n    \"hours\": 1\r\n  },\r\n  \"toDo\": {\r\n    \"http\": {\r\n      \"method\": \"POST\",\r\n      \"url\": {\r\n        \"_firstNonNull\": [\r\n          \"https://example.com/api/crm\"\r\n        ]\r\n      },\r\n      \"headers\": {\r\n        \"content-type\": \"application/json\",\r\n        \"authorization\": {\r\n\t\t\t\"_confidential\": \"Bearer mintestnyckel\"\r\n\t\t}\r\n      },\r\n      \"query\": {},\r\n      \"body\": {\r\n        \"orderId\": {\r\n          \"_path\": \"$.id\"\r\n        },\r\n        \"orderSerialId\": {\r\n          \"_path\": \"$.serialId\"\r\n        },\r\n        \"projectName\": {\r\n          \"_path\": \"$.project.name\"\r\n        },\r\n        \"fileKey\": {\r\n          \"_path\": \"$.files[?(@.name == 'Avtal.pdf')].key\"\r\n        },\r\n        \"email\": {\r\n          \"_field\": \"6b20fb6b1820ee755cdd4055\"\r\n        },\r\n        \"fullName\": {\r\n          \"_concat\": [\r\n            {\r\n              \"_field\": \"6b20fb7172b1e225d1584cb4\"\r\n            },\r\n            \" \",\r\n            {\r\n              \"_field\": \"6b20fbe150311ced101b7216\"\r\n            }\r\n          ]\r\n        },\r\n        \"phone\": {\r\n          \"_field\": \"6b20fb779cc00853e654e3ea\",\r\n          \"_normalizePhoneNumber\": \"countryCodeNoSpecialCharacters\"\r\n        },\r\n        \"address\": {\r\n          \"_field\": \"6b20fb7d14951fda15c2cc68\"\r\n        },\r\n        \"zipCode\": {\r\n          \"_field\": \"6b20fb8178a7b017935916af\"\r\n        },\r\n        \"city\": {\r\n          \"_field\": \"6b20fb8500e42409cf2c5f4b\"\r\n        },\r\n        \"personalNumber\": {\r\n          \"_field\": \"6b20fbfd5f170a71ba19c95d\",\r\n          \"_normalizeIdentityNumber\": \"twelveDigitsDash\"\r\n        },\r\n        \"products\": {\r\n          \"_path\": \"$.products\"\r\n        }\r\n      },\r\n      \"isResponseBodyAlwaysAvailable\": false\r\n    }\r\n  },\r\n  \"instructions\": null,\r\n  \"access\": [],\r\n  \"presentation\": null,\r\n  \"maxExecutions\": 1,\r\n  \"executeAgainConditions\": [],\r\n  \"resultPresentation\": null\r\n}",
+                "language": "json",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Gå sedan in i SaleSys och klicka på arbetet, byt namn på det och navigera till ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Filtrering",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ". Nu är det dags att välja vilka ordrar du vill att orderarbetet ska trigga på, jag vill att det endast ska trigga på ordrar med taggen ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Godkänd",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ". Därför väljer jag Tagg > Godkänd > Har en.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b2103500e7c2197d0dbe6fd",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b2103502271cec750f8692a"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Nu är arbetet redo att testas. Gå därför till ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Allmänt",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " och avaktivera ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Automatiskt",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " och aktivera ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Aktivt",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ". Efter att du har testat och allt verkar funka bra så kan du aktivera ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 2,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Automatiskt",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " igen. Då kommer arbetet att först börja med de ordrar som skapades 2 dygn sedan, om du inte vill att det ska köra på befintliga ordrar så kan du sätta ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "maxLag",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " till exempelvis 1 timme. ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Här",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "doc": {
+                      "label": "Uppdatera ett orderarbete",
+                      "relationTo": "endpoints",
+                      "value": "6b0d8c0a2e62ded3fb52cb1e"
+                    },
+                    "newTab": true,
+                    "linkType": "internal"
+                  },
+                  "id": "6b2109cc0e7c2197d0dbe6fe"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " finns endpointen för att ändra det.",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Frivilliga tillägg",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Om du vill att orderarbetet ska sätta en viss tagg efter det har kört, exempelvis taggen ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 2,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Inlagd CRM",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " vid lyckat anrop och ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 2,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Fel CRM",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " när anropet misslyckas så kan du göra detta via propertyn ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 16,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "set",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": ". Anropa ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 16,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "PUT /api/orders/after-order-work-v1/<orderWorkId>",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " på ditt orderarbete med följande body. Vi lägger till propertyn ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 16,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "set",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " och gör så att den sätter taggen med ID ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 16,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "6b0ed4f53cf83274ff009d82",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " när endpointen returnerar 2xx och taggen med ID ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 16,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "6b0ed4ff358ede674d614d01",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " när endpointen returnerar 4xx eller 5xx.",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b2113dd0e7c2197d0dbe6ff",
+                "code": "{\r\n  \"id\": \"6b20f2e4f5086e167936e238\",\r\n  \"name\": \"Portera till CRM\",\r\n  \"organizationId\": \"6862579b2cb8d0a855888243\",\r\n  \"isEnabled\": true,\r\n  \"isAutomatic\": false,\r\n  \"conditions\": {\r\n    \"count\": 50,\r\n    \"offset\": 0,\r\n    \"anyTagId\": [\r\n      \"6a99177e8bbc04ebb7b1782c\"\r\n    ],\r\n    \"isTest\": \"false\",\r\n    \"isDeleted\": \"false\",\r\n    \"projectIds\": null\r\n  },\r\n  \"dateStrategy\": \"dateOnly\",\r\n  \"maxLag\": {\r\n    \"hours\": 1\r\n  },\r\n  \"toDo\": {\r\n    \"http\": {\r\n      \"method\": \"POST\",\r\n      \"url\": {\r\n        \"_firstNonNull\": [\r\n          \"https://example.com/api/crm\"\r\n        ]\r\n      },\r\n      \"headers\": {\r\n        \"content-type\": \"application/json\",\r\n        \"authorization\": {\r\n\t\t\t\"_confidential\": \"Bearer mintestnyckel\"\r\n\t\t}\r\n      },\r\n      \"query\": {},\r\n      \"body\": {\r\n        \"orderId\": {\r\n          \"_path\": \"$.id\"\r\n        },\r\n        \"orderSerialId\": {\r\n          \"_path\": \"$.serialId\"\r\n        },\r\n        \"projectName\": {\r\n          \"_path\": \"$.project.name\"\r\n        },\r\n        \"fileKey\": {\r\n          \"_path\": \"$.files[?(@.name == 'Avtal.pdf')].key\"\r\n        },\r\n        \"email\": {\r\n          \"_field\": \"6b20fb6b1820ee755cdd4055\"\r\n        },\r\n        \"fullName\": {\r\n          \"_concat\": [\r\n            {\r\n              \"_field\": \"6b20fb7172b1e225d1584cb4\"\r\n            },\r\n            \" \",\r\n            {\r\n              \"_field\": \"6b20fbe150311ced101b7216\"\r\n            }\r\n          ]\r\n        },\r\n        \"phone\": {\r\n          \"_field\": \"6b20fb779cc00853e654e3ea\",\r\n          \"_normalizePhoneNumber\": \"countryCodeNoSpecialCharacters\"\r\n        },\r\n        \"address\": {\r\n          \"_field\": \"6b20fb7d14951fda15c2cc68\"\r\n        },\r\n        \"zipCode\": {\r\n          \"_field\": \"6b20fb8178a7b017935916af\"\r\n        },\r\n        \"city\": {\r\n          \"_field\": \"6b20fb8500e42409cf2c5f4b\"\r\n        },\r\n        \"personalNumber\": {\r\n          \"_field\": \"6b20fbfd5f170a71ba19c95d\",\r\n          \"_normalizeIdentityNumber\": \"twelveDigitsDash\"\r\n        },\r\n        \"products\": {\r\n          \"_path\": \"$.products\"\r\n        }\r\n      },\r\n      \"set\": [\r\n        {\r\n          \"path\": \"$\",\r\n          \"tags\": [\r\n            {\r\n              \"tagId\": \"6b0ed4f53cf83274ff009d82\"\r\n            }\r\n          ],\r\n          \"on\": \"success\"\r\n        },\r\n        {\r\n          \"path\": \"$\",\r\n          \"tags\": [\r\n            {\r\n              \"tagId\": \"6b0ed4ff358ede674d614d01\"\r\n            }\r\n          ],\r\n          \"on\": \"error\"\r\n        }\r\n      ],\r\n      \"isResponseBodyAlwaysAvailable\": false\r\n    }\r\n  },\r\n  \"instructions\": null,\r\n  \"access\": [],\r\n  \"presentation\": null,\r\n  \"maxExecutions\": 1,\r\n  \"executeAgainConditions\": [],\r\n  \"resultPresentation\": null\r\n}",
+                "language": "json",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Om du vill lägga till ett meddelande efter att orderarbetet har utförts, exempelvis:",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            },
+            {
+              "type": "upload",
+              "version": 3,
+              "format": "",
+              "id": "6b2118530e7c2197d0dbe702",
+              "fields": {},
+              "relationTo": "media",
+              "value": "6b2118532271cec750f87183"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "... så kan du lägga till propertyn  ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "presentation",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " i ditt orderarbete, anropa ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "PUT /api/orders/after-order-work-v1/<orderWorkId>",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " med följande body. ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 16,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "icon",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " är en icke-pro ikon från ",
+                  "type": "text",
+                  "version": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "FontAwesome v5",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "url": "https://fontawesome.com/v5/search",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "id": "6b21192c0e7c2197d0dbe704"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": ".",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "type": "block",
+              "version": 2,
+              "format": "",
+              "fields": {
+                "id": "6b2118f60e7c2197d0dbe703",
+                "code": "{\r\n  \"id\": \"6b20f2e4f5086e167936e238\",\r\n  \"name\": \"Portera till CRM\",\r\n  \"organizationId\": \"6862579b2cb8d0a855888243\",\r\n  \"isEnabled\": true,\r\n  \"isAutomatic\": false,\r\n  \"conditions\": {\r\n    \"count\": 50,\r\n    \"offset\": 0,\r\n    \"anyTagId\": [\r\n      \"6a99177e8bbc04ebb7b1782c\"\r\n    ],\r\n    \"isTest\": \"false\",\r\n    \"isDeleted\": \"false\",\r\n    \"projectIds\": null\r\n  },\r\n  \"dateStrategy\": \"dateOnly\",\r\n  \"maxLag\": {\r\n    \"hours\": 1\r\n  },\r\n  \"toDo\": {\r\n    \"http\": {\r\n      \"method\": \"POST\",\r\n      \"url\": {\r\n        \"_firstNonNull\": [\r\n          \"https://example.com/api/crm\"\r\n        ]\r\n      },\r\n      \"headers\": {\r\n        \"content-type\": \"application/json\",\r\n        \"authorization\": {\r\n          \"_confidential\": \"Bearer mintestnyckel\"\r\n        }\r\n      },\r\n      \"query\": {},\r\n      \"body\": {\r\n        \"orderId\": {\r\n          \"_path\": \"$.id\"\r\n        },\r\n        \"orderSerialId\": {\r\n          \"_path\": \"$.serialId\"\r\n        },\r\n        \"projectName\": {\r\n          \"_path\": \"$.project.name\"\r\n        },\r\n        \"fileKey\": {\r\n          \"_path\": \"$.files[?(@.name == 'Avtal.pdf')].key\"\r\n        },\r\n        \"email\": {\r\n          \"_field\": \"6b20fb6b1820ee755cdd4055\"\r\n        },\r\n        \"fullName\": {\r\n          \"_concat\": [\r\n            {\r\n              \"_field\": \"6b20fb7172b1e225d1584cb4\"\r\n            },\r\n            \" \",\r\n            {\r\n              \"_field\": \"6b20fbe150311ced101b7216\"\r\n            }\r\n          ]\r\n        },\r\n        \"phone\": {\r\n          \"_field\": \"6b20fb779cc00853e654e3ea\",\r\n          \"_normalizePhoneNumber\": \"countryCodeNoSpecialCharacters\"\r\n        },\r\n        \"address\": {\r\n          \"_field\": \"6b20fb7d14951fda15c2cc68\"\r\n        },\r\n        \"zipCode\": {\r\n          \"_field\": \"6b20fb8178a7b017935916af\"\r\n        },\r\n        \"city\": {\r\n          \"_field\": \"6b20fb8500e42409cf2c5f4b\"\r\n        },\r\n        \"personalNumber\": {\r\n          \"_field\": \"6b20fbfd5f170a71ba19c95d\",\r\n          \"_normalizeIdentityNumber\": \"twelveDigitsDash\"\r\n        },\r\n        \"products\": {\r\n          \"_path\": \"$.products\"\r\n        }\r\n      },\r\n      \"set\": [\r\n        {\r\n          \"path\": \"$\",\r\n          \"tags\": [\r\n            {\r\n              \"tagId\": \"6b0ed4f53cf83274ff009d82\"\r\n            }\r\n          ],\r\n          \"on\": \"success\"\r\n        },\r\n        {\r\n          \"path\": \"$\",\r\n          \"tags\": [\r\n            {\r\n              \"tagId\": \"6b0ed4ff358ede674d614d01\"\r\n            }\r\n          ],\r\n          \"on\": \"error\"\r\n        }\r\n      ],\r\n      \"isResponseBodyAlwaysAvailable\": false\r\n    }\r\n  },\r\n  \"instructions\": null,\r\n  \"access\": [],\r\n  \"presentation\": {\r\n    \"isDiscreet\": false,\r\n    \"icon\": {\r\n      \"name\": \"robot\"\r\n    },\r\n    \"executionDescription\": \"Porerade ordern till CRM\"\r\n  },\r\n  \"maxExecutions\": 1,\r\n  \"executeAgainConditions\": [],\r\n  \"resultPresentation\": null\r\n}",
+                "language": "json",
+                "blockName": "",
+                "blockType": "Code"
+              }
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      },
+      "tableOfContents": true,
+      "icon": "code",
+      "order": 0,
+      "__v": 0,
+      "category": {
+        "$oid": "6b0ff4d2757d48bfbc0c43e4"
+      }
     }
   ],
   "guide-categories": [
@@ -31324,6 +32481,48 @@
       "filesize": 7529,
       "width": 522,
       "height": 135,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b2103502271cec750f8692a"
+      },
+      "createdAt": {
+        "$date": "2026-12-15T09:07:28.092Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-15T09:07:28.092Z"
+      },
+      "alt": "Exempel på hur man väljer ett taggfilter på ett orderarbete",
+      "url": "/api/media/file/valj-taggfilter-example.png",
+      "filename": "valj-taggfilter-example.png",
+      "mimeType": "image/png",
+      "filesize": 52143,
+      "width": 485,
+      "height": 684,
+      "focalX": 50,
+      "focalY": 50,
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b2118532271cec750f87183"
+      },
+      "createdAt": {
+        "$date": "2026-12-15T10:37:07.209Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-15T10:37:07.209Z"
+      },
+      "alt": "Exempel på en körbeskrivning",
+      "url": "/api/media/file/orderarbete-korbeskrivning-example.png",
+      "filename": "orderarbete-korbeskrivning-example.png",
+      "mimeType": "image/png",
+      "filesize": 6195,
+      "width": 535,
+      "height": 72,
       "focalX": 50,
       "focalY": 50,
       "__v": 0
