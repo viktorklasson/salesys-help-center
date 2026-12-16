@@ -24,14 +24,10 @@ export function SearchBar() {
 
   useEffect(() => {
     if (!query.trim()) {
-      setResults([]);
-      setLoading(false);
-      setFailed(false);
       return;
     }
 
     const controller = new AbortController();
-    setLoading(true);
     const timer = setTimeout(async () => {
       try {
         setResults(await search(query, controller.signal));
@@ -53,14 +49,23 @@ export function SearchBar() {
     };
   }, [query]);
 
+  function changeQuery(value: string) {
+    setQuery(value);
+    setLoading(value.trim() !== '');
+    if (!value.trim()) {
+      setResults([]);
+      setFailed(false);
+    }
+  }
+
   function handleChange(event: React.ChangeEvent<HTMLInputElement>) {
-    setQuery(event.target.value);
+    changeQuery(event.target.value);
     setActive(0);
     setOpen(true);
   }
 
   function close() {
-    setQuery('');
+    changeQuery('');
     setOpen(false);
     inputRef.current?.blur();
   }
@@ -68,7 +73,7 @@ export function SearchBar() {
   function handleKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
     if (event.key === 'Escape') {
       if (query) {
-        setQuery('');
+        changeQuery('');
       } else {
         inputRef.current?.blur();
       }

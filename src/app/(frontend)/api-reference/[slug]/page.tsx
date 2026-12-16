@@ -1,124 +1,141 @@
-import { ArrowLeft, ChevronDown } from 'lucide-react';
+import { ArrowLeft, ChevronDown, X } from 'lucide-react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getPayload } from 'payload';
 import React from 'react';
 
-import type { Endpoint } from '@/payload-types';
+import type { ApiType, Endpoint } from '@/payload-types';
 import config from '@/payload.config';
 import { CmsIcon } from '../../components/CmsIcon/CmsIcon';
 import { CodeBlock } from '../../components/CodeBlock/CodeBlock';
 import { FormattedText } from '../../components/FormattedText/FormattedText';
 import { SectionHeading } from '../../components/SectionHeading/SectionHeading';
 import {
+  baseTypeName,
   getApiCategory,
   groupEndpoints,
-  hasComments,
-  splitComment,
-  stripComments,
   toCurl,
-  toLines,
+  typesUsedBy,
 } from '@/lib/apiReference';
 import { PARAMETER_LOCATION, SITE_NAME } from '@/lib/constants';
 import { apiCategoryTitle, pageMetadata } from '@/lib/seo';
 import { endpointAnchor, slugify } from '@/lib/slugify';
-import type { EndpointParameter } from '@/types/apiReference';
+import type { ApiTypesByName, EndpointParameter, ParameterRowProps } from '@/types/apiReference';
 import type { SlugPageProps } from '@/types/pages';
 import './page.css';
 
 export const dynamic = 'force-dynamic';
 
-const ParameterList = ({ params }: { params?: EndpointParameter[] }) => {
-  if (!params?.length) return null;
+function typePopoverId(typeName: string) {
+  return `type-${typeName}`;
+}
+
+function TypeName({ type, apiType }: { type: string; apiType?: ApiType }) {
+  if (apiType?.link) {
+    return (
+      <Link className="param-type param-type--link" href={apiType.link}>
+        {type}
+      </Link>
+    );
+  }
+  if (apiType) {
+    return (
+      <button
+        className="param-type param-type--link"
+        popoverTarget={typePopoverId(apiType.name)}
+        type="button"
+      >
+        {type}
+      </button>
+    );
+  }
+  return <span className="param-type">{type}</span>;
+}
+
+function ParameterRow({ name, type, location, description, required, apiType }: ParameterRowProps) {
+  return (
+    <div>
+      <dt>
+        {type && <TypeName apiType={apiType} type={type} />}
+        <code>{name}</code>
+        {location && <span className="param-in">({location}):</span>}
+        {description && <dd>{description}</dd>}
+        {required && <span className="param-required">(obligatorisk)</span>}
+      </dt>
+    </div>
+  );
+}
+
+function ParameterList({
+  params,
+  typesByName,
+}: {
+  params?: EndpointParameter[] | null;
+  typesByName: ApiTypesByName;
+}) {
+  if (!params?.length) {
+    return null;
+  }
 
   return (
     <div className="parameters">
       <h3 className="details-heading">Parametrar</h3>
       <dl>
         {params.map((param) => (
-          <div key={param.id}>
-            <dt>
-              {param.type && <span className="param-type">{param.type}</span>}
-              <code>{param.name}</code>
-              <span className="param-in">({PARAMETER_LOCATION[param.in]}):</span>
-              {param.description && <dd>{param.description}</dd>}
-              {param.required && <span className="param-required">(obligatorisk)</span>}
-            </dt>
-          </div>
+          <ParameterRow
+            description={param.description}
+            key={param.id}
+            location={PARAMETER_LOCATION[param.in]}
+            name={param.name}
+            required={param.required}
+            type={param.type}
+            apiType={typesByName.get(baseTypeName(param.type))}
+          />
         ))}
       </dl>
     </div>
   );
-};
-
-/** A placeholder value that shows the type, e.g. "string", ["ObjectId"] or {} */
-const placeholderFor = (type: string | null | undefined): string => {
-  const base = (type ?? '').split(' ')[0];
-  if (base.endsWith('[]')) return `[${placeholderFor(base.slice(0, -2))}]`;
-  if (base === 'object') return '{}';
-  if (base === 'boolean') return 'true';
-  if (base === 'integer' || base === 'number') return '0';
-  return `"${base || 'string'}"`;
-};
-
-function BodySchema({ params }: { params?: EndpointParameter[] }) {
-  if (!params?.length) {
-    return null;
-  }
-
-  const lines = params.map((param, i) => ({
-    code: `  "${param.name}": ${placeholderFor(param.type)}${i < params.length - 1 ? ',' : ''}`,
-    comment: [param.required && 'Obligatorisk.', param.description].filter(Boolean).join(' '),
-  }));
-  const allOptional = params.every((param) => !param.required);
-
-  // Same style as bodies written in the CMS: each comment on its own line above the field,
-  // with a blank line between commented fields. The copy button copies it without the comments.
-  return (
-    <div>
-      <h3 className="details-heading">Body</h3>
-      <CodeBlock copyText={`{\n${lines.map((line) => line.code).join('\n')}\n}`}>
-        {'{\n'}
-        {allOptional && (
-          <span className="code-comment">
-            {'  // Alla fält är valfria - skicka ett, några eller alla.\n'}
-          </span>
-        )}
-        {lines.map((line, i) => (
-          <React.Fragment key={params[i].id}>
-            {line.comment && (
-              <>
-                {(i > 0 || allOptional) && '\n'}
-                <span className="code-comment">{`  // ${line.comment}`}</span>
-                {'\n'}
-              </>
-            )}
-            {line.code}
-            {'\n'}
-          </React.Fragment>
-        ))}
-        {'}'}
-      </CodeBlock>
-    </div>
-  );
 }
 
-function CommentedJson({ text }: { text: string }) {
-  return (
-    <CodeBlock copyText={stripComments(text.trim())}>
-      {toLines(text.trim()).map((line, i) => {
-        const [code, comment] = splitComment(line);
-        return (
-          <React.Fragment key={i}>
-            {i > 0 && '\n'}
-            {code}
-            {comment && <span className="code-comment">{comment}</span>}
-          </React.Fragment>
-        );
-      })}
-    </CodeBlock>
-  );
+/** Rendered once per page; type names on any endpoint open them with popoverTarget */
+function TypePopovers({ types, typesByName }: { types: ApiType[]; typesByName: ApiTypesByName }) {
+  return types.map((type) => (
+    <div
+      className="type-popover parameters"
+      id={typePopoverId(type.name)}
+      key={type.id}
+      popover="auto"
+    >
+      <header className="type-popover-header">
+        <h3>
+          <code>{type.name}</code>
+        </h3>
+        <button
+          aria-label="Stäng"
+          className="type-popover-close"
+          popoverTarget={typePopoverId(type.name)}
+          popoverTargetAction="hide"
+          type="button"
+        >
+          <X size={18} />
+        </button>
+      </header>
+      {type.description && <p className="type-popover-description">{type.description}</p>}
+      <dl>
+        {(type.fields ?? []).map((field) => (
+          <ParameterRow
+            description={field.description}
+            key={field.id}
+            name={field.name}
+            required={field.required}
+            type={field.type}
+            apiType={typesByName.get(baseTypeName(field.type))}
+          />
+        ))}
+      </dl>
+    </div>
+  ));
 }
 
 const PathText = ({ path }: { path: string }) => (
@@ -155,14 +172,18 @@ export default async function Page({ params }: SlugPageProps) {
   if (!category) notFound();
 
   const payload = await getPayload({ config });
-  const { docs: endpoints } = await payload.find({
-    collection: 'endpoints',
-    where: { category: { equals: category.id } },
-    sort: 'order',
-    limit: 0,
-    // 1 so images and files in descriptions come with their URL
-    depth: 1,
-  });
+  const [{ docs: endpoints }, { docs: apiTypes }] = await Promise.all([
+    payload.find({
+      collection: 'endpoints',
+      where: { category: { equals: category.id } },
+      sort: 'order',
+      limit: 0,
+      // 1 so images and files in descriptions come with their URL
+      depth: 1,
+    }),
+    payload.find({ collection: 'api-types', limit: 0, depth: 0 }),
+  ]);
+  const typesByName: ApiTypesByName = new Map(apiTypes.map((type) => [type.name, type]));
   return (
     <div className="page">
       <div className="glow" />
@@ -193,11 +214,12 @@ export default async function Page({ params }: SlugPageProps) {
                 {items.map((endpoint) => {
                   // A command written in the CMS wins over the generated one
                   const curl = endpoint.curlExample?.trim() || toCurl(endpoint);
+                  const endpointId = endpointAnchor(endpoint.method, endpoint.path);
                   return (
                     <li
                       className={endpoint.deprecated ? 'is-deprecated' : undefined}
                       // Readable and stable, e.g. "get-api-dial-calls-v1". Same as the endpoint's stored url.
-                      id={endpointAnchor(endpoint.method, endpoint.path)}
+                      id={endpointId}
                       key={endpoint.id}
                     >
                       <details>
@@ -210,7 +232,7 @@ export default async function Page({ params }: SlugPageProps) {
                             <a
                               aria-label="Länk till endpointen"
                               className="anchor-link"
-                              href={`#${endpointAnchor(endpoint.method, endpoint.path)}`}
+                              href={`#${endpointId}`}
                             >
                               #
                             </a>
@@ -227,23 +249,7 @@ export default async function Page({ params }: SlugPageProps) {
                           </code>
                           <FormattedText data={endpoint.description} />
 
-                          <ParameterList
-                            params={endpoint.parameters?.filter((param) => param.in !== 'body')}
-                          />
-                          {endpoint.parameters?.some((param) => param.in === 'body') ? (
-                            <BodySchema
-                              params={endpoint.parameters.filter((param) => param.in === 'body')}
-                            />
-                          ) : (
-                            // A body written with comments in the CMS is shown as-is
-                            endpoint.method !== 'GET' &&
-                            hasComments(endpoint.requestBody) && (
-                              <div>
-                                <h3 className="details-heading">Body</h3>
-                                <CommentedJson text={endpoint.requestBody!} />
-                              </div>
-                            )
-                          )}
+                          <ParameterList params={endpoint.parameters} typesByName={typesByName} />
 
                           <div>
                             <h3 className="details-heading">cURL-exempel</h3>
@@ -265,6 +271,13 @@ export default async function Page({ params }: SlugPageProps) {
           ))
         )}
       </div>
+      <TypePopovers
+        types={typesUsedBy(
+          endpoints.flatMap((endpoint) => endpoint.parameters ?? []),
+          typesByName,
+        ).filter((type) => !type.link)}
+        typesByName={typesByName}
+      />
     </div>
   );
 }

@@ -68,6 +68,7 @@ export interface Config {
   blocks: {};
   collections: {
     endpoints: Endpoint;
+    'api-types': ApiType;
     'api-categories': ApiCategory;
     guides: Guide;
     'guide-categories': GuideCategory;
@@ -83,6 +84,7 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     endpoints: EndpointsSelect<false> | EndpointsSelect<true>;
+    'api-types': ApiTypesSelect<false> | ApiTypesSelect<true>;
     'api-categories': ApiCategoriesSelect<false> | ApiCategoriesSelect<true>;
     guides: GuidesSelect<false> | GuidesSelect<true>;
     'guide-categories': GuideCategoriesSelect<false> | GuideCategoriesSelect<true>;
@@ -169,7 +171,7 @@ export interface Endpoint {
     [k: string]: unknown;
   } | null;
   /**
-   * Kommentarer med // visas på sidan, men tas bort i cURL-exemplet så att det skickar giltig JSON.
+   * Ett exempel i giltig JSON. Beskriv fälten som parametrar med platsen Body, t.ex. "user.name" eller "items[].id" för nästlade fält.
    */
   requestBody?: string | null;
   /**
@@ -227,6 +229,33 @@ export interface ApiCategory {
    * Lägre nummer visas först.
    */
   order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "api-types".
+ */
+export interface ApiType {
+  id: string;
+  /**
+   * Skriv namnet som typ på en parameter för att använda typen, t.ex. "http", eller "http[]" för en lista.
+   */
+  name: string;
+  description?: string | null;
+  /**
+   * Valfritt. Typnamnet länkar hit i stället för att öppna en ruta med fälten, t.ex. till en guide som förklarar typen.
+   */
+  link?: string | null;
+  fields?:
+    | {
+        name: string;
+        type?: string | null;
+        required?: boolean | null;
+        description?: string | null;
+        id?: string | null;
+      }[]
+    | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -425,6 +454,10 @@ export interface PayloadLockedDocument {
         value: string | Endpoint;
       } | null)
     | ({
+        relationTo: 'api-types';
+        value: string | ApiType;
+      } | null)
+    | ({
         relationTo: 'api-categories';
         value: string | ApiCategory;
       } | null)
@@ -521,6 +554,26 @@ export interface EndpointsSelect<T extends boolean = true> {
   deprecated?: T;
   order?: T;
   url?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "api-types_select".
+ */
+export interface ApiTypesSelect<T extends boolean = true> {
+  name?: T;
+  description?: T;
+  link?: T;
+  fields?:
+    | T
+    | {
+        name?: T;
+        type?: T;
+        required?: T;
+        description?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }

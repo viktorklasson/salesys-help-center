@@ -49,9 +49,4 @@
   &.has-copy pre {
     padding-right: 52px;
   }
-
-  .code-comment {
-    color: var(--code-comment);
-    font-style: italic;
-  }
 }

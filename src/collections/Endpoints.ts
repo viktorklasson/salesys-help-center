@@ -84,11 +84,8 @@ export const Endpoints: CollectionConfig = {
       admin: {
         language: 'json',
         description:
-          'Kommentarer med // visas på sidan, men tas bort i cURL-exemplet så att det skickar giltig JSON.',
+          'Ett exempel i giltig JSON. Beskriv fälten som parametrar med platsen Body, t.ex. "user.name" eller "items[].id" för nästlade fält.',
         condition: (data) => data?.method !== 'GET',
-        components: {
-          Field: '/components/admin/JsoncField#JsoncField',
-        },
       },
     },
     {

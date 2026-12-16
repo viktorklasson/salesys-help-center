@@ -8,6 +8,7 @@ import { Users } from './collections/Users';
 import { Media } from './collections/Media';
 import { QuestionCategories } from './collections/QuestionCategories';
 import { Questions } from './collections/Questions';
+import { ApiTypes } from './collections/ApiTypes';
 import { Endpoints } from './collections/Endpoints';
 import { ApiCategories } from './collections/ApiCategories';
 import { Guides } from './collections/Guides';
@@ -41,6 +42,7 @@ export default buildConfig({
   // they're first used here, collections before globals, so this follows the site's menu.
   collections: [
     Endpoints,
+    ApiTypes,
     ApiCategories,
     Guides,
     GuideCategories,

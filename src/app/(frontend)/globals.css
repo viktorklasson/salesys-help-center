@@ -40,7 +40,6 @@
   --code-bar: #111b2d;
   --code-text: #fff;
   --code-muted: #8d9aaf;
-  --code-comment: #a6aab1;
   --code-border: transparent;
   --logo-filter: none;
   /* Header: menu links, the current or hovered link, and "Docs" beside the logo */
@@ -103,7 +102,6 @@
   --code-bar: #121212;
   --code-border: #262626;
   --code-muted: #8f8f8f;
-  --code-comment: #8f8f8f;
   /* The logo's text is black: invert makes it white, and hue-rotate turns the blue back to a light blue */
   --logo-filter: invert(1) hue-rotate(180deg);
   --nav-text: #e5e5e5;
