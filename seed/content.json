@@ -5387,6 +5387,1060 @@
       "__v": 0
     }
   ],
+  "api-types": [
+    {
+      "_id": {
+        "$oid": "9de7821b3af9a0e753031ffb"
+      },
+      "name": "field",
+      "description": "Ett värde i ett fält",
+      "fields": [
+        {
+          "name": "fieldId",
+          "type": "string",
+          "required": false,
+          "description": "Fältets ID",
+          "id": "70ee69aaf93e496e27d6839c"
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "required": false,
+          "description": "Värdet i fältet",
+          "id": "4905943b9af0afb0b885868f"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "59f5c9fdb48b6620ab35b2be"
+      },
+      "name": "orderProduct",
+      "description": "En produkt på en order",
+      "fields": [
+        {
+          "name": "productId",
+          "type": "string",
+          "required": false,
+          "description": "Produktens ID",
+          "id": "71aac6afc6c1bca949261980"
+        },
+        {
+          "name": "quantity",
+          "type": "string",
+          "required": false,
+          "description": "Antal",
+          "id": "218bbe0c3f2b2edabb41d37d"
+        },
+        {
+          "name": "price",
+          "type": "string",
+          "required": false,
+          "description": "Pris per styck",
+          "id": "9be9c6bc249818b31ec9e4b6"
+        },
+        {
+          "name": "salaryBasis",
+          "type": "string",
+          "required": false,
+          "description": "Underlag för provision",
+          "id": "4ea51700146f208b7503dbb5"
+        },
+        {
+          "name": "vat",
+          "type": "string",
+          "required": false,
+          "description": "Moms i procent",
+          "id": "13497ed891c78ca9461cadcc"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "91f865102901ec3f7e5db646"
+      },
+      "name": "offerProduct",
+      "description": "En produkt på ett avtal",
+      "fields": [
+        {
+          "name": "productId",
+          "type": "string",
+          "required": false,
+          "description": "Produktens ID",
+          "id": "2e4591ee9e02648cbd0b8b20"
+        },
+        {
+          "name": "quantity",
+          "type": "integer",
+          "required": false,
+          "description": "Antal",
+          "id": "5d0afc6a13fcaabe81ebaa6c"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "d53da13b8d351f1efa90f64b"
+      },
+      "name": "autoFill",
+      "description": "Fyller i delar av avtalet automatiskt från fälten",
+      "fields": [
+        {
+          "name": "addInsertsFromFields",
+          "type": "boolean",
+          "required": false,
+          "description": "Fyll i avtalets inmatningar från fälten",
+          "id": "3f8a8adccb44296b2ed9bf23"
+        },
+        {
+          "name": "setRecipientFromFields",
+          "type": "boolean",
+          "required": false,
+          "description": "Sätt mottagaren från fälten",
+          "id": "350d21c7f1123ec912b27047"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "bc73268f529b734e21749d73"
+      },
+      "name": "distribution",
+      "description": "Utskick som görs direkt när avtalet skapas",
+      "fields": [
+        {
+          "name": "sms",
+          "type": "distributionTarget[]",
+          "required": false,
+          "description": "Utskick via SMS",
+          "id": "3c877b67614064ac2d46f2b5"
+        },
+        {
+          "name": "email",
+          "type": "distributionTarget[]",
+          "required": false,
+          "description": "Utskick via e-post",
+          "id": "29324528f831d83ff47900e6"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "cd946bcd23fa10189264a9fc"
+      },
+      "name": "distributionTarget",
+      "description": "Ett utskick till en mottagare",
+      "fields": [
+        {
+          "name": "recipient",
+          "type": "string",
+          "required": false,
+          "description": "Telefonnummer eller e-postadress som avtalet skickas till",
+          "id": "eebed051394819b8859d98be"
+        },
+        {
+          "name": "messageTemplateId",
+          "type": "string",
+          "required": false,
+          "description": "Meddelandemallen för utskicket",
+          "id": "295b0dc62dc9d2bb5b36bf6c"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "f0c4c477321fc3061816c851"
+      },
+      "name": "calendarAccess",
+      "description": "Åtkomst till ett teams kalender",
+      "fields": [
+        {
+          "name": "teamId",
+          "type": "string",
+          "required": false,
+          "description": "Teamets ID",
+          "id": "9f365a8cde3741be5ff6eace"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "cce906aea266e37ffac9d074"
+      },
+      "name": "callConditions",
+      "description": "Vilka samtal ett samtalsarbete körs på",
+      "fields": [
+        {
+          "name": "anyTagId",
+          "type": "string[]",
+          "required": false,
+          "description": "Samtalet har någon av dessa samtalstaggar (utfall)",
+          "id": "a483c907bb06fb4e31f09e00"
+        },
+        {
+          "name": "notAnyTagId",
+          "type": "string[]",
+          "required": false,
+          "description": "Samtalet har ingen av dessa taggar",
+          "id": "19d8e9c22be9031536897aae"
+        },
+        {
+          "name": "projectIds",
+          "type": "string[]",
+          "required": false,
+          "description": "Bara samtal i dessa projekt",
+          "id": "833633b4c7de221dee3b829a"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "b104c4ad7fb8ba4e53099f6c"
+      },
+      "name": "relativeTime",
+      "description": "En relativ tid. Ange en eller flera enheter",
+      "fields": [
+        {
+          "name": "minutes",
+          "type": "integer",
+          "required": false,
+          "description": "Antal minuter",
+          "id": "3df5515cdfbbd98172b321b6"
+        },
+        {
+          "name": "hours",
+          "type": "integer",
+          "required": false,
+          "description": "Antal timmar",
+          "id": "8a07aec5aa5a2f743a30c6fb"
+        },
+        {
+          "name": "days",
+          "type": "integer",
+          "required": false,
+          "description": "Antal dagar",
+          "id": "b956c7168e9283d72baf6bc0"
+        },
+        {
+          "name": "weeks",
+          "type": "integer",
+          "required": false,
+          "description": "Antal veckor",
+          "id": "6f5c2fa355c71de5f8ff9d03"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "f236be7591132df625a83d62"
+      },
+      "name": "toDo",
+      "description": "Vad ett arbete gör. Exakt en åtgärd",
+      "fields": [
+        {
+          "name": "http",
+          "type": "http",
+          "required": false,
+          "description": "Ett HTTP-anrop",
+          "id": "74a669a4f243d0dbddccc084"
+        },
+        {
+          "name": "sms",
+          "type": "sms",
+          "description": "Ett sms-utskick",
+          "id": "6b225cc8223f2d85253ad52d"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "description": "Ett e-postutskick",
+          "id": "6b225d12223f2d85253ad52e"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T09:54:30.687Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "c0eac63b8bc15b16c1b8e21f"
+      },
+      "name": "http",
+      "description": "Ett HTTP-anrop",
+      "fields": [
+        {
+          "name": "method",
+          "type": "string",
+          "required": false,
+          "description": "HTTP-metod för anropet",
+          "id": "5f9b8a5aa756242a8d1e9430"
+        },
+        {
+          "name": "url",
+          "type": "operator",
+          "required": false,
+          "description": "Endpoint som ska anropas",
+          "id": "cdd9556556797955d06c4b46"
+        },
+        {
+          "name": "headers",
+          "type": "object",
+          "required": false,
+          "description": "Headers som skickas med anropet, t.ex. content-type och authorization. Nyckeln i authorization krypteras automatiskt efter att arbetet skapats",
+          "id": "eb5ecf9fd2b1ed7b7c52190e"
+        },
+        {
+          "name": "query",
+          "type": "object",
+          "required": false,
+          "description": "Valfria query-parametrar",
+          "id": "3faf5bfb3379e959b2bcb542"
+        },
+        {
+          "name": "body",
+          "type": "object",
+          "required": false,
+          "description": "Skickas som JSON. Kan vara en operator, eller ett objekt med operatorer som värden",
+          "id": "1ebfd6ef0c39cd7261f2448c"
+        },
+        {
+          "name": "pre",
+          "type": "preRequest",
+          "required": false,
+          "description": "Ett anrop som görs först, t.ex. för att bygga body",
+          "id": "64aaea609d8065bd62887e2b"
+        },
+        {
+          "name": "set",
+          "type": "httpSet[]",
+          "required": false,
+          "description": "Uppdaterar ordern utifrån svaret",
+          "id": "7c1809ede4601a88927bc290"
+        },
+        {
+          "name": "isResponseBodyAlwaysAvailable",
+          "type": "boolean",
+          "required": false,
+          "description": "Om svaret sparas permanent. false rekommenderas",
+          "id": "23c479a1f8103173069fb26c"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "5999246413082b0ea56513d7"
+      },
+      "name": "preRequest",
+      "description": "Ett anrop som görs före huvudanropet",
+      "fields": [
+        {
+          "name": "request",
+          "type": "httpRequest",
+          "required": false,
+          "description": "Anropet som görs först",
+          "id": "0003ec56c0d4c5e85042cc64"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "fae39a150a01bc415330ceaf"
+      },
+      "name": "httpRequest",
+      "description": "Ett enskilt HTTP-anrop",
+      "fields": [
+        {
+          "name": "method",
+          "type": "string",
+          "required": false,
+          "description": "HTTP-metod för anropet",
+          "id": "ddbbbba16a1385867f1b3142"
+        },
+        {
+          "name": "url",
+          "type": "operator",
+          "required": false,
+          "description": "Endpoint som ska anropas",
+          "id": "9394f09734400b9330b80b56"
+        },
+        {
+          "name": "headers",
+          "type": "object",
+          "required": false,
+          "description": "Headers som skickas med anropet, t.ex. content-type och authorization",
+          "id": "0a914532a2cc3e1d8376bbdc"
+        },
+        {
+          "name": "body",
+          "type": "object",
+          "required": false,
+          "description": "Skickas som JSON. Kan vara en operator, eller ett objekt med operatorer som värden",
+          "id": "499f0d355ebc834ff3cc03a5"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "f4b418a8d02305fc32c5c870"
+      },
+      "name": "operator",
+      "description": "Ett värde som hämtas när arbetet körs. Ange en av nycklarna",
+      "fields": [
+        {
+          "name": "_path",
+          "type": "string",
+          "required": false,
+          "description": "JSON-path till ett värde, t.ex. \"$.recipient\". \"$\" hämtar alla värden",
+          "id": "0d51eca6109caf31d83b765f"
+        },
+        {
+          "name": "_field",
+          "type": "string",
+          "required": false,
+          "description": "Hämtar värdet från ett fält, med fältets ID",
+          "id": "e0ee60aad5b3ced15fbe67a2"
+        },
+        {
+          "name": "_firstNonNull",
+          "type": "array",
+          "required": false,
+          "description": "Lista med värden eller operatorer. Det första som inte är null används",
+          "id": "6d3c050dba6525d7dd14edb2"
+        },
+        {
+          "name": "_formatDate",
+          "type": "string",
+          "required": false,
+          "description": "Formaterar ett datum, t.ex. YYYY-MM-DD",
+          "id": "8e819cb826b846eadb2607ae"
+        },
+        {
+          "name": "_normalizePhoneNumber",
+          "type": "string",
+          "required": false,
+          "description": "Formaterar ett telefonnummer, t.ex. countryCodeNoSpecialCharacters",
+          "id": "c0b36d9f97b327c5ec610467"
+        },
+        {
+          "name": "_normalizeIdentityNumber",
+          "type": "string",
+          "required": false,
+          "description": "Formaterar ett personnummer, t.ex. twelveDigitsDash",
+          "id": "41e152cb955a69ada952aae3"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0,
+      "link": "/guides/jsonpath-och-operatorer"
+    },
+    {
+      "_id": {
+        "$oid": "731cd9301e9823d921ba8684"
+      },
+      "name": "httpSet",
+      "description": "Sparar något på ordern utifrån svaret",
+      "fields": [
+        {
+          "name": "path",
+          "type": "string",
+          "required": false,
+          "description": "JSON-path till en property i svaret",
+          "id": "cddff85dd29708ff071b4fa1"
+        },
+        {
+          "name": "fieldId",
+          "type": "string",
+          "required": false,
+          "description": "Orderfältet som värdet sparas i",
+          "id": "78b6cf50422fe6dfb6134cb5"
+        },
+        {
+          "name": "on",
+          "type": "string",
+          "required": false,
+          "description": "När raden körs: success när anropet lyckas, error när det misslyckas",
+          "id": "c3684476cf88577bf9796eba"
+        },
+        {
+          "name": "tags",
+          "type": "tag[]",
+          "required": false,
+          "description": "Taggar som sätts på ordern",
+          "id": "071b8477cad721d8d64aca40"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "40d418574384b7d94857cf2e"
+      },
+      "name": "tag",
+      "description": "En tagg",
+      "fields": [
+        {
+          "name": "tagId",
+          "type": "string",
+          "required": false,
+          "description": "Taggens ID",
+          "id": "31bf99e4bd2e33532433087d"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "8a05ce2fae2fb26ef1575f6f"
+      },
+      "name": "teamAccess",
+      "description": "Ett teams åtkomst till ett arbete",
+      "fields": [
+        {
+          "name": "teamId",
+          "type": "string",
+          "required": false,
+          "description": "Teamets ID",
+          "id": "198277ea60e812bfbd99f449"
+        },
+        {
+          "name": "canExecuteAction",
+          "type": "boolean",
+          "required": false,
+          "description": "Om teamet får köra arbetet",
+          "id": "e42cc514dddc6fc2f3dd315f"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "eb8cd1489bf1329e7cc4b6ac"
+      },
+      "name": "presentation",
+      "description": "Hur ett arbete visas",
+      "fields": [
+        {
+          "name": "isDiscreet",
+          "type": "boolean",
+          "required": false,
+          "description": "Visa händelsen diskret",
+          "id": "c510fd9106ce6fbbcc270f18"
+        },
+        {
+          "name": "icon",
+          "type": "icon",
+          "required": false,
+          "description": "Händelsens ikon",
+          "id": "d7b020f18ee49b958ea9fd0e"
+        },
+        {
+          "name": "executionDescription",
+          "type": "string",
+          "required": false,
+          "description": "Texten som visas när arbetet har körts",
+          "id": "7c190d8b8e6fa08892949362"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "ede306d076177de26e10389c"
+      },
+      "name": "icon",
+      "description": "En ikon",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "description": "Namn på en (ej pro) FontAwesome v5-ikon",
+          "id": "f9c705eb49c9b839ea146573"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "3c9a7dc77f8844aa2c8700e0"
+      },
+      "name": "eventData",
+      "description": "En rad med information på en orderhändelse",
+      "fields": [
+        {
+          "name": "key",
+          "type": "string",
+          "required": false,
+          "description": "Radens nyckel",
+          "id": "32f648cd218f5c865f9f4a49"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "description": "Namnet som visas",
+          "id": "89b29d082b1dccc0ded3b0c6"
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "required": false,
+          "description": "Värdet som visas",
+          "id": "d18f1f08ed071c4c76707554"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "9c8b5f91fa1376a629395138"
+      },
+      "name": "messageTarget",
+      "description": "Vilka användare som får meddelandet. Ange teamIds eller userIds",
+      "fields": [
+        {
+          "name": "teamIds",
+          "type": "string[]",
+          "required": false,
+          "description": "Alla användare i dessa team",
+          "id": "f1166093e3c68e38815c68f2"
+        },
+        {
+          "name": "userIds",
+          "type": "string[]",
+          "required": false,
+          "description": "Specifika användare",
+          "id": "927b47684156c5e257320165"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "e4db08e539e53d499f93fe61"
+      },
+      "name": "notification",
+      "description": "En notis",
+      "fields": [
+        {
+          "name": "iconName",
+          "type": "string",
+          "required": false,
+          "description": "Ikonens namn. Alla icke-pro FontAwesome v5-ikoner stöds",
+          "id": "ce66887491b5e32f24067b25"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "required": false,
+          "description": "Rubrik",
+          "id": "0ea0a40602416ffc30fcac18"
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "required": false,
+          "description": "Meddelandet",
+          "id": "18161ea0a394d55b410e7181"
+        },
+        {
+          "name": "link",
+          "type": "string",
+          "required": false,
+          "description": "Sökväg i SaleSys eller en fullständig URL. Kan utelämnas",
+          "id": "1a10b702f53161a4936ae296"
+        },
+        {
+          "name": "confetti",
+          "type": "boolean",
+          "required": false,
+          "description": "Visa konfetti. Standard: false",
+          "id": "857e6405c4d3cd4985aacf45"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "9d66d0a7fc3c7367f6cdc4be"
+      },
+      "name": "viewLocation",
+      "description": "Var man kommer åt en vy",
+      "fields": [
+        {
+          "name": "type",
+          "type": "string",
+          "required": false,
+          "description": "settings, navigation, widgets eller widgetsLeft",
+          "id": "37c70c20f99e68d4ff5369ab"
+        },
+        {
+          "name": "position",
+          "type": "integer",
+          "required": false,
+          "description": "Position i listan. För navigation: -1 = egen sektion till vänster, högre än 4 = egen sektion till höger om Inställningar",
+          "id": "8d85df9bc84e00d9e98851a0"
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "required": false,
+          "description": "Namnet i navigationsmenyn",
+          "id": "501e40237e276493a7c98db3"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "5794ff78bfd32afcdcf61726"
+      },
+      "name": "viewRight",
+      "description": "En egen rättighet som visas under användarinställningar",
+      "fields": [
+        {
+          "name": "right",
+          "type": "string",
+          "required": false,
+          "description": "Rättighetens ID, används i koden",
+          "id": "9c84182ccc207e2fb1e4e971"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "description": "Namnet som visas i inställningar",
+          "id": "b8d96ff63c20a97168d878c8"
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "required": false,
+          "description": "En beskrivning",
+          "id": "fb74769dbc6d6a49996e36dd"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "2dbcea7e8cb15f0c866fcc69"
+      },
+      "name": "emailFromParts",
+      "description": "Avsändarens delar",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "description": "Avsändarens visningsnamn",
+          "id": "0ffc2e4c4432cfbb0e8b84b7"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "027eecbe9bdb616005d869c6"
+      },
+      "name": "webhookEvent",
+      "description": "En händelse som triggar en webhook",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "required": false,
+          "description": "Händelsens namn, t.ex. order-updated-v1",
+          "id": "94210151624e9786e90ea3d7"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "45382562e1a10e34becb6a07"
+      },
+      "name": "predefinedValue",
+      "description": "Ett fördefinierat värde i ett fält",
+      "fields": [
+        {
+          "name": "value",
+          "type": "string",
+          "required": false,
+          "description": "Värdet som kan väljas",
+          "id": "a4f487c841ccabeed3212d2e"
+        }
+      ],
+      "createdAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T08:35:46.233Z"
+      },
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b225e8f083ebcdc9d3417e3"
+      },
+      "createdAt": {
+        "$date": "2026-12-16T09:49:03.472Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T09:54:57.195Z"
+      },
+      "name": "sms",
+      "description": "Ett sms-utskick",
+      "fields": [
+        {
+          "name": "to",
+          "type": "any",
+          "required": true,
+          "description": "Telefonnumret att skicka SMS:et till",
+          "id": "6b225d41223f2d85253ad52f"
+        },
+        {
+          "name": "message",
+          "type": "any",
+          "description": "Meddelandet att skicka",
+          "id": "6b225d84223f2d85253ad530"
+        },
+        {
+          "name": "senderId",
+          "type": "senderId",
+          "description": "Namnet på avsändaren",
+          "id": "6b225e5e223f2d85253ad531"
+        },
+        {
+          "name": "pre",
+          "type": "preRequest",
+          "description": "Ett anrop som görs först, t.ex. för att bygga body",
+          "id": "6b225fe2223f2d85253ad538"
+        }
+      ],
+      "__v": 0
+    },
+    {
+      "_id": {
+        "$oid": "6b225f84083ebcdc9d34182a"
+      },
+      "createdAt": {
+        "$date": "2026-12-16T09:53:08.218Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-16T09:54:16.222Z"
+      },
+      "name": "email",
+      "description": "Ett e-postutskick",
+      "fields": [
+        {
+          "name": "to",
+          "type": "any",
+          "required": true,
+          "description": "E-postadressen att skicka mejlet till",
+          "id": "6b225ee2223f2d85253ad532"
+        },
+        {
+          "name": "subject",
+          "type": "any",
+          "required": true,
+          "description": "Mejlets ämne",
+          "id": "6b225eff223f2d85253ad533"
+        },
+        {
+          "name": "body",
+          "type": "any",
+          "required": true,
+          "description": "Mejlets innehåll",
+          "id": "6b225f0f223f2d85253ad534"
+        },
+        {
+          "name": "senderName",
+          "type": "string",
+          "description": "Namnet på avsändaren",
+          "id": "6b225f3c223f2d85253ad535"
+        },
+        {
+          "name": "cc",
+          "type": "any",
+          "description": "Kopior",
+          "id": "6b225f4d223f2d85253ad536"
+        },
+        {
+          "name": "pre",
+          "type": "preRequest",
+          "description": "Ett anrop som görs först, t.ex. för att bygga body",
+          "id": "6b225fa8223f2d85253ad537"
+        }
+      ],
+      "__v": 0
+    }
+  ],
   "api-categories": [
     {
       "_id": {
@@ -24105,7 +25159,7 @@
         "$date": "2026-12-15T07:43:00.880Z"
       },
       "updatedAt": {
-        "$date": "2026-12-15T10:56:30.307Z"
+        "$date": "2026-12-17T09:06:59.509Z"
       },
       "title": "Hur du kopplar SaleSys till ett CRM",
       "slug": "hur-du-kopplar-salesys-till-ett-crm",
@@ -24217,7 +25271,40 @@
                       "format": 0,
                       "mode": "normal",
                       "style": "",
-                      "text": "En token, du kan hämta denna från DevTools > Network > Klicka på valfri request till app.salesys.se > Headers > Kopiera värdet för headern ",
+                      "text": "En token, du kan antingen ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "children": [
+                        {
+                          "detail": 0,
+                          "format": 0,
+                          "mode": "normal",
+                          "style": "",
+                          "text": "skapa en token på vanligt sätt",
+                          "type": "text",
+                          "version": 1
+                        }
+                      ],
+                      "direction": null,
+                      "format": "",
+                      "indent": 0,
+                      "type": "link",
+                      "version": 3,
+                      "fields": {
+                        "url": "https://docs.salesys.io/api-reference#hamta-din-access-token",
+                        "newTab": true,
+                        "linkType": "custom"
+                      },
+                      "id": "6b23a19e00ceca4cb6d975b1"
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": ", eller hämta en från DevTools > Network > Klicka på valfri request till app.salesys.se > Headers > Kopiera värdet för headern ",
                       "type": "text",
                       "version": 1
                     },
@@ -35238,952 +36325,6 @@
         "$date": "2026-12-03T08:16:47.228Z"
       },
       "globalType": "guides-page",
-      "__v": 0
-    }
-  ],
-  "api-types": [
-    {
-      "_id": {
-        "$oid": "9de7821b3af9a0e753031ffb"
-      },
-      "name": "field",
-      "description": "Ett värde i ett fält",
-      "fields": [
-        {
-          "name": "fieldId",
-          "type": "string",
-          "required": false,
-          "description": "Fältets ID",
-          "id": "70ee69aaf93e496e27d6839c"
-        },
-        {
-          "name": "value",
-          "type": "string",
-          "required": false,
-          "description": "Värdet i fältet",
-          "id": "4905943b9af0afb0b885868f"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "59f5c9fdb48b6620ab35b2be"
-      },
-      "name": "orderProduct",
-      "description": "En produkt på en order",
-      "fields": [
-        {
-          "name": "productId",
-          "type": "string",
-          "required": false,
-          "description": "Produktens ID",
-          "id": "71aac6afc6c1bca949261980"
-        },
-        {
-          "name": "quantity",
-          "type": "string",
-          "required": false,
-          "description": "Antal",
-          "id": "218bbe0c3f2b2edabb41d37d"
-        },
-        {
-          "name": "price",
-          "type": "string",
-          "required": false,
-          "description": "Pris per styck",
-          "id": "9be9c6bc249818b31ec9e4b6"
-        },
-        {
-          "name": "salaryBasis",
-          "type": "string",
-          "required": false,
-          "description": "Underlag för provision",
-          "id": "4ea51700146f208b7503dbb5"
-        },
-        {
-          "name": "vat",
-          "type": "string",
-          "required": false,
-          "description": "Moms i procent",
-          "id": "13497ed891c78ca9461cadcc"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "91f865102901ec3f7e5db646"
-      },
-      "name": "offerProduct",
-      "description": "En produkt på ett avtal",
-      "fields": [
-        {
-          "name": "productId",
-          "type": "string",
-          "required": false,
-          "description": "Produktens ID",
-          "id": "2e4591ee9e02648cbd0b8b20"
-        },
-        {
-          "name": "quantity",
-          "type": "integer",
-          "required": false,
-          "description": "Antal",
-          "id": "5d0afc6a13fcaabe81ebaa6c"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "d53da13b8d351f1efa90f64b"
-      },
-      "name": "autoFill",
-      "description": "Fyller i delar av avtalet automatiskt från fälten",
-      "fields": [
-        {
-          "name": "addInsertsFromFields",
-          "type": "boolean",
-          "required": false,
-          "description": "Fyll i avtalets inmatningar från fälten",
-          "id": "3f8a8adccb44296b2ed9bf23"
-        },
-        {
-          "name": "setRecipientFromFields",
-          "type": "boolean",
-          "required": false,
-          "description": "Sätt mottagaren från fälten",
-          "id": "350d21c7f1123ec912b27047"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "bc73268f529b734e21749d73"
-      },
-      "name": "distribution",
-      "description": "Utskick som görs direkt när avtalet skapas",
-      "fields": [
-        {
-          "name": "sms",
-          "type": "distributionTarget[]",
-          "required": false,
-          "description": "Utskick via SMS",
-          "id": "3c877b67614064ac2d46f2b5"
-        },
-        {
-          "name": "email",
-          "type": "distributionTarget[]",
-          "required": false,
-          "description": "Utskick via e-post",
-          "id": "29324528f831d83ff47900e6"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "cd946bcd23fa10189264a9fc"
-      },
-      "name": "distributionTarget",
-      "description": "Ett utskick till en mottagare",
-      "fields": [
-        {
-          "name": "recipient",
-          "type": "string",
-          "required": false,
-          "description": "Telefonnummer eller e-postadress som avtalet skickas till",
-          "id": "eebed051394819b8859d98be"
-        },
-        {
-          "name": "messageTemplateId",
-          "type": "string",
-          "required": false,
-          "description": "Meddelandemallen för utskicket",
-          "id": "295b0dc62dc9d2bb5b36bf6c"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "f0c4c477321fc3061816c851"
-      },
-      "name": "calendarAccess",
-      "description": "Åtkomst till ett teams kalender",
-      "fields": [
-        {
-          "name": "teamId",
-          "type": "string",
-          "required": false,
-          "description": "Teamets ID",
-          "id": "9f365a8cde3741be5ff6eace"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "cce906aea266e37ffac9d074"
-      },
-      "name": "callConditions",
-      "description": "Vilka samtal ett samtalsarbete körs på",
-      "fields": [
-        {
-          "name": "anyTagId",
-          "type": "string[]",
-          "required": false,
-          "description": "Samtalet har någon av dessa samtalstaggar (utfall)",
-          "id": "a483c907bb06fb4e31f09e00"
-        },
-        {
-          "name": "notAnyTagId",
-          "type": "string[]",
-          "required": false,
-          "description": "Samtalet har ingen av dessa taggar",
-          "id": "19d8e9c22be9031536897aae"
-        },
-        {
-          "name": "projectIds",
-          "type": "string[]",
-          "required": false,
-          "description": "Bara samtal i dessa projekt",
-          "id": "833633b4c7de221dee3b829a"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "b104c4ad7fb8ba4e53099f6c"
-      },
-      "name": "relativeTime",
-      "description": "En relativ tid. Ange en eller flera enheter",
-      "fields": [
-        {
-          "name": "minutes",
-          "type": "integer",
-          "required": false,
-          "description": "Antal minuter",
-          "id": "3df5515cdfbbd98172b321b6"
-        },
-        {
-          "name": "hours",
-          "type": "integer",
-          "required": false,
-          "description": "Antal timmar",
-          "id": "8a07aec5aa5a2f743a30c6fb"
-        },
-        {
-          "name": "days",
-          "type": "integer",
-          "required": false,
-          "description": "Antal dagar",
-          "id": "b956c7168e9283d72baf6bc0"
-        },
-        {
-          "name": "weeks",
-          "type": "integer",
-          "required": false,
-          "description": "Antal veckor",
-          "id": "6f5c2fa355c71de5f8ff9d03"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "f236be7591132df625a83d62"
-      },
-      "name": "toDo",
-      "description": "Vad ett arbete gör. Exakt en åtgärd",
-      "fields": [
-        {
-          "name": "http",
-          "type": "http",
-          "required": false,
-          "description": "Ett HTTP-anrop",
-          "id": "74a669a4f243d0dbddccc084"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "c0eac63b8bc15b16c1b8e21f"
-      },
-      "name": "http",
-      "description": "Ett HTTP-anrop",
-      "fields": [
-        {
-          "name": "method",
-          "type": "string",
-          "required": false,
-          "description": "HTTP-metod för anropet",
-          "id": "5f9b8a5aa756242a8d1e9430"
-        },
-        {
-          "name": "url",
-          "type": "operator",
-          "required": false,
-          "description": "Endpoint som ska anropas",
-          "id": "cdd9556556797955d06c4b46"
-        },
-        {
-          "name": "headers",
-          "type": "object",
-          "required": false,
-          "description": "Headers som skickas med anropet, t.ex. content-type och authorization. Nyckeln i authorization krypteras automatiskt efter att arbetet skapats",
-          "id": "eb5ecf9fd2b1ed7b7c52190e"
-        },
-        {
-          "name": "query",
-          "type": "object",
-          "required": false,
-          "description": "Valfria query-parametrar",
-          "id": "3faf5bfb3379e959b2bcb542"
-        },
-        {
-          "name": "body",
-          "type": "object",
-          "required": false,
-          "description": "Skickas som JSON. Kan vara en operator, eller ett objekt med operatorer som värden",
-          "id": "1ebfd6ef0c39cd7261f2448c"
-        },
-        {
-          "name": "pre",
-          "type": "preRequest",
-          "required": false,
-          "description": "Ett anrop som görs först, t.ex. för att bygga body",
-          "id": "64aaea609d8065bd62887e2b"
-        },
-        {
-          "name": "set",
-          "type": "httpSet[]",
-          "required": false,
-          "description": "Uppdaterar ordern utifrån svaret",
-          "id": "7c1809ede4601a88927bc290"
-        },
-        {
-          "name": "isResponseBodyAlwaysAvailable",
-          "type": "boolean",
-          "required": false,
-          "description": "Om svaret sparas permanent. false rekommenderas",
-          "id": "23c479a1f8103173069fb26c"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "5999246413082b0ea56513d7"
-      },
-      "name": "preRequest",
-      "description": "Ett anrop som görs före huvudanropet",
-      "fields": [
-        {
-          "name": "request",
-          "type": "httpRequest",
-          "required": false,
-          "description": "Anropet som görs först",
-          "id": "0003ec56c0d4c5e85042cc64"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "fae39a150a01bc415330ceaf"
-      },
-      "name": "httpRequest",
-      "description": "Ett enskilt HTTP-anrop",
-      "fields": [
-        {
-          "name": "method",
-          "type": "string",
-          "required": false,
-          "description": "HTTP-metod för anropet",
-          "id": "ddbbbba16a1385867f1b3142"
-        },
-        {
-          "name": "url",
-          "type": "operator",
-          "required": false,
-          "description": "Endpoint som ska anropas",
-          "id": "9394f09734400b9330b80b56"
-        },
-        {
-          "name": "headers",
-          "type": "object",
-          "required": false,
-          "description": "Headers som skickas med anropet, t.ex. content-type och authorization",
-          "id": "0a914532a2cc3e1d8376bbdc"
-        },
-        {
-          "name": "body",
-          "type": "object",
-          "required": false,
-          "description": "Skickas som JSON. Kan vara en operator, eller ett objekt med operatorer som värden",
-          "id": "499f0d355ebc834ff3cc03a5"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "f4b418a8d02305fc32c5c870"
-      },
-      "name": "operator",
-      "description": "Ett värde som hämtas när arbetet körs. Ange en av nycklarna",
-      "fields": [
-        {
-          "name": "_path",
-          "type": "string",
-          "required": false,
-          "description": "JSON-path till ett värde, t.ex. \"$.recipient\". \"$\" hämtar alla värden",
-          "id": "0d51eca6109caf31d83b765f"
-        },
-        {
-          "name": "_field",
-          "type": "string",
-          "required": false,
-          "description": "Hämtar värdet från ett fält, med fältets ID",
-          "id": "e0ee60aad5b3ced15fbe67a2"
-        },
-        {
-          "name": "_firstNonNull",
-          "type": "array",
-          "required": false,
-          "description": "Lista med värden eller operatorer. Det första som inte är null används",
-          "id": "6d3c050dba6525d7dd14edb2"
-        },
-        {
-          "name": "_formatDate",
-          "type": "string",
-          "required": false,
-          "description": "Formaterar ett datum, t.ex. YYYY-MM-DD",
-          "id": "8e819cb826b846eadb2607ae"
-        },
-        {
-          "name": "_normalizePhoneNumber",
-          "type": "string",
-          "required": false,
-          "description": "Formaterar ett telefonnummer, t.ex. countryCodeNoSpecialCharacters",
-          "id": "c0b36d9f97b327c5ec610467"
-        },
-        {
-          "name": "_normalizeIdentityNumber",
-          "type": "string",
-          "required": false,
-          "description": "Formaterar ett personnummer, t.ex. twelveDigitsDash",
-          "id": "41e152cb955a69ada952aae3"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0,
-      "link": "/guides/jsonpath-och-operatorer"
-    },
-    {
-      "_id": {
-        "$oid": "731cd9301e9823d921ba8684"
-      },
-      "name": "httpSet",
-      "description": "Sparar något på ordern utifrån svaret",
-      "fields": [
-        {
-          "name": "path",
-          "type": "string",
-          "required": false,
-          "description": "JSON-path till en property i svaret",
-          "id": "cddff85dd29708ff071b4fa1"
-        },
-        {
-          "name": "fieldId",
-          "type": "string",
-          "required": false,
-          "description": "Orderfältet som värdet sparas i",
-          "id": "78b6cf50422fe6dfb6134cb5"
-        },
-        {
-          "name": "on",
-          "type": "string",
-          "required": false,
-          "description": "När raden körs: success när anropet lyckas, error när det misslyckas",
-          "id": "c3684476cf88577bf9796eba"
-        },
-        {
-          "name": "tags",
-          "type": "tag[]",
-          "required": false,
-          "description": "Taggar som sätts på ordern",
-          "id": "071b8477cad721d8d64aca40"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "40d418574384b7d94857cf2e"
-      },
-      "name": "tag",
-      "description": "En tagg",
-      "fields": [
-        {
-          "name": "tagId",
-          "type": "string",
-          "required": false,
-          "description": "Taggens ID",
-          "id": "31bf99e4bd2e33532433087d"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "8a05ce2fae2fb26ef1575f6f"
-      },
-      "name": "teamAccess",
-      "description": "Ett teams åtkomst till ett arbete",
-      "fields": [
-        {
-          "name": "teamId",
-          "type": "string",
-          "required": false,
-          "description": "Teamets ID",
-          "id": "198277ea60e812bfbd99f449"
-        },
-        {
-          "name": "canExecuteAction",
-          "type": "boolean",
-          "required": false,
-          "description": "Om teamet får köra arbetet",
-          "id": "e42cc514dddc6fc2f3dd315f"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "eb8cd1489bf1329e7cc4b6ac"
-      },
-      "name": "presentation",
-      "description": "Hur ett arbete visas",
-      "fields": [
-        {
-          "name": "isDiscreet",
-          "type": "boolean",
-          "required": false,
-          "description": "Visa händelsen diskret",
-          "id": "c510fd9106ce6fbbcc270f18"
-        },
-        {
-          "name": "icon",
-          "type": "icon",
-          "required": false,
-          "description": "Händelsens ikon",
-          "id": "d7b020f18ee49b958ea9fd0e"
-        },
-        {
-          "name": "executionDescription",
-          "type": "string",
-          "required": false,
-          "description": "Texten som visas när arbetet har körts",
-          "id": "7c190d8b8e6fa08892949362"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "ede306d076177de26e10389c"
-      },
-      "name": "icon",
-      "description": "En ikon",
-      "fields": [
-        {
-          "name": "name",
-          "type": "string",
-          "required": false,
-          "description": "Namn på en (ej pro) FontAwesome v5-ikon",
-          "id": "f9c705eb49c9b839ea146573"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "3c9a7dc77f8844aa2c8700e0"
-      },
-      "name": "eventData",
-      "description": "En rad med information på en orderhändelse",
-      "fields": [
-        {
-          "name": "key",
-          "type": "string",
-          "required": false,
-          "description": "Radens nyckel",
-          "id": "32f648cd218f5c865f9f4a49"
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "required": false,
-          "description": "Namnet som visas",
-          "id": "89b29d082b1dccc0ded3b0c6"
-        },
-        {
-          "name": "value",
-          "type": "string",
-          "required": false,
-          "description": "Värdet som visas",
-          "id": "d18f1f08ed071c4c76707554"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "9c8b5f91fa1376a629395138"
-      },
-      "name": "messageTarget",
-      "description": "Vilka användare som får meddelandet. Ange teamIds eller userIds",
-      "fields": [
-        {
-          "name": "teamIds",
-          "type": "string[]",
-          "required": false,
-          "description": "Alla användare i dessa team",
-          "id": "f1166093e3c68e38815c68f2"
-        },
-        {
-          "name": "userIds",
-          "type": "string[]",
-          "required": false,
-          "description": "Specifika användare",
-          "id": "927b47684156c5e257320165"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "e4db08e539e53d499f93fe61"
-      },
-      "name": "notification",
-      "description": "En notis",
-      "fields": [
-        {
-          "name": "iconName",
-          "type": "string",
-          "required": false,
-          "description": "Ikonens namn. Alla icke-pro FontAwesome v5-ikoner stöds",
-          "id": "ce66887491b5e32f24067b25"
-        },
-        {
-          "name": "title",
-          "type": "string",
-          "required": false,
-          "description": "Rubrik",
-          "id": "0ea0a40602416ffc30fcac18"
-        },
-        {
-          "name": "text",
-          "type": "string",
-          "required": false,
-          "description": "Meddelandet",
-          "id": "18161ea0a394d55b410e7181"
-        },
-        {
-          "name": "link",
-          "type": "string",
-          "required": false,
-          "description": "Sökväg i SaleSys eller en fullständig URL. Kan utelämnas",
-          "id": "1a10b702f53161a4936ae296"
-        },
-        {
-          "name": "confetti",
-          "type": "boolean",
-          "required": false,
-          "description": "Visa konfetti. Standard: false",
-          "id": "857e6405c4d3cd4985aacf45"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "9d66d0a7fc3c7367f6cdc4be"
-      },
-      "name": "viewLocation",
-      "description": "Var man kommer åt en vy",
-      "fields": [
-        {
-          "name": "type",
-          "type": "string",
-          "required": false,
-          "description": "settings, navigation, widgets eller widgetsLeft",
-          "id": "37c70c20f99e68d4ff5369ab"
-        },
-        {
-          "name": "position",
-          "type": "integer",
-          "required": false,
-          "description": "Position i listan. För navigation: -1 = egen sektion till vänster, högre än 4 = egen sektion till höger om Inställningar",
-          "id": "8d85df9bc84e00d9e98851a0"
-        },
-        {
-          "name": "label",
-          "type": "string",
-          "required": false,
-          "description": "Namnet i navigationsmenyn",
-          "id": "501e40237e276493a7c98db3"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "5794ff78bfd32afcdcf61726"
-      },
-      "name": "viewRight",
-      "description": "En egen rättighet som visas under användarinställningar",
-      "fields": [
-        {
-          "name": "right",
-          "type": "string",
-          "required": false,
-          "description": "Rättighetens ID, används i koden",
-          "id": "9c84182ccc207e2fb1e4e971"
-        },
-        {
-          "name": "name",
-          "type": "string",
-          "required": false,
-          "description": "Namnet som visas i inställningar",
-          "id": "b8d96ff63c20a97168d878c8"
-        },
-        {
-          "name": "description",
-          "type": "string",
-          "required": false,
-          "description": "En beskrivning",
-          "id": "fb74769dbc6d6a49996e36dd"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "2dbcea7e8cb15f0c866fcc69"
-      },
-      "name": "emailFromParts",
-      "description": "Avsändarens delar",
-      "fields": [
-        {
-          "name": "name",
-          "type": "string",
-          "required": false,
-          "description": "Avsändarens visningsnamn",
-          "id": "0ffc2e4c4432cfbb0e8b84b7"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "027eecbe9bdb616005d869c6"
-      },
-      "name": "webhookEvent",
-      "description": "En händelse som triggar en webhook",
-      "fields": [
-        {
-          "name": "name",
-          "type": "string",
-          "required": false,
-          "description": "Händelsens namn, t.ex. order-updated-v1",
-          "id": "94210151624e9786e90ea3d7"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "__v": 0
-    },
-    {
-      "_id": {
-        "$oid": "45382562e1a10e34becb6a07"
-      },
-      "name": "predefinedValue",
-      "description": "Ett fördefinierat värde i ett fält",
-      "fields": [
-        {
-          "name": "value",
-          "type": "string",
-          "required": false,
-          "description": "Värdet som kan väljas",
-          "id": "a4f487c841ccabeed3212d2e"
-        }
-      ],
-      "createdAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
-      "updatedAt": {
-        "$date": "2026-12-16T08:35:46.233Z"
-      },
       "__v": 0
     }
   ]
